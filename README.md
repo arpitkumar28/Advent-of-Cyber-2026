@@ -4,15 +4,11 @@
 ![Progress](https://img.shields.io/badge/Progress-2%2F24-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
-## 👋 About This Repository
+## About This Repository
 
-Welcome to my **TryHackMe Advent of Cyber 2026** journey!
+Welcome to my **TryHackMe Advent of Cyber 2026** journey! This repository documents my daily learning notes, investigations, room walkthroughs, key concepts, and challenge outcomes as I work through all 24 challenges.
 
-This repository contains my daily learning notes, practical investigations, room walkthroughs, key concepts, and challenge answers from the Advent of Cyber 2026 event.
-
-My goal is to complete all 24 daily challenges while improving my practical cybersecurity skills.
-
-## 📊 Progress Tracker
+## Progress Tracker
 
 | Day | Challenge | Topics | Status |
 |---|---|---|---|
@@ -20,26 +16,18 @@ My goal is to complete all 24 daily challenges while improving my practical cybe
 | Day 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed |
 | Day 03–24 | Upcoming Challenges | To be updated | ⏳ Pending |
 
-**Current Progress: 2/24 (8.33%)**
+**Current progress: 2/24 (8.33%)**
 
-## 📚 Daily Write-ups
+## Daily Write-ups
 
 ### 🎄 Day 01 — Who's Home?
 
-**Focus:** Windows User Account Investigation
+**Focus:** Windows user account investigation.
 
-Topics covered:
-- Windows Local Users and Groups
-- User account enumeration
-- Administrator group membership
-- Windows Event Viewer
-- Security Event ID 4720 and 4624
-- Suspicious account investigation
-- Disabling unauthorized accounts
+Topics: Local Users and Groups, account enumeration, administrator group membership, Windows Event Viewer, Event IDs 4720 and 4624, suspicious account investigation, and disabling an unauthorized account.
 
-📖 [Read Day 01 Write-up](https://github.com/arpitkumar28/Advent-of-Cyber-2026/blob/main/Day%2001%20%E2%80%93%20Who's%20Home%3F)
-
-🔗 [TryHackMe Room](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91)
+📖 **[Read the Day 01 write-up](./day-01/)**  
+🔗 [TryHackMe room](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91)
 
 **Status:** ✅ Completed — 100%
 
@@ -47,28 +35,18 @@ Topics covered:
 
 ### 🔑 Day 02 — Key Under the Mat
 
-**Focus:** Password Security and Credential Protection
+**Focus:** Password security and credential protection.
 
-Topics covered:
-- Weak and strong passwords
-- Brute-force attacks
-- Dictionary attacks
-- Credential stuffing
-- Password length and unpredictability
-- Password managers
-- Master passwords
-- Multi-Factor Authentication (MFA)
-- Password reuse prevention
+Topics: Weak and strong passwords, brute-force attacks, dictionary attacks, credential stuffing, password length and unpredictability, password managers, master passwords, and multi-factor authentication (MFA).
 
-📖 [Read Day 02 Write-up](https://github.com/arpitkumar28/Advent-of-Cyber-2026/blob/main/Day-02-Key-Under-the-Mat)
-
-🔗 [TryHackMe Room](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12)
+📖 **[Read the Day 02 write-up](./day-02/)**  
+🔗 [TryHackMe room](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12)
 
 **Status:** ✅ Completed — 100%
 
 ---
 
-## 🛠️ Skills I'm Developing
+## Skills I'm Developing
 
 | Domain | Skills |
 |---|---|
@@ -78,7 +56,7 @@ Topics covered:
 | Defensive Security | Account protection, suspicious activity detection |
 | Documentation | Technical write-ups, investigation reporting |
 
-## 🎯 My Goals
+## My Goals
 
 - [x] Complete Day 01
 - [x] Complete Day 02
@@ -87,24 +65,19 @@ Topics covered:
 - [ ] Improve practical cybersecurity knowledge
 - [ ] Build a consistent cybersecurity learning portfolio
 
-## 🔗 Useful Links
+## Useful Links
 
 - [GitHub Profile](https://github.com/arpitkumar28)
-- [TryHackMe Profile](https://tryhackme.com/)
+- [TryHackMe](https://tryhackme.com/)
 - [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
 - [LinkedIn Profile](https://www.linkedin.com/in/arpitkumar0211)
 - [Live Write-ups Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
 
-## ⚠️ Disclaimer
+## Disclaimer
 
-This repository is intended for educational purposes and contains my personal learning notes and challenge observations.
-
-All challenge materials, trademarks, and intellectual property belong to their respective owners. Please follow TryHackMe's rules regarding sharing challenge solutions and flags.
+This repository contains personal learning notes and challenge observations for educational purposes. Challenge materials, trademarks, and intellectual property belong to their respective owners. Follow TryHackMe's rules regarding sharing challenge-related content.
 
 ---
 
-<p align="center">
-  <b>Learning cybersecurity one challenge at a time. 🚀</b>
-  <br>
-  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC
-</p>
+**Learning cybersecurity one challenge at a time. 🚀**  
+#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC

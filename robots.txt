@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arpitkumar28.github.io/Advent-of-Cyber-2026/sitemap.xml
