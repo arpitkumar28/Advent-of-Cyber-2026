@@ -1,183 +1,110 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
-## Day 01 – Who's Home?
+![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
+![Progress](https://img.shields.io/badge/Progress-2%2F24-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
-\<details> \<summary>Challenge Information\</summary>
+## 👋 About This Repository
 
-- **Platform:** TryHackMe
-- **Event:** Advent of Cyber 2026
-- **Day:** 01
-- **Room:** Who's Home?
-- **Difficulty:** Easy
-- **Completion:** 100%
-- **Category:** Windows Security / User Account Investigation
+Welcome to my **TryHackMe Advent of Cyber 2026** journey!
 
-\</details>
+This repository contains my daily learning notes, practical investigations, room walkthroughs, key concepts, and challenge answers from the Advent of Cyber 2026 event.
 
----
+My goal is to complete all 24 daily challenges while improving my practical cybersecurity skills.
 
-## 🎯 Objective
+## 📊 Progress Tracker
 
-Investigate the Wareville workstation to identify an unauthorized user account by examining:
+| Day | Challenge | Topics | Status |
+|---|---|---|---|
+| Day 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed |
+| Day 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed |
+| Day 03–24 | Upcoming Challenges | To be updated | ⏳ Pending |
 
-- Local user accounts
-- Administrator group membership
-- Windows Security Event Logs
-- Successful login activity
-- User evidence from Notice Board and Mail
+**Current Progress: 2/24 (8.33%)**
 
-The objective was to identify the imposter and disable their account.
+## 📚 Daily Write-ups
 
-## 🔍 Investigation Walkthrough
+### 🎄 Day 01 — Who's Home?
 
-### 1. Enumerating User Accounts
+**Focus:** Windows User Account Investigation
 
-Opened **Local Users and Groups → Users**.
-
-Identified the following accounts:
-
-| Username      | Full Name / Description        |
-| ------------- | ------------------------------ |
-| Administrator | Built-in account               |
-| betti_user    | Betti Dangs                    |
-| buzz          | Buzz                           |
-| Guest         | Built-in account               |
-| holly         | Holly – Town Records           |
-| McSkidy_Admin | McSkidy – SOC Lead             |
-| svc_backup    | Nightly backup service account |
-| vihari        | Vihari – IT Lead               |
-
-### 2. Checking Administrator Membership
-
-Opened:
-
-`Local Users and Groups → Groups → Administrators`
-
-Identified the following members:
-
-- Administrator
-- betti_user
-- McSkidy_Admin
-- vihari
-
-**Finding:** betti_user had administrator privileges and required further investigation.
-
-### 3. Investigating Account Creation – Event ID 4720
-
-Opened Event Viewer and filtered the Security log using:
-
-`Event ID: 4720`
-
-Confirmed the following:
-
-| Attribute       | Finding       |
-| --------------- | ------------- |
-| Account created | betti_user    |
-| Created by      | Administrator |
-| Date            | 29/11/2026    |
-| Time            | 23:47:36      |
-
-Event ID 4720 indicates that a user account was created.
-
-### 4. Investigating Successful Logins – Event ID 4624
-
-Filtered the Security log using:
-
-`Event ID: 4624`
-
-Investigated login activity between 30 November at 18:00 and 1 December at 08:00.
-
-| Account    | Date and Time       | Logon Type  |
-| ---------- | ------------------- | ----------- |
-| betti_user | 01/12/2026 03:12:47 | 10 – Remote |
-| svc_backup | 01/12/2026 02:00:03 | 5 – Service |
-| vihari     | 30/11/2026 22:15:31 | 10 – Remote |
-
-**Important observation:**
-
-- betti_user had an unexpected remote login.
-- svc_backup had a service login consistent with its backup-service description.
-- Vihari required further verification through the workstation evidence.
-
-### 5. Checking Notice Board and Mail
-
-Reviewed the workstation's Notice Board and Mail to investigate the employees' identities and their reasons for accessing the workstation.
-
-Confirmed:
-
-- Employee of the Month: Vihari
-- New Intern: Buzz
-
-### 6. Disabling the Unauthorized Account
-
-Returned to:
-
-`Local Users and Groups → Users → betti_user → Properties`
-
-On the General tab:
-
-1. Selected **Account is disabled**.
-2. Clicked **Apply**.
-3. Confirmed that the account was successfully disabled.
-
-The challenge accepted the action and awarded the completion flag.
-
----
-
-## 🏁 Final Results
-
-| Item                  | Answer      |
-| --------------------- | ----------- |
-| Employee of the Month | Vihari      |
-| New Intern            | Buzz        |
-| Unauthorized account  | betti_user  |
-| Full name             | Betti Dangs |
-| Room completion       | 100%        |
-
-### 🏆 Completion Flag
-
-`THM{b3tt1_d4ngs_l0ck3d_0ut}`
-
----
-
-## 📚 Key Concepts Learned
-
-| Event ID | Description              |
-| -------- | ------------------------ |
-| 4720     | User account created     |
-| 4624     | Successful account login |
-| 4625     | Failed account login     |
-
-Other concepts:
-
+Topics covered:
 - Windows Local Users and Groups
-- Administrator privileges
+- User account enumeration
+- Administrator group membership
 - Windows Event Viewer
-- Authentication log analysis
-- Remote login investigation
-- Suspicious account detection
-- Account disabling
+- Security Event ID 4720 and 4624
+- Suspicious account investigation
+- Disabling unauthorized accounts
 
-## 💡 Key Takeaway
+📖 [Read Day 01 Write-up](https://github.com/arpitkumar28/Advent-of-Cyber-2026/blob/main/Day%2001%20%E2%80%93%20Who's%20Home%3F)
 
-This challenge demonstrated how user account enumeration and Windows Security Event Logs can help identify suspicious account activity.
+🔗 [TryHackMe Room](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91)
 
-Monitoring account creation, administrator membership and unusual authentication events is an important part of security monitoring and incident response.
-
----
-
-## 📈 Advent of Cyber 2026 Progress
-
-- [x] Day 01 – Who's Home?
-- [ ] Day 02 – Upcoming
-- [ ] Remaining challenges
-
-**Progress: 1/24 completed**
-
-*More daily writeups will be added as I progress through Advent of Cyber 2026.*
+**Status:** ✅ Completed — 100%
 
 ---
 
-**Disclaimer:** This repository contains personal learning notes and investigation observations. TryHackMe owns its challenge materials and trademarks. Follow the event's sharing rules when publishing challenge-related content.
+### 🔑 Day 02 — Key Under the Mat
 
-\#TryHackMe #AdventOfCyber2026 #CyberSecurity #BlueTeam #WindowsSecurity #SOCAnalyst
+**Focus:** Password Security and Credential Protection
+
+Topics covered:
+- Weak and strong passwords
+- Brute-force attacks
+- Dictionary attacks
+- Credential stuffing
+- Password length and unpredictability
+- Password managers
+- Master passwords
+- Multi-Factor Authentication (MFA)
+- Password reuse prevention
+
+📖 [Read Day 02 Write-up](https://github.com/arpitkumar28/Advent-of-Cyber-2026/blob/main/Day-02-Key-Under-the-Mat)
+
+🔗 [TryHackMe Room](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+## 🛠️ Skills I'm Developing
+
+| Domain | Skills |
+|---|---|
+| Windows Security | User enumeration, Event Viewer, account investigation |
+| Authentication | Password security, MFA, password managers |
+| Offensive Security | Credential stuffing, brute-force concepts |
+| Defensive Security | Account protection, suspicious activity detection |
+| Documentation | Technical write-ups, investigation reporting |
+
+## 🎯 My Goals
+
+- [x] Complete Day 01
+- [x] Complete Day 02
+- [ ] Complete all 24 Advent of Cyber challenges
+- [ ] Document every daily challenge
+- [ ] Improve practical cybersecurity knowledge
+- [ ] Build a consistent cybersecurity learning portfolio
+
+## 🔗 Useful Links
+
+- [GitHub Profile](https://github.com/arpitkumar28)
+- [TryHackMe Profile](https://tryhackme.com/)
+- [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
+- [LinkedIn Profile](https://www.linkedin.com/in/arpitkumar0211)
+- [Live Write-ups Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
+
+## ⚠️ Disclaimer
+
+This repository is intended for educational purposes and contains my personal learning notes and challenge observations.
+
+All challenge materials, trademarks, and intellectual property belong to their respective owners. Please follow TryHackMe's rules regarding sharing challenge solutions and flags.
+
+---
+
+<p align="center">
+  <b>Learning cybersecurity one challenge at a time. 🚀</b>
+  <br>
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC
+</p>
