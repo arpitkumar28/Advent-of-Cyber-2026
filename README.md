@@ -1,7 +1,7 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
 ![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Progress](https://img.shields.io/badge/Progress-2%2F24-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-3%2F24-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
 ## About This Repository
@@ -14,9 +14,10 @@ Welcome to my **TryHackMe Advent of Cyber 2026** journey! This repository docume
 |---|---|---|---|
 | Day 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed |
 | Day 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed |
-| Day 03–24 | Upcoming Challenges | To be updated | ⏳ Pending |
+| Day 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed |
+| Day 04–24 | Upcoming Challenges | To be updated | ⏳ Pending |
 
-**Current progress: 2/24 (8.33%)**
+**Current progress: 3/24 (12.5%)**
 
 ## Daily Write-ups
 
@@ -46,20 +47,35 @@ Topics: Weak and strong passwords, brute-force attacks, dictionary attacks, cred
 
 ---
 
+### 🎣 Day 03 — Gone Phishing
+
+**Focus:** Recognising phishing attempts and analysing suspicious emails.
+
+Topics: Social engineering, urgency and psychological pressure, suspicious sender addresses, lookalike domains, link inspection, generic greetings, and verifying unexpected requests through a trusted second channel.
+
+📖 **[Read the Day 03 write-up](./day-03/)**  
+🔗 [TryHackMe room](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet)
+
+**Status:** ✅ Completed — 100%
+
+---
+
 ## Skills I'm Developing
 
 | Domain | Skills |
 |---|---|
 | Windows Security | User enumeration, Event Viewer, account investigation |
 | Authentication | Password security, MFA, password managers |
-| Offensive Security | Credential stuffing, brute-force concepts |
-| Defensive Security | Account protection, suspicious activity detection |
+| Email Security | Phishing detection, sender and URL inspection, lookalike-domain identification |
+| Offensive Security | Credential stuffing, brute-force concepts, social engineering awareness |
+| Defensive Security | Account protection, suspicious activity detection, email threat analysis |
 | Documentation | Technical write-ups, investigation reporting |
 
 ## My Goals
 
 - [x] Complete Day 01
 - [x] Complete Day 02
+- [x] Complete Day 03
 - [ ] Complete all 24 Advent of Cyber challenges
 - [ ] Document every daily challenge
 - [ ] Improve practical cybersecurity knowledge
