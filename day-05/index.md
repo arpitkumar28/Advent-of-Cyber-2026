@@ -4,28 +4,28 @@
 > **Event:** Advent of Cyber 2026  
 > **Day:** 05  
 > **Room:** Open House  
-> **Topics:** OSINT, Website Enumeration, PDF Metadata, Username Investigation, Phishing Awareness  
-> **Investigation:** 3/3 answers confirmed
+> **Status:** Completed — 100%  
+> **Topics:** OSINT, Website Enumeration, PDF Metadata, Username Investigation, Phishing Awareness
+
+**Room Link:** https://tryhackme.com/room/osint-aoc2026-7vwh
 
 ---
 
 ## 1. Introduction
 
-Day 5 of TryHackMe Advent of Cyber 2026 introduces **Open Source Intelligence (OSINT)** and demonstrates how attackers collect publicly available information to create targeted phishing campaigns.
+Day 5 of TryHackMe Advent of Cyber 2026 focused on **Open Source Intelligence (OSINT)** and how attackers collect publicly available information to create personalised phishing campaigns.
 
-In the Wareville scenario, residents receive personalised phishing emails containing details about their jobs, interests and personal lives.
+In the Wareville scenario, residents received phishing emails containing personal information. McSkidy investigated how attackers gathered these details without necessarily hacking into any system.
 
-McSkidy investigates how the attackers gathered this information without necessarily accessing private systems.
-
-The investigation focuses on the Wareville Gazette website, its hidden archive, PDF metadata and publicly available employee profiles.
+The investigation involved exploring a public website, discovering an unlinked directory, extracting PDF metadata and identifying an employee using a username.
 
 ## 2. Learning Objectives
 
-- Understand OSINT and its role in cybersecurity.
+- Understand OSINT and its importance in cybersecurity.
 - Discover website paths using `robots.txt`.
 - Extract metadata from PDF documents.
-- Identify a person using a discovered username.
-- Understand how publicly available information can support phishing attacks.
+- Investigate usernames to identify public profiles.
+- Understand how publicly available information can support targeted phishing attacks.
 
 ## 3. Task 1 — Everybody Got the Same Email
 
@@ -33,46 +33,47 @@ The investigation focuses on the Wareville Gazette website, its hidden archive, 
 
 Residents of Wareville received personalised phishing emails.
 
-Instead of sending generic messages, the attackers included information relevant to individual residents.
+Rather than sending generic messages, the attackers included information relevant to each individual.
 
-The investigation suggests that the attackers researched publicly available information before preparing their messages.
+The investigation suggested that the attackers had researched publicly available information about the residents.
 
-**Key concept: OSINT**
+### What is OSINT?
 
-OSINT stands for Open Source Intelligence.
+OSINT stands for **Open Source Intelligence**.
 
-It is the process of collecting and analysing information from publicly accessible sources.
+It is the process of collecting and analysing information from publicly available sources.
 
 Examples include:
 
 - Public social media profiles.
-- Company websites.
-- Employee directories.
-- Public documents.
+- Company websites and employee directories.
+- Public documents and reports.
 - Website directories.
-- Publicly reused usernames.
+- Public usernames and online profiles.
 
-OSINT does not necessarily require hacking or exploiting a vulnerability.
+OSINT does not necessarily require hacking, exploiting vulnerabilities or stealing passwords.
 
 ## 4. Task 2 — Looking Up Wareville
 
-### Step 1: Explore the Wareville Gazette
+### Step 1: Explore the Wareville Gazette website
 
-The room provided a website hosted on the target machine.
+The room provided a website hosted on the target lab machine.
 
 ```text
 http://10.146.133.198
 ```
 
-I started by exploring the public Gazette website and opening its **Our Team** page.
+I opened the website using Firefox in the TryHackMe AttackBox.
 
-The page contained:
+The first page I investigated was **Our Team**.
+
+It contained information about Gazette employees, including:
 
 - Employee names.
 - Job titles.
 - Work email addresses.
 
-The website also revealed the organisation's email format:
+The website revealed the email format:
 
 ```text
 firstname.lastname@gazette.thm
@@ -82,7 +83,7 @@ This information could help an attacker identify employees and construct convinc
 
 ### Step 2: Discover hidden directories using robots.txt
 
-I opened:
+I opened the following URL:
 
 ```text
 http://10.146.133.198/robots.txt
@@ -102,19 +103,13 @@ The important discovery was:
 /archive/
 ```
 
-I then visited:
+I then visited the discovered directory:
 
 ```text
 http://10.146.133.198/archive/
 ```
 
-The hidden archive was accessible even though it was not linked from the public website.
-
-**Important security concept:**
-
-`robots.txt` provides instructions to web crawlers. It does not prevent users from accessing a directory.
-
-Sensitive resources must be protected with proper authentication and access controls.
+The archive page was accessible even though it was not linked from the public website.
 
 **Question 1:** What is the name of the file that tells search engines which pages to skip?
 
@@ -124,27 +119,33 @@ Sensitive resources must be protected with proper authentication and access cont
 robots.txt
 ```
 
+### Security Note
+
+The `robots.txt` file provides instructions to search engine crawlers. It does not prevent users from accessing the listed directories.
+
+Sensitive directories must be protected using proper authentication and access controls.
+
 ### Step 3: Download the annual report
 
-Inside the archive, I discovered:
+Inside the hidden archive, I discovered the following PDF:
 
 ```text
 WarevilleGazetteAnnualReport2025.pdf
 ```
 
-I downloaded the PDF using the AttackBox browser.
+I downloaded the document to the AttackBox.
 
-The next step was to investigate its metadata.
+The next step was to inspect its metadata.
 
 ### Step 4: Extract PDF metadata using ExifTool
 
-Documents can contain additional information that may not be visible when reading their contents.
+PDF documents may contain additional information that is not visible when reading their contents.
 
-This information is called metadata.
+This additional information is called **metadata**.
 
 It can include:
 
-- Author name or username.
+- Author information.
 - Creation date.
 - Modification date.
 - Document title.
@@ -158,7 +159,7 @@ I used ExifTool to inspect the downloaded PDF.
 exiftool ~/Downloads/WarevilleGazetteAnnualReport2025.pdf
 ```
 
-### Important output
+### Important Output
 
 ```text
 Author                          : jfrostwood
@@ -167,7 +168,7 @@ Creator                         : Microsoft Word
 Title                           : The Wareville Gazette - Annual Report 2025
 ```
 
-The important discovery was the Author field.
+The important finding was the Author field:
 
 ```text
 jfrostwood
@@ -185,7 +186,7 @@ jfrostwood
 
 ### Step 5: Identify the Gazette staff member
 
-I returned to the Gazette Contributor Archive page and searched for:
+I returned to the Gazette Contributor Archive and searched for the username:
 
 ```text
 jfrostwood
@@ -193,14 +194,14 @@ jfrostwood
 
 The archive contained several employee profiles:
 
-| Username | Staff member |
+| Username | Staff Member |
 |---|---|
 | `mholloway` | Marguerite Holloway |
 | `jfrostwood` | Jamie Frostwood |
 | `pdanniston` | Priya Danniston |
 | `amarchetti` | Ade Marchetti |
 
-The username matched the profile of **Jamie Frostwood**.
+The username `jfrostwood` matched **Jamie Frostwood**.
 
 The profile revealed that Jamie:
 
@@ -211,7 +212,7 @@ The profile revealed that Jamie:
 - Covers the winter markets.
 - Is a keen sea swimmer and reluctant cyclist.
 
-This demonstrated how metadata can be used as a starting point to discover additional publicly available personal information.
+This demonstrated how a username discovered in document metadata can be used to find additional publicly available information about a person.
 
 **Question 3:** Which member of Gazette staff does that username belong to?
 
@@ -223,7 +224,7 @@ Jamie Frostwood
 
 ## 5. Task 3 — What the Town Gave Away
 
-The final section explains the central lesson of the investigation.
+The final section explained the central security lesson of the investigation.
 
 None of the individual actions appeared particularly dangerous:
 
@@ -231,46 +232,62 @@ None of the individual actions appeared particularly dangerous:
 2. An annual report was uploaded with its metadata intact.
 3. An employee reused a familiar username.
 
-However, combining these details exposed valuable information.
+However, combining these details exposed valuable information about an individual.
 
-An attacker could use this information to create a more believable phishing email targeting a particular employee.
+An attacker could use this information to create a convincing phishing email targeting a particular employee.
 
-### Security recommendations
+### Security Recommendations
 
-| Risk | Recommended protection |
+| Risk | Recommended Protection |
 |---|---|
-| Excessive employee information | Review what is publicly displayed |
+| Excessive employee information | Review publicly displayed information |
 | Exposed PDF metadata | Remove unnecessary metadata before publishing |
 | Username reuse | Avoid reusing identifiable usernames across unrelated services |
-| Unprotected directories | Apply authentication and access controls |
+| Unprotected website directories | Implement proper authentication and access controls |
 | Targeted phishing | Train employees to verify unexpected requests |
 
 ## 6. Final Answers
 
 | Question | Answer |
 |---|---|
-| 1. File used to tell search engines which pages to skip | `robots.txt` |
-| 2. Username in annual report metadata | `jfrostwood` |
+| 1. File that tells search engines which pages to skip | `robots.txt` |
+| 2. Username stored in report metadata | `jfrostwood` |
 | 3. Gazette staff member | `Jamie Frostwood` |
 
-## 7. Tools and Techniques
+**All three answers were accepted by TryHackMe.**
+
+## 7. Tools and Techniques Used
 
 | Tool / Technique | Purpose |
 |---|---|
 | Firefox | Explore the Gazette website |
-| `robots.txt` | Discover crawler-excluded paths |
+| `robots.txt` | Discover crawler-excluded website paths |
 | ExifTool | Extract PDF metadata |
 | Username investigation | Match a username to a public profile |
-| OSINT | Collect and correlate public information |
+| OSINT | Collect and correlate publicly available information |
+
+### Important Commands
+
+```bash
+# Inspect the website's robots.txt file
+curl http://10.146.133.198/robots.txt
+
+# Extract PDF metadata
+exiftool ~/Downloads/WarevilleGazetteAnnualReport2025.pdf
+
+# Search a downloaded text file for a username
+grep -in "jfrostwood" filename
+```
 
 ## 8. Key Takeaways
 
 - OSINT helps security professionals understand what information is publicly exposed.
-- `robots.txt` is not a security mechanism.
-- PDF metadata can expose author information and timestamps.
+- `robots.txt` is not an access-control mechanism.
+- PDF metadata can reveal author information and timestamps.
 - Reused usernames can connect different public profiles.
 - Individually harmless information can become valuable when combined.
-- Organisations should review public information and strip unnecessary metadata before publishing files.
+- Organisations should review public information and remove unnecessary document metadata before publishing files.
+- Targeted phishing can be made more convincing using information gathered from public sources.
 
 ## 9. Advent of Cyber 2026 Progress
 
@@ -278,12 +295,15 @@ An attacker could use this information to create a more believable phishing emai
 - [x] Day 02 — Key Under the Mat
 - [x] Day 03 — Gone Phishing
 - [x] Day 04 — /home Alone
-- [ ] Day 05 — Open House (investigation answers confirmed; final room completion pending)
+- [x] Day 05 — Open House
+- [ ] Day 06–24 — Upcoming
 
-**Previously confirmed completed rooms: 4/24.**
+**Progress: 5/24 challenges completed (20.83%).**
 
 ---
 
+**My takeaway:** Sometimes attackers do not need to break into a system. They only need to know where to look and how to connect publicly available information.
+
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Open House.*
 
-#TryHackMe #AdventOfCyber2026 #OSINT #CyberSecurity #Phishing
+#TryHackMe #AdventOfCyber2026 #OSINT #CyberSecurity #Phishing #InformationSecurity
