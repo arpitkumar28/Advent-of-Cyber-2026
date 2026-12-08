@@ -1,7 +1,7 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
 ![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Progress](https://img.shields.io/badge/Progress-6%2F24-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-8%2F24-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
 > My journey through all 24 challenges of TryHackMe Advent of Cyber 2026 — learning cybersecurity through hands-on labs, investigations and daily write-ups.
@@ -13,13 +13,13 @@
 | Metric | Progress |
 |---|---:|
 | Total Challenges | 24 |
-| Completed | 6 |
-| Remaining | 18 |
-| Completion | **25%** |
+| Completed | 8 |
+| Remaining | 16 |
+| Completion | **33.3%** |
 
 **Progress Bar**
 
-`██████░░░░░░░░░░░░░░░░` **6/24 — 25%**
+`████████░░░░░░░░░░░░░░░░` **8/24 — 33.3%**
 
 ---
 
@@ -35,8 +35,8 @@ This table tracks all 24 days. Each completed challenge links to its detailed Gi
 | 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/) |
 | 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/) |
 | 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/) |
-| 07 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 08 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
+| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
 | 09 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 10 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 11 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -171,6 +171,47 @@ Topics:
 
 ---
 
+### 🌐 Day 07 — Home (Page) Alone
+
+**Focus:** Web fundamentals and HTTP communication.
+
+Topics:
+- HTML, CSS and JavaScript.
+- Webpage structure and styling.
+- DNS resolution.
+- HTTP and HTTPS.
+- GET and POST requests.
+- HTTP headers and User-Agent.
+- HTTP response status codes.
+- Phishing website investigation.
+
+📖 [Read Day 07 Write-up](./day-07/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🚪 Day 08 — Behind Every Door
+
+**Focus:** Directory brute-forcing and web enumeration.
+
+Topics:
+- Hidden website directories and files.
+- Directory brute-forcing.
+- Gobuster.
+- Wordlists and enumeration.
+- HTTP status codes.
+- Discovering hidden admin panels.
+- Exposed `.env` configuration files.
+- CMS credential exposure.
+- Web application security.
+
+📖 [Read Day 08 Write-up](./day-08/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
 ## 🧠 Skills I'm Developing
 
 | Domain | Skills |
@@ -181,6 +222,9 @@ Topics:
 | Linux | CLI, filesystem navigation, services, Bash |
 | OSINT | Website enumeration, metadata extraction, username investigation |
 | Artificial Intelligence | LLMs, prompt engineering, AI-assisted investigations |
+| Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
+| Web Enumeration | Gobuster, directory brute-forcing, wordlists, hidden resources |
+| Web Application Security | Configuration exposure, CMS authentication, credential security |
 | Defensive Security | Threat identification, security analysis, risk assessment |
 | Documentation | Technical write-ups, investigation notes, reporting |
 
@@ -194,6 +238,8 @@ Topics:
 - [x] Complete Day 04
 - [x] Complete Day 05
 - [x] Complete Day 06
+- [x] Complete Day 07
+- [x] Complete Day 08
 - [ ] Complete all 24 Advent of Cyber challenges
 - [ ] Document all 24 challenges on GitHub
 - [ ] Publish daily cybersecurity learning updates on LinkedIn
@@ -205,7 +251,7 @@ Topics:
 ## 🌐 Useful Links
 
 - 💻 [GitHub Profile](https://github.com/arpitkumar28)
-- 🔐 [TryHackMe Profile](https://tryhackme.com/)
+- 🔐 [TryHackMe Profile — ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)
 - 🎄 [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
 - 💼 [LinkedIn Profile](https://www.linkedin.com/in/arpitkumar0211)
 - 🌍 [Live Write-ups Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
@@ -233,12 +279,16 @@ Advent-of-Cyber-2026/
 │   └── index.md
 ├── day-06/
 │   └── index.md
+├── day-07/
+│   └── index.md
+├── day-08/
+│   └── index.md
 │
 └── day-XX/
     └── index.md
 ```
 
-Future challenge folders will follow the same naming convention: `day-07`, `day-08`, through `day-24`.
+Future challenge folders will follow the same naming convention: `day-09`, `day-10`, through `day-24`.
 
 ---
 
