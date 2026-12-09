@@ -1,7 +1,7 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
 ![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Progress](https://img.shields.io/badge/Progress-8%2F24-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-9%2F24-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
 > My journey through all 24 challenges of TryHackMe Advent of Cyber 2026 — learning cybersecurity through hands-on labs, investigations and daily write-ups.
@@ -13,13 +13,13 @@
 | Metric | Progress |
 |---|---:|
 | Total Challenges | 24 |
-| Completed | 8 |
-| Remaining | 16 |
-| Completion | **33.3%** |
+| Completed | 9 |
+| Remaining | 15 |
+| Completion | **37.5%** |
 
 **Progress Bar**
 
-`████████░░░░░░░░░░░░░░░░` **8/24 — 33.3%**
+`█████████░░░░░░░░░░░░░░░░` **9/24 — 37.5%**
 
 ---
 
@@ -37,7 +37,7 @@ This table tracks all 24 days. Each completed challenge links to its detailed Gi
 | 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/) |
 | 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
 | 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
-| 09 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/) |
 | 10 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 11 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 12 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -212,6 +212,26 @@ Topics:
 
 ---
 
+### 🏠 Day 09 — Next Door Neighbour
+
+**Focus:** IDOR and broken access control.
+
+Topics:
+- Insecure Direct Object References (IDOR).
+- Identifying URL parameters.
+- Manipulating object identifiers in an authorised lab.
+- Subscriber account enumeration.
+- Base64 encoding and decoding.
+- Authentication vs authorisation.
+- Server-side access-control checks.
+- Protecting private user data.
+
+📖 [Read Day 09 Write-up](./day-09/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
 ## 🧠 Skills I'm Developing
 
 | Domain | Skills |
@@ -224,7 +244,7 @@ Topics:
 | Artificial Intelligence | LLMs, prompt engineering, AI-assisted investigations |
 | Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
 | Web Enumeration | Gobuster, directory brute-forcing, wordlists, hidden resources |
-| Web Application Security | Configuration exposure, CMS authentication, credential security |
+| Web Application Security | IDOR, broken access control, configuration exposure, CMS authentication |
 | Defensive Security | Threat identification, security analysis, risk assessment |
 | Documentation | Technical write-ups, investigation notes, reporting |
 
@@ -240,6 +260,7 @@ Topics:
 - [x] Complete Day 06
 - [x] Complete Day 07
 - [x] Complete Day 08
+- [x] Complete Day 09
 - [ ] Complete all 24 Advent of Cyber challenges
 - [ ] Document all 24 challenges on GitHub
 - [ ] Publish daily cybersecurity learning updates on LinkedIn
@@ -283,12 +304,14 @@ Advent-of-Cyber-2026/
 │   └── index.md
 ├── day-08/
 │   └── index.md
+├── day-09/
+│   └── index.md
 │
 └── day-XX/
     └── index.md
 ```
 
-Future challenge folders will follow the same naming convention: `day-09`, `day-10`, through `day-24`.
+Future challenge folders will follow the same naming convention: `day-10`, `day-11`, through `day-24`.
 
 ---
 
