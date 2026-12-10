@@ -1,33 +1,44 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
-![Advent of Cyber](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Progress](https://img.shields.io/badge/Progress-9%2F24-brightgreen?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="Advent of Cyber 2026">
+  <img src="https://img.shields.io/badge/Progress-10%2F24-brightgreen?style=for-the-badge" alt="10 of 24 completed">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge" alt="In progress">
+</p>
 
-> My journey through all 24 challenges of TryHackMe Advent of Cyber 2026 — learning cybersecurity through hands-on labs, investigations and daily write-ups.
+> My 24-day cybersecurity learning journey through TryHackMe Advent of Cyber 2026. Exploring practical security concepts, investigating vulnerabilities, solving hands-on challenges, and documenting every day's learning.
+
+<p align="center">
+  <a href="https://tryhackme.com/p/ArpitKumar28">TryHackMe Profile</a> •
+  <a href="https://github.com/arpitkumar28">GitHub Profile</a> •
+  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a>
+</p>
 
 ---
 
-## 📊 Overall Progress
+## 📊 Journey Dashboard
 
-| Metric | Progress |
+| Metric | Current Progress |
 |---|---:|
 | Total Challenges | 24 |
-| Completed | 9 |
-| Remaining | 15 |
-| Completion | **37.5%** |
+| Completed Challenges | **10** |
+| Remaining Challenges | 14 |
+| Overall Completion | **41.7%** |
+| Current Milestone | Day 10 completed |
 
-**Progress Bar**
+**Overall progress**
 
-`█████████░░░░░░░░░░░░░░░░` **9/24 — 37.5%**
+`██████████░░░░░░░░░░░░░░` **10 / 24 — 41.7%**
+
+**One challenge at a time. Building practical cybersecurity skills every day.**
 
 ---
 
 ## 📅 Complete Challenge Tracker
 
-This table tracks all 24 days. Each completed challenge links to its detailed GitHub write-up.
+All 24 Advent of Cyber challenges are tracked below. Completed challenges link to their individual write-ups.
 
-| Day | Challenge | Topics / Focus | Status | Write-up |
+| Day | Challenge | Main Topics | Status | Write-up |
 |---|---|---|---|---|
 | 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/) |
 | 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/) |
@@ -38,7 +49,7 @@ This table tracks all 24 days. Each completed challenge links to its detailed Gi
 | 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
 | 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
 | 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/) |
-| 10 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/) |
 | 11 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 12 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 13 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -58,20 +69,21 @@ This table tracks all 24 days. Each completed challenge links to its detailed Gi
 
 ---
 
-## 📚 Daily Write-ups
+## 📚 Daily Write-ups & Learning Notes
 
-Detailed walkthroughs, commands, answers and key takeaways are organised into individual folders.
+Every completed room is documented with its objectives, investigation process, commands, answers, technical explanations, security lessons, and key takeaways.
 
 ### 🎄 Day 01 — Who's Home?
 
-**Focus:** Windows user account investigation.
+**Focus:** Windows Security and User Account Investigation
 
 Topics:
 - Windows user enumeration.
 - Local Users and Groups.
 - Administrator group membership.
 - Windows Event Viewer.
-- Investigating suspicious accounts.
+- Windows security event IDs.
+- Investigating suspicious user accounts.
 
 📖 [Read Day 01 Write-up](./day-01/)
 
@@ -81,13 +93,13 @@ Topics:
 
 ### 🔑 Day 02 — Key Under the Mat
 
-**Focus:** Password security and credential protection.
+**Focus:** Password Security and Credential Protection
 
 Topics:
 - Weak and strong passwords.
-- Brute-force attacks.
 - Dictionary attacks.
 - Credential stuffing.
+- Password security.
 - Password managers.
 - Multi-factor authentication (MFA).
 
@@ -99,15 +111,16 @@ Topics:
 
 ### 🎣 Day 03 — Gone Phishing
 
-**Focus:** Phishing detection and email security.
+**Focus:** Phishing Detection and Email Security
 
 Topics:
 - Social engineering.
 - Urgency and psychological pressure.
 - Suspicious sender addresses.
 - Lookalike domains.
-- Suspicious URL inspection.
-- Email verification through a second channel.
+- URL inspection.
+- Email header investigation.
+- Verification through a second channel.
 
 📖 [Read Day 03 Write-up](./day-03/)
 
@@ -117,14 +130,14 @@ Topics:
 
 ### 🐧 Day 04 — /home Alone
 
-**Focus:** Linux command-line fundamentals.
+**Focus:** Linux Command-Line Fundamentals
 
 Topics:
 - Linux filesystem navigation.
 - User and hostname identification.
 - System uptime and distribution information.
 - RAM and disk usage.
-- System services using `systemctl`.
+- Linux services using `systemctl`.
 - Apache directories.
 - Bash script investigation.
 
@@ -136,7 +149,7 @@ Topics:
 
 ### 🔎 Day 05 — Open House
 
-**Focus:** Open Source Intelligence (OSINT).
+**Focus:** Open Source Intelligence (OSINT)
 
 Topics:
 - Public website investigation.
@@ -144,7 +157,7 @@ Topics:
 - PDF metadata extraction using ExifTool.
 - Username investigation.
 - Digital footprint analysis.
-- Targeted phishing awareness.
+- Identifying information useful in targeted phishing.
 
 📖 [Read Day 05 Write-up](./day-05/)
 
@@ -154,7 +167,7 @@ Topics:
 
 ### 🤖 Day 06 — hLLM Alone
 
-**Focus:** Large Language Models and AI-assisted security.
+**Focus:** Large Language Models and AI-Assisted Security
 
 Topics:
 - Large Language Models (LLMs).
@@ -163,6 +176,7 @@ Topics:
 - AI hallucinations.
 - Phishing email analysis using AIDE.
 - AI-assisted security research.
+- Critical infrastructure security.
 - Lighthouse sensor security.
 
 📖 [Read Day 06 Write-up](./day-06/)
@@ -173,7 +187,7 @@ Topics:
 
 ### 🌐 Day 07 — Home (Page) Alone
 
-**Focus:** Web fundamentals and HTTP communication.
+**Focus:** Web Fundamentals and HTTP Communication
 
 Topics:
 - HTML, CSS and JavaScript.
@@ -193,7 +207,7 @@ Topics:
 
 ### 🚪 Day 08 — Behind Every Door
 
-**Focus:** Directory brute-forcing and web enumeration.
+**Focus:** Directory Brute-Forcing and Web Enumeration
 
 Topics:
 - Hidden website directories and files.
@@ -214,7 +228,7 @@ Topics:
 
 ### 🏠 Day 09 — Next Door Neighbour
 
-**Focus:** IDOR and broken access control.
+**Focus:** IDOR and Broken Access Control
 
 Topics:
 - Insecure Direct Object References (IDOR).
@@ -232,25 +246,78 @@ Topics:
 
 ---
 
-## 🧠 Skills I'm Developing
+### 🔓 Day 10 — Let Myself In
 
-| Domain | Skills |
+**Focus:** SQL Injection and Authentication Bypass
+
+Topics:
+- SQL Injection (SQLi).
+- Authentication bypass.
+- Vulnerable SQL login queries.
+- SQL tautologies such as `1=1`.
+- SQL comments using `--`.
+- Query manipulation.
+- Parameterised queries.
+- Prepared statements.
+- Secure database interactions.
+
+**Practical investigation:** Examined the Bank of Wareville Admin Portal, used its Query Preview to understand vulnerable SQL construction, and completed the authorised login-bypass exercise.
+
+**Challenge flag:**
+
+```text
+THM{SN34K3D_P45T_TH3_FR0NT_D00R}
+```
+
+📖 [Read Day 10 Write-up](./day-10/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+## 🧠 Skills & Technical Knowledge
+
+The following matrix represents the areas explored through the completed challenges.
+
+| Security Domain | Skills and Concepts |
 |---|---|
 | Windows Security | User enumeration, account investigation, Event Viewer |
 | Authentication | Password security, credential stuffing, MFA |
 | Email Security | Phishing detection, URL inspection, sender verification |
 | Linux | CLI, filesystem navigation, services, Bash |
-| OSINT | Website enumeration, metadata extraction, username investigation |
-| Artificial Intelligence | LLMs, prompt engineering, AI-assisted investigations |
+| OSINT | Website investigation, metadata extraction, digital footprints |
+| Artificial Intelligence | LLMs, next-token prediction, prompt engineering, AI-assisted investigations |
 | Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
-| Web Enumeration | Gobuster, directory brute-forcing, wordlists, hidden resources |
-| Web Application Security | IDOR, broken access control, configuration exposure, CMS authentication |
+| Web Enumeration | Gobuster, directory brute-forcing, wordlists |
+| Web Application Security | IDOR, broken access control, exposed configuration files |
+| Database Security | SQL Injection, authentication bypass, parameterised queries |
 | Defensive Security | Threat identification, security analysis, risk assessment |
 | Documentation | Technical write-ups, investigation notes, reporting |
 
 ---
 
-## 🎯 My Goals
+## 🛠️ Tools & Technologies Explored
+
+| Tool / Technology | Application |
+|---|---|
+| TryHackMe | Hands-on cybersecurity learning |
+| Windows Event Viewer | Windows account and event investigation |
+| Linux Terminal | Command-line investigation |
+| ExifTool | File metadata analysis |
+| Gobuster | Web directory and file enumeration |
+| Wordlists | Directory enumeration |
+| Browser Developer Tools / Page Source | Webpage and request investigation |
+| HTTP | Understanding web communication |
+| DNS | Domain resolution |
+| SQL | Database query fundamentals |
+| CyberChef / Base64 | Encoding and decoding concepts |
+| AI Assistants | LLM and phishing investigation exercises |
+
+---
+
+## 🎯 Learning Goals
+
+### Advent of Cyber Challenge Progress
 
 - [x] Complete Day 01
 - [x] Complete Day 02
@@ -261,21 +328,30 @@ Topics:
 - [x] Complete Day 07
 - [x] Complete Day 08
 - [x] Complete Day 09
-- [ ] Complete all 24 Advent of Cyber challenges
-- [ ] Document all 24 challenges on GitHub
-- [ ] Publish daily cybersecurity learning updates on LinkedIn
-- [ ] Improve hands-on cybersecurity and investigation skills
-- [ ] Build a consistent cybersecurity portfolio
+- [x] Complete Day 10
+- [ ] Complete Day 11–24
+
+### Portfolio Goals
+
+- [ ] Complete all 24 Advent of Cyber challenges.
+- [ ] Publish all 24 detailed GitHub write-ups.
+- [ ] Keep the live write-up website updated.
+- [ ] Publish daily cybersecurity learning updates on LinkedIn.
+- [ ] Improve practical web application security knowledge.
+- [ ] Strengthen cybersecurity investigation and reporting skills.
+- [ ] Build a consistent cybersecurity portfolio.
 
 ---
 
-## 🌐 Useful Links
+## 🌐 Connect & Follow My Journey
 
-- 💻 [GitHub Profile](https://github.com/arpitkumar28)
-- 🔐 [TryHackMe Profile — ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)
-- 🎄 [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
-- 💼 [LinkedIn Profile](https://www.linkedin.com/in/arpitkumar0211)
-- 🌍 [Live Write-ups Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
+| Platform | Profile / Project |
+|---|---|
+| 💻 GitHub | [github.com/arpitkumar28](https://github.com/arpitkumar28) |
+| 🔐 TryHackMe | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28) |
+| 💼 LinkedIn | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/) |
+| 🎄 Advent of Cyber | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) |
+| 🌍 Live Write-ups | [Advent of Cyber Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
 
 ---
 
@@ -306,41 +382,51 @@ Advent-of-Cyber-2026/
 │   └── index.md
 ├── day-09/
 │   └── index.md
+├── day-10/
+│   └── index.md
 │
 └── day-XX/
     └── index.md
 ```
 
-Future challenge folders will follow the same naming convention: `day-10`, `day-11`, through `day-24`.
+**Naming convention:** Every daily write-up uses the same folder structure, from `day-01` through `day-24`.
 
 ---
 
-## 🔄 Daily Update Process
+## 🔄 Daily Documentation Workflow
 
 For every new Advent of Cyber challenge:
 
-1. Complete the TryHackMe room and verify the answers.
-2. Create a detailed write-up in `day-XX/index.md`.
-3. Replace that day's placeholder in the Challenge Tracker.
-4. Add the new write-up link and challenge topics.
-5. Update the progress badge and completion percentage.
-6. Update the Daily Write-ups section.
-7. Update the completed goals checklist.
-8. Add the new page to `sitemap.xml`.
-9. Publish a LinkedIn post about the challenge.
+1. Complete the TryHackMe room.
+2. Verify all accepted answers and challenge flags.
+3. Create a detailed write-up in `day-XX/index.md`.
+4. Update the corresponding challenge tracker row.
+5. Add the day's topics and key learning points.
+6. Update the progress badge, percentage and progress bar.
+7. Add the daily write-up section.
+8. Update the skills and tools sections where relevant.
+9. Mark the corresponding goal as completed.
+10. Add the new page to `sitemap.xml`.
+11. Publish a LinkedIn post with the learning summary and relevant links.
 
-This keeps the repository, website and learning progress organised throughout all 24 days.
+This workflow keeps the repository, live website, progress tracker and professional learning updates consistent throughout all 24 days.
 
 ---
 
 ## ⚠️ Disclaimer
 
-This repository contains personal learning notes, challenge walkthroughs and observations for educational purposes.
+This repository contains personal learning notes, technical explanations, challenge walkthroughs and observations for educational purposes.
 
-All TryHackMe materials, trademarks and intellectual property belong to their respective owners. These notes are intended to document my learning journey and should be used in accordance with TryHackMe's room rules.
+All TryHackMe materials, trademarks and intellectual property belong to their respective owners. These notes document my personal learning journey and should be used in accordance with TryHackMe's room rules.
+
+Practical security testing described here is intended for authorised learning environments and systems where permission has been granted.
 
 ---
 
-**Learning cybersecurity one challenge at a time. 🚀**
+<p align="center">
+  <strong>10 Days Completed. 14 More to Go.</strong>
+  <br>
+  Learning cybersecurity one challenge at a time. 🚀
+</p>
 
-#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #LearningJourney
+#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #WebSecurity #LearningJourney
