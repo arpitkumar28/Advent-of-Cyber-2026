@@ -71,7 +71,7 @@ All 24 Advent of Cyber challenges are tracked below. Completed challenges link t
 
 ## 📚 Daily Write-ups & Learning Notes
 
-Every completed room is documented with its objectives, investigation process, commands, answers, technical explanations, security lessons, and key takeaways.
+Each completed room is documented with its objectives, investigation process, commands, answers, technical explanations, security lessons, and key takeaways.
 
 ### 🎄 Day 01 — Who's Home?
 
@@ -271,7 +271,7 @@ Topics:
 - Prepared statements.
 - Secure database interactions.
 
-**Practical investigation:** Examined the Bank of Wareville Admin Portal, used its Query Preview to understand vulnerable SQL construction, and completed the authorised login-bypass exercise.
+**Practical investigation:** Examined the Bank of Wareville Admin Portal, studied its Query Preview, and completed the authorised SQL injection login-bypass exercise.
 
 **Challenge flag:**
 
@@ -291,7 +291,6 @@ THM{SN34K3D_P45T_TH3_FR0NT_D00R}
 
 Topics:
 
-- Large Language Model security.
 - System prompts and context windows.
 - Direct prompt injection.
 - Indirect prompt injection.
@@ -300,9 +299,9 @@ Topics:
 - Confidential information exposure.
 - Input classification.
 - Output filtering.
-- Secure AI application design.
+- Protecting sensitive information in AI applications.
 
-**Practical investigation:** Interacted with WarevilleBot, tested its normal behaviour and restrictions, and successfully demonstrated direct prompt injection using an authority-style instruction.
+**Practical investigation:** Interacted with WarevilleBot, tested its normal behaviour and restrictions, and demonstrated direct prompt injection using an authority-style instruction.
 
 **Challenge flag:**
 
@@ -318,21 +317,21 @@ THM{Pr0mpt_1nj3ct10n_W4r3v1ll3}
 
 ## 🧠 Skills & Technical Knowledge
 
-| Security Domain          | Skills and Concepts                                                         |
-| ------------------------ | --------------------------------------------------------------------------- |
-| Windows Security         | User enumeration, account investigation, Event Viewer                       |
-| Authentication           | Password security, credential stuffing, MFA                                 |
-| Email Security           | Phishing detection, URL inspection, sender verification                     |
-| Linux                    | CLI, filesystem navigation, services, Bash                                  |
-| OSINT                    | Website investigation, metadata extraction, digital footprints              |
-| Artificial Intelligence  | LLMs, next-token prediction, prompt engineering, AI-assisted investigations |
-| AI Security              | Prompt injection, context windows, input classification, output filtering   |
-| Web Fundamentals         | HTML, CSS, JavaScript, DNS, HTTP, HTTPS                                     |
-| Web Enumeration          | Gobuster, directory brute-forcing, wordlists                                |
-| Web Application Security | IDOR, broken access control, exposed configuration files                    |
-| Database Security        | SQL Injection, authentication bypass, parameterised queries                 |
-| Defensive Security       | Threat identification, security analysis, risk assessment                   |
-| Documentation            | Technical write-ups, investigation notes, reporting                         |
+| Security Domain          | Skills and Concepts                                                       |
+| ------------------------ | ------------------------------------------------------------------------- |
+| Windows Security         | User enumeration, account investigation, Event Viewer                     |
+| Authentication           | Password security, credential stuffing, MFA                               |
+| Email Security           | Phishing detection, URL inspection, sender verification                   |
+| Linux                    | CLI, filesystem navigation, services, Bash                                |
+| OSINT                    | Website investigation, metadata extraction, digital footprints            |
+| Artificial Intelligence  | LLMs, next-token prediction, prompt engineering                           |
+| AI Security              | Prompt injection, context windows, input classification, output filtering |
+| Web Fundamentals         | HTML, CSS, JavaScript, DNS, HTTP, HTTPS                                   |
+| Web Enumeration          | Gobuster, directory brute-forcing, wordlists                              |
+| Web Application Security | IDOR, broken access control, exposed configuration files                  |
+| Database Security        | SQL Injection, authentication bypass, parameterised queries               |
+| Defensive Security       | Threat identification, security analysis, risk assessment                 |
+| Documentation            | Technical write-ups, investigation notes, reporting                       |
 
 ---
 
@@ -434,7 +433,7 @@ Advent-of-Cyber-2026/
     └── index.md
 ```
 
-**Naming convention:** Every daily write-up uses the same folder structure, from `day-01` through `day-24`.
+**Naming convention:** Every daily write-up follows the same folder structure, from `day-01` through `day-24`.
 
 ---
 
