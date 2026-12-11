@@ -1,34 +1,34 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="Advent of Cyber 2026">
-  <img src="https://img.shields.io/badge/Progress-10%2F24-brightgreen?style=for-the-badge" alt="10 of 24 completed">
-  <img src="https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge" alt="In progress">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="Advent of Cyber 2026">
+&#x20; \<img src="[https://img.shields.io/badge/Progress-11%2F24-brightgreen?style=for-the-badge](https://img.shields.io/badge/Progress-11%2F24-brightgreen?style=for-the-badge)" alt="11 of 24 completed">
+&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)" alt="In progress">
+\</p>
 
 > My 24-day cybersecurity learning journey through TryHackMe Advent of Cyber 2026. Exploring practical security concepts, investigating vulnerabilities, solving hands-on challenges, and documenting every day's learning.
 
-<p align="center">
-  <a href="https://tryhackme.com/p/ArpitKumar28">TryHackMe Profile</a> •
-  <a href="https://github.com/arpitkumar28">GitHub Profile</a> •
-  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://tryhackme.com/p/ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)">TryHackMe Profile\</a> •
+&#x20; \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">GitHub Profile\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">LinkedIn\</a>
+\</p>
 
 ---
 
 ## 📊 Journey Dashboard
 
-| Metric | Current Progress |
-|---|---:|
-| Total Challenges | 24 |
-| Completed Challenges | **10** |
-| Remaining Challenges | 14 |
-| Overall Completion | **41.7%** |
-| Current Milestone | Day 10 completed |
+| Metric               | Current Progress |
+| -------------------- | ---------------: |
+| Total Challenges     |               24 |
+| Completed Challenges |           **11** |
+| Remaining Challenges |               13 |
+| Overall Completion   |        **45.8%** |
+| Current Milestone    | Day 11 completed |
 
 **Overall progress**
 
-`██████████░░░░░░░░░░░░░░` **10 / 24 — 41.7%**
+`███████████░░░░░░░░░░░░░` **11 / 24 — 45.8%**
 
 **One challenge at a time. Building practical cybersecurity skills every day.**
 
@@ -38,32 +38,32 @@
 
 All 24 Advent of Cyber challenges are tracked below. Completed challenges link to their individual write-ups.
 
-| Day | Challenge | Main Topics | Status | Write-up |
-|---|---|---|---|---|
-| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/) |
-| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/) |
-| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed | [Read](./day-03/) |
-| 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/) |
-| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/) |
-| 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/) |
-| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
-| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
-| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/) |
-| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/) |
-| 11 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 12 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 13 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 14 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 15 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 21 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 22 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 23 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 24 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| Day | Challenge           | Main Topics                                               | Status      | Write-up          |
+| --- | ------------------- | --------------------------------------------------------- | ----------- | ----------------- |
+| 01  | Who's Home?         | Windows Security, User Enumeration, Event Logs            | ✅ Completed | [Read](./day-01/) |
+| 02  | Key Under the Mat   | Password Security, Credential Stuffing, MFA               | ✅ Completed | [Read](./day-02/) |
+| 03  | Gone Phishing       | Phishing, Social Engineering, Email Security              | ✅ Completed | [Read](./day-03/) |
+| 04  | /home Alone         | Linux CLI, Filesystem, System Services, Bash              | ✅ Completed | [Read](./day-04/) |
+| 05  | Open House          | OSINT, Website Enumeration, PDF Metadata                  | ✅ Completed | [Read](./day-05/) |
+| 06  | hLLM Alone          | LLMs, Next-Token Prediction, AI Security                  | ✅ Completed | [Read](./day-06/) |
+| 07  | Home (Page) Alone   | HTML, CSS, JavaScript, DNS, HTTP                          | ✅ Completed | [Read](./day-07/) |
+| 08  | Behind Every Door   | Gobuster, Directory Brute-Forcing, Web Enumeration        | ✅ Completed | [Read](./day-08/) |
+| 09  | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration          | ✅ Completed | [Read](./day-09/) |
+| 10  | Let Myself In       | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/) |
+| 11  | Say the Magic Words | Prompt Injection, LLM Security, AI Security               | ✅ Completed | [Read](./day-11/) |
+| 12  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 13  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 14  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 15  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 16  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 17  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 18  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 19  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 20  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 21  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 22  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 23  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
+| 24  | Upcoming Challenge  | To be updated                                             | ⏳ Pending   | —                 |
 
 **Legend:** ✅ Completed · 🔄 In Progress · ⏳ Pending
 
@@ -78,6 +78,7 @@ Every completed room is documented with its objectives, investigation process, c
 **Focus:** Windows Security and User Account Investigation
 
 Topics:
+
 - Windows user enumeration.
 - Local Users and Groups.
 - Administrator group membership.
@@ -96,6 +97,7 @@ Topics:
 **Focus:** Password Security and Credential Protection
 
 Topics:
+
 - Weak and strong passwords.
 - Dictionary attacks.
 - Credential stuffing.
@@ -114,6 +116,7 @@ Topics:
 **Focus:** Phishing Detection and Email Security
 
 Topics:
+
 - Social engineering.
 - Urgency and psychological pressure.
 - Suspicious sender addresses.
@@ -133,6 +136,7 @@ Topics:
 **Focus:** Linux Command-Line Fundamentals
 
 Topics:
+
 - Linux filesystem navigation.
 - User and hostname identification.
 - System uptime and distribution information.
@@ -152,6 +156,7 @@ Topics:
 **Focus:** Open Source Intelligence (OSINT)
 
 Topics:
+
 - Public website investigation.
 - `robots.txt` discovery.
 - PDF metadata extraction using ExifTool.
@@ -170,6 +175,7 @@ Topics:
 **Focus:** Large Language Models and AI-Assisted Security
 
 Topics:
+
 - Large Language Models (LLMs).
 - Next-token prediction.
 - Transformer architecture.
@@ -190,6 +196,7 @@ Topics:
 **Focus:** Web Fundamentals and HTTP Communication
 
 Topics:
+
 - HTML, CSS and JavaScript.
 - Webpage structure and styling.
 - DNS resolution.
@@ -210,6 +217,7 @@ Topics:
 **Focus:** Directory Brute-Forcing and Web Enumeration
 
 Topics:
+
 - Hidden website directories and files.
 - Directory brute-forcing.
 - Gobuster.
@@ -231,6 +239,7 @@ Topics:
 **Focus:** IDOR and Broken Access Control
 
 Topics:
+
 - Insecure Direct Object References (IDOR).
 - Identifying URL parameters.
 - Manipulating object identifiers in an authorised lab.
@@ -251,6 +260,7 @@ Topics:
 **Focus:** SQL Injection and Authentication Bypass
 
 Topics:
+
 - SQL Injection (SQLi).
 - Authentication bypass.
 - Vulnerable SQL login queries.
@@ -275,43 +285,74 @@ THM{SN34K3D_P45T_TH3_FR0NT_D00R}
 
 ---
 
+### 🧠 Day 11 — Say the Magic Words
+
+**Focus:** Prompt Injection and AI Security
+
+Topics:
+
+- Large Language Model security.
+- System prompts and context windows.
+- Direct prompt injection.
+- Indirect prompt injection.
+- Chatbot boundary testing.
+- AI instruction manipulation.
+- Confidential information exposure.
+- Input classification.
+- Output filtering.
+- Secure AI application design.
+
+**Practical investigation:** Interacted with WarevilleBot, tested its normal behaviour and restrictions, and successfully demonstrated direct prompt injection using an authority-style instruction.
+
+**Challenge flag:**
+
+```text
+THM{Pr0mpt_1nj3ct10n_W4r3v1ll3}
+```
+
+📖 [Read Day 11 Write-up](./day-11/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
 ## 🧠 Skills & Technical Knowledge
 
-The following matrix represents the areas explored through the completed challenges.
-
-| Security Domain | Skills and Concepts |
-|---|---|
-| Windows Security | User enumeration, account investigation, Event Viewer |
-| Authentication | Password security, credential stuffing, MFA |
-| Email Security | Phishing detection, URL inspection, sender verification |
-| Linux | CLI, filesystem navigation, services, Bash |
-| OSINT | Website investigation, metadata extraction, digital footprints |
-| Artificial Intelligence | LLMs, next-token prediction, prompt engineering, AI-assisted investigations |
-| Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
-| Web Enumeration | Gobuster, directory brute-forcing, wordlists |
-| Web Application Security | IDOR, broken access control, exposed configuration files |
-| Database Security | SQL Injection, authentication bypass, parameterised queries |
-| Defensive Security | Threat identification, security analysis, risk assessment |
-| Documentation | Technical write-ups, investigation notes, reporting |
+| Security Domain          | Skills and Concepts                                                         |
+| ------------------------ | --------------------------------------------------------------------------- |
+| Windows Security         | User enumeration, account investigation, Event Viewer                       |
+| Authentication           | Password security, credential stuffing, MFA                                 |
+| Email Security           | Phishing detection, URL inspection, sender verification                     |
+| Linux                    | CLI, filesystem navigation, services, Bash                                  |
+| OSINT                    | Website investigation, metadata extraction, digital footprints              |
+| Artificial Intelligence  | LLMs, next-token prediction, prompt engineering, AI-assisted investigations |
+| AI Security              | Prompt injection, context windows, input classification, output filtering   |
+| Web Fundamentals         | HTML, CSS, JavaScript, DNS, HTTP, HTTPS                                     |
+| Web Enumeration          | Gobuster, directory brute-forcing, wordlists                                |
+| Web Application Security | IDOR, broken access control, exposed configuration files                    |
+| Database Security        | SQL Injection, authentication bypass, parameterised queries                 |
+| Defensive Security       | Threat identification, security analysis, risk assessment                   |
+| Documentation            | Technical write-ups, investigation notes, reporting                         |
 
 ---
 
 ## 🛠️ Tools & Technologies Explored
 
-| Tool / Technology | Application |
-|---|---|
-| TryHackMe | Hands-on cybersecurity learning |
-| Windows Event Viewer | Windows account and event investigation |
-| Linux Terminal | Command-line investigation |
-| ExifTool | File metadata analysis |
-| Gobuster | Web directory and file enumeration |
-| Wordlists | Directory enumeration |
-| Browser Developer Tools / Page Source | Webpage and request investigation |
-| HTTP | Understanding web communication |
-| DNS | Domain resolution |
-| SQL | Database query fundamentals |
-| CyberChef / Base64 | Encoding and decoding concepts |
-| AI Assistants | LLM and phishing investigation exercises |
+| Tool / Technology     | Application                              |
+| --------------------- | ---------------------------------------- |
+| TryHackMe             | Hands-on cybersecurity learning          |
+| Windows Event Viewer  | Windows account and event investigation  |
+| Linux Terminal        | Command-line investigation               |
+| ExifTool              | File metadata analysis                   |
+| Gobuster              | Web directory and file enumeration       |
+| Wordlists             | Directory enumeration                    |
+| Browser / Page Source | Webpage and request investigation        |
+| HTTP                  | Understanding web communication          |
+| DNS                   | Domain resolution                        |
+| SQL                   | Database query fundamentals              |
+| CyberChef / Base64    | Encoding and decoding concepts           |
+| AI Assistants         | LLM and phishing investigation exercises |
+| WarevilleBot          | Prompt injection and AI security lab     |
 
 ---
 
@@ -329,7 +370,8 @@ The following matrix represents the areas explored through the completed challen
 - [x] Complete Day 08
 - [x] Complete Day 09
 - [x] Complete Day 10
-- [ ] Complete Day 11–24
+- [x] Complete Day 11
+- [ ] Complete Day 12–24
 
 ### Portfolio Goals
 
@@ -338,20 +380,21 @@ The following matrix represents the areas explored through the completed challen
 - [ ] Keep the live write-up website updated.
 - [ ] Publish daily cybersecurity learning updates on LinkedIn.
 - [ ] Improve practical web application security knowledge.
-- [ ] Strengthen cybersecurity investigation and reporting skills.
+- [ ] Strengthen AI and application security knowledge.
+- [ ] Improve cybersecurity investigation and reporting skills.
 - [ ] Build a consistent cybersecurity portfolio.
 
 ---
 
 ## 🌐 Connect & Follow My Journey
 
-| Platform | Profile / Project |
-|---|---|
-| 💻 GitHub | [github.com/arpitkumar28](https://github.com/arpitkumar28) |
-| 🔐 TryHackMe | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28) |
-| 💼 LinkedIn | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/) |
-| 🎄 Advent of Cyber | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) |
-| 🌍 Live Write-ups | [Advent of Cyber Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
+| Platform           | Profile / Project                                                               |
+| ------------------ | ------------------------------------------------------------------------------- |
+| 💻 GitHub          | [github.com/arpitkumar28](https://github.com/arpitkumar28)                      |
+| 🔐 TryHackMe       | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)                            |
+| 💼 LinkedIn        | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/)                      |
+| 🎄 Advent of Cyber | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)         |
+| 🌍 Live Write-ups  | [Advent of Cyber Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
 
 ---
 
@@ -383,6 +426,8 @@ Advent-of-Cyber-2026/
 ├── day-09/
 │   └── index.md
 ├── day-10/
+│   └── index.md
+├── day-11/
 │   └── index.md
 │
 └── day-XX/
@@ -423,10 +468,6 @@ Practical security testing described here is intended for authorised learning en
 
 ---
 
-<p align="center">
-  <strong>10 Days Completed. 14 More to Go.</strong>
-  <br>
-  Learning cybersecurity one challenge at a time. 🚀
-</p>
+\<p align="center">   \<strong>11 Days Completed. 13 More to Go.\</strong>   \<br>   Learning cybersecurity one challenge at a time. 🚀 \</p>
 
-#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #WebSecurity #LearningJourney
+\#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #AISecurity #WebSecurity #LearningJourney
