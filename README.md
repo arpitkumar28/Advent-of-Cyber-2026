@@ -1,13 +1,8 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
-![Advent of Cyber 2026](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Daily Progress](https://img.shields.io/badge/Daily%20Progress-15%2F24-brightgreen?style=for-the-badge)
-![SideQuests](https://img.shields.io/badge/SideQuests-4%2F4-success?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
+My 24-day cybersecurity learning journey through **TryHackMe Advent of Cyber 2026**. Exploring practical security concepts, investigating vulnerabilities, solving hands-on challenges, and documenting every day's learning.
 
-> My 24-day cybersecurity learning journey through TryHackMe Advent of Cyber 2026. Exploring practical security concepts, investigating vulnerabilities, solving hands-on challenges, and documenting every day's learning.
-
-**[TryHackMe Profile](https://tryhackme.com/p/ArpitKumar28)** • **[GitHub Profile](https://github.com/arpitkumar28)** • **[LinkedIn](https://www.linkedin.com/in/arpitkumar0211/)**
+[TryHackMe Profile](https://tryhackme.com/p/ArpitKumar28) • [GitHub Profile](https://github.com/arpitkumar28) • [LinkedIn](https://www.linkedin.com/in/arpitkumar0211/)
 
 ---
 
@@ -16,13 +11,14 @@
 | Metric | Current Progress |
 |---|---:|
 | Total Daily Challenges | 24 |
-| Completed Daily Challenges | **15** |
-| Remaining Daily Challenges | **9** |
-| Daily Completion | **62.5%** |
-| Completed Cypher Creek SideQuests | **4/4** |
-| SideQuest Completion | **100%** |
+| Completed Daily Challenges | 15 |
+| Remaining Daily Challenges | 9 |
+| Daily Completion | 62.5% |
+| Completed Cypher Creek SideQuests | 5/5 |
+| SideQuest Completion | 100% |
+| Total SideQuest Points | 300 |
 | Latest Completed Daily Challenge | Day 15 — Who Turned Out the Lights? |
-| Latest Completed SideQuest | SQ4 — Hand-Me-Down |
+| Latest Completed SideQuest | SQ5 — Silent Night |
 
 ### Daily Advent of Cyber Progress
 
@@ -30,33 +26,33 @@
 
 ### Cypher Creek SideQuest Progress
 
-`████████████████████` **4 / 4 — 100%**
+`████████████████████` **5 / 5 — 100%**
 
-**One challenge at a time. Building practical cybersecurity skills every day.**
+One challenge at a time. Building practical cybersecurity skills every day.
 
 ---
 
-## 📅 Complete Daily Challenge Tracker
+# 📅 Complete Daily Challenge Tracker
 
-All 24 Advent of Cyber daily challenges are tracked below. Completed challenges link to their individual technical write-ups.
+All 24 Advent of Cyber daily challenges are tracked below. Each completed challenge has its own technical write-up.
 
 | Day | Challenge | Main Topics | Status | Write-up |
 |---|---|---|---|---|
-| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/) |
-| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/) |
-| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed | [Read](./day-03/) |
-| 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/) |
-| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/) |
-| 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/) |
-| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
-| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
-| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/) |
-| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/) |
-| 11 | Say the Magic Words | Prompt Injection, LLM Security, AI Security | ✅ Completed | [Read](./day-11/) |
-| 12 | Last Cookie Standing | Race Conditions, Concurrent Requests, Backend Security | ✅ Completed | [Read](./day-12/) |
-| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis, Alert Triage | ✅ Completed | [Read](./day-13/) |
-| 14 | The Pickpocket | Malware Awareness, Info Stealers, Password Security, MFA | ✅ Completed | [Read](./day-14/) |
-| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Traffic Analysis | ✅ Completed | [Read](./day-15/) |
+| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/index.md) |
+| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/index.md) |
+| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed | [Read](./day-03/index.md) |
+| 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/index.md) |
+| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/index.md) |
+| 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/index.md) |
+| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/index.md) |
+| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/index.md) |
+| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/index.md) |
+| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/index.md) |
+| 11 | Say the Magic Words | Prompt Injection, LLM Security, AI Security | ✅ Completed | [Read](./day-11/index.md) |
+| 12 | Last Cookie Standing | Race Conditions, Concurrent Requests, Backend Security | ✅ Completed | [Read](./day-12/index.md) |
+| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis, Alert Triage | ✅ Completed | [Read](./day-13/index.md) |
+| 14 | The Pickpocket | Malware Awareness, Info Stealers, Password Security, MFA | ✅ Completed | [Read](./day-14/index.md) |
+| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Traffic Analysis | ✅ Completed | [Read](./day-15/index.md) |
 | 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -75,30 +71,31 @@ All 24 Advent of Cyber daily challenges are tracked below. Completed challenges 
 
 Cypher Creek SideQuests are tracked separately from the regular 24-day Advent of Cyber challenges.
 
-Completing a SideQuest does **not** increase the daily Advent of Cyber progress shown above.
+Completing a SideQuest does not increase the daily Advent of Cyber progress shown above.
 
 ## SideQuest Tracker
 
-| Challenge | Focus | Category | Difficulty | Points | Status | Write-up |
+| SideQuest | Focus | Category | Difficulty | Points | Status | Write-up |
 |---|---|---|---|---:|---|---|
-| SQ1: The Unwinnable Game | Client-side score validation, command injection, Linux enumeration and privilege escalation | Boot 2 Root | Easy | 30 | ✅ Completed — 100% | [Read SQ1](./side-quests/sq1-the-unwinnable-game/index.md) |
-| SQ2: Box Office | MP4 container inspection, hidden ELF-header recovery and file reconstruction | File Forensics | Medium | 30 | ✅ Completed — 100% | [Read SQ2](./side-quests/sq2-box-office/index.md) |
-| SQ3: Doctors Orders | OSINT, DICOM investigation, command injection and Linux privilege escalation | OSINT + Priv Esc | Medium | 60 | ✅ Completed — 100% | [Read SQ3](./side-quests/sq3-doctors-orders/index.md) |
-| SQ4: Hand-Me-Down | Windows reverse engineering, crash dump analysis, service investigation and handle inheritance | Windows Reverse Engineering | Medium | 60 | ✅ Completed — 100% | [Read SQ4](./side-quests/sq4-hand-me-down/index.md) |
+| SQ1 — The Unwinnable Game | Client-side validation, command injection, Linux enumeration and privilege escalation | Boot 2 Root | Easy | 30 | ✅ Completed — 100% | [Read SQ1](./side-quests/sq1-the-unwinnable-game/index.md) |
+| SQ2 — Box Office | MP4 container inspection, hidden ELF-header recovery and file reconstruction | File Forensics | Medium | 30 | ✅ Completed — 100% | [Read SQ2](./side-quests/sq2-box-office/index.md) |
+| SQ3 — Doctors Orders | OSINT, DICOM investigation, command injection and Linux privilege escalation | OSINT + Priv Esc | Medium | 60 | ✅ Completed — 100% | [Read SQ3](./side-quests/sq3-doctors-orders/index.md) |
+| SQ4 — Hand-Me-Down | Windows reverse engineering, crash dump analysis, service investigation and handle inheritance | Windows Reverse Engineering | Medium | 60 | ✅ Completed — 100% | [Read SQ4](./side-quests/sq4-hand-me-down/index.md) |
+| SQ5 — Silent Night | Windows memory forensics, DLL side-loading, reverse engineering, TLS and RC4 analysis | Forensics | Hard | 120 | ✅ Completed — 100% | [Read SQ5](./side-quests/sq5-silent-night/index.md) |
 
-### SideQuest Summary
+## SideQuest Summary
 
 | Metric | Result |
 |---|---:|
-| Total SideQuests Completed | **4** |
-| Total SideQuest Room Points | **180** |
-| Completed Rooms | **4/4** |
-| Completion Rate | **100%** |
-| Latest SideQuest | SQ4 — Hand-Me-Down |
+| Total SideQuests Completed | 5 |
+| Total SideQuest Room Points | 300 |
+| Completed Rooms | 5/5 |
+| Completion Rate | 100% |
+| Latest SideQuest | SQ5 — Silent Night |
 
 ---
 
-## 🎮 SQ1 — The Unwinnable Game
+# 🎮 SQ1 — The Unwinnable Game
 
 **Category:** Boot 2 Root  
 **Difficulty:** Easy  
@@ -107,14 +104,14 @@ Completing a SideQuest does **not** increase the daily Advent of Cyber progress 
 
 ### Objective
 
-Take back the town's files, gain access to the machine behind the ransom portal, and identify who operates the relay.
+Investigate the game, recover the town's files, gain access to the machine behind the ransom portal, and identify who operates the relay.
 
 ### Investigation Summary
 
 - Examined the browser-based game and its client-side score-validation flow.
 - Investigated the file-recovery feature and the path from web input to operating-system command execution.
 - Enumerated the relay user's environment and inspected application files and notes.
-- Analysed the deterministic credential-generation logic used for the operator account.
+- Analysed deterministic credential-generation logic.
 - Investigated the privileged maintenance workflow and the trust boundary around scripts it processes.
 
 ### Key Technical Concepts
@@ -149,7 +146,7 @@ Take back the town's files, gain access to the machine behind the ransom portal,
 
 ---
 
-## 🎟️ SQ2 — Box Office
+# 🎟️ SQ2 — Box Office
 
 **Category:** File Forensics  
 **Difficulty:** Medium  
@@ -164,7 +161,7 @@ Recover the code hidden inside the Bandit Yeti's video message.
 
 - Inspected the supplied MP4 file and its container structure.
 - Located a trailing `free` box containing a hidden message and hexadecimal data.
-- Identified the ELF magic bytes (`7f 45 4c 46`) in the embedded data.
+- Identified ELF magic bytes (`7f 45 4c 46`) in the embedded data.
 - Recovered the 64-byte ELF header.
 - Restored the ELF header at the beginning of the original file while preserving the remaining data.
 - Validated the recovered executable using `file` and `readelf`.
@@ -186,9 +183,7 @@ Recover the code hidden inside the Bandit Yeti's video message.
 <details>
 <summary>🔐 Reveal SQ2 answer</summary>
 
-```text
-BCA-BGHCD
-```
+`BCA-BGHCD`
 
 </details>
 
@@ -200,7 +195,7 @@ BCA-BGHCD
 
 ---
 
-## 🩺 SQ3 — Doctors Orders
+# 🩺 SQ3 — Doctors Orders
 
 **Category:** OSINT + Privilege Escalation  
 **Difficulty:** Medium  
@@ -214,13 +209,13 @@ Investigate the targeting of Cypher Creek Clinic through OSINT, retrace the atta
 ### Investigation Summary
 
 - Used OSINT to identify the attacker profile and correlate information across Cypher Creek services.
-- Traced the attacker's online activity and investigated clinic-related information.
+- Traced online activity and investigated clinic-related information.
 - Examined DICOM configuration and identified the Called AE Title.
 - Investigated the DICOM communication service.
 - Analysed the lab's DICOM-based command-injection path.
 - Obtained the initial `orthanc` foothold.
 - Investigated the Linux host and its scheduled backup workflow.
-- Analysed the unsafe tar wildcard handling involved in the privilege-escalation path.
+- Analysed unsafe tar wildcard handling involved in privilege escalation.
 
 ### Key Technical Concepts
 
@@ -254,7 +249,7 @@ Investigate the targeting of Cypher Creek Clinic through OSINT, retrace the atta
 
 ---
 
-## 🪟 SQ4 — Hand-Me-Down
+# 🪟 SQ4 — Hand-Me-Down
 
 **Category:** Windows Reverse Engineering  
 **Difficulty:** Medium  
@@ -278,10 +273,10 @@ The objectives were to:
 
 - Connected to the isolated Windows lab machine using the provided standard account.
 - Investigated the Timberline Device Health monitoring application.
-- Examined application files, service configuration and crash dump artifacts.
+- Examined application files, service configuration and crash dump artefacts.
 - Analysed the crash dump to recover the monitoring agent's licence key.
 - Investigated the Windows service running with LocalSystem privileges.
-- Examined the debug-mode functionality and the marker file used to activate it.
+- Examined debug-mode functionality and the marker file used to activate it.
 - Investigated the tray process and its relationship with the privileged service.
 - Examined Windows process handles and identified unsafe handle inheritance.
 - Followed the privilege-escalation path involving the inherited handle to the privileged process.
@@ -310,7 +305,7 @@ The objectives were to:
 | Target | `TBL-JUMP-01` |
 | Application | Timberline Device Health |
 | Initial account | Standard user `testuser` |
-| Service | `TimberlineDHS` |
+| Service | TimberlineDHS |
 | Service privilege | LocalSystem |
 | Crash dump | Used to investigate exposed process memory |
 | Debug marker | `TDHADEBUG.log` |
@@ -322,15 +317,11 @@ The objectives were to:
 
 **1. Crash Dump Exposure**
 
-Crash dumps may contain sensitive information from process memory, including environment variables, configuration data and secrets.
-
-If crash dumps are accessible to ordinary users, they can expose information that should remain protected.
+Crash dumps may contain sensitive information from process memory, including environment variables, configuration data and secrets. If crash dumps are accessible to ordinary users, they can expose information that should remain protected.
 
 **2. Privileged Windows Services**
 
-A Windows service running as LocalSystem has highly privileged access to the operating system.
-
-Service functionality must be carefully separated from the permissions granted to interactive users.
+A Windows service running as LocalSystem has highly privileged access to the operating system. Service functionality must be carefully separated from the permissions granted to interactive users.
 
 **3. Debug Mode Abuse**
 
@@ -338,9 +329,7 @@ A debug feature becomes a security problem when an ordinary user can activate pr
 
 **4. Process Handle Inheritance**
 
-Windows process handles are security-sensitive capabilities.
-
-A privileged service can unintentionally expose access to itself when it creates a child process with unsafe handle inheritance.
+Windows process handles are security-sensitive capabilities. A privileged service can unintentionally expose access to itself when it creates a child process with unsafe handle inheritance.
 
 **5. Privilege Escalation**
 
@@ -351,24 +340,18 @@ The challenge demonstrates how a low-privilege process can abuse a leaked handle
 <details>
 <summary>🔐 Reveal SQ4 licence key — user flag</summary>
 
-```text
-THM{cr4sh_dump5_n3v3r_f0rg3t}
-```
+`THM{cr4sh_dump5_n3v3r_f0rg3t}`
 
 </details>
 
 <details>
 <summary>🔐 Reveal SQ4 root flag</summary>
 
-```text
-THM{4_d00r_k3pt_0p3n_f0r_y}
-```
+`THM{4_d00r_k3pt_0p3n_f0r_y}`
 
 </details>
 
 ### SOC Analyst / Blue Team Relevance
-
-This challenge connects Windows reverse engineering with endpoint monitoring and detection engineering.
 
 A SOC Analyst should investigate:
 
@@ -380,18 +363,17 @@ A SOC Analyst should investigate:
 - Unexpected process-access and handle activity.
 - Privileged services interacting with low-privilege processes.
 - Applications with unsafe handle inheritance.
-- Unusual process manipulation activity.
 
 ### Defensive Recommendations
 
-1. Restrict crash dump access to SYSTEM and authorised administrators.
-2. Avoid exposing secrets through environment variables when possible.
-3. Apply appropriate ACLs to application directories.
-4. Prevent standard users from activating privileged debug functionality.
-5. Disable handle inheritance unless it is required.
-6. Use explicit handle allowlists when creating child processes.
-7. Grant process handles only the access rights they require.
-8. Monitor unusual process creation and process-access activity.
+- Restrict crash dump access to SYSTEM and authorised administrators.
+- Avoid exposing secrets through environment variables when possible.
+- Apply appropriate ACLs to application directories.
+- Prevent standard users from activating privileged debug functionality.
+- Disable handle inheritance unless required.
+- Use explicit handle allowlists when creating child processes.
+- Grant process handles only the access rights they require.
+- Monitor unusual process creation and process-access activity.
 
 **Room:** TryHackMe — SQ4: Hand-Me-Down
 
@@ -400,6 +382,170 @@ A SOC Analyst should investigate:
 **Completion:** ✅ 100%
 
 **Achievement:** +52 XP and +12 XP bonus, as shown on the completion screen.
+
+---
+
+# 🌙 SQ5 — Silent Night
+
+**Category:** Forensics  
+**Difficulty:** Hard  
+**Points:** 120  
+**Status:** ✅ Completed — 100%
+
+### Objective
+
+Investigate Clara Frost's compromised Windows laptop, identify the suspicious depot utility, trace its network communication, recover the protected information and obtain the final flag.
+
+### Evidence Locker
+
+The room provided two forensic artefacts:
+
+```text
+C:\Users\Administrator\Desktop\artifacts
+│
+├── memory.mem
+└── capture.pcapng
+```
+
+- `memory.mem` — Windows memory capture.
+- `capture.pcapng` — Network traffic capture.
+
+### Investigation Summary
+
+- Analysed the Windows memory image using Volatility 3.
+- Identified the suspicious process `DepotView.exe`.
+- Investigated the process's loaded DLLs.
+- Identified a suspicious `VERSION.dll` in the application's directory.
+- Investigated DLL side-loading behaviour.
+- Reverse engineered the suspicious DLL using Ghidra.
+- Examined process environment information.
+- Reconstructed the hidden depot token using XOR-based logic.
+- Analysed the PCAPNG file using Wireshark.
+- Identified the contacted server `silent-night.thm`.
+- Investigated the TLS configuration and RSA key weakness.
+- Recovered the protected network data.
+- Analysed the RC4-encrypted payload.
+- Recovered the accepted challenge flag.
+
+### Key Investigation Findings
+
+| Area | Finding |
+|---|---|
+| Suspicious process | `DepotView.exe` |
+| Process ID | `8844` |
+| Suspicious DLL | `VERSION.dll` |
+| Malicious technique | DLL side-loading |
+| Remote hostname | `silent-night.thm` |
+| Remote IP | `192.168.1.141` |
+| Memory analysis | Volatility 3 |
+| Reverse engineering | Ghidra |
+| Network analysis | Wireshark |
+| Cryptographic analysis | RSA and RC4 |
+| Completion | 100% |
+
+### Key Technical Concepts
+
+- Windows memory forensics.
+- Volatility 3.
+- Process and DLL investigation.
+- DLL side-loading.
+- DLL search-order hijacking.
+- DLL proxying.
+- Reverse engineering.
+- Ghidra.
+- Environment variable analysis.
+- XOR-based data reconstruction.
+- PCAPNG analysis.
+- Wireshark and TLS inspection.
+- RSA cryptography.
+- Fermat factorisation.
+- TLS session decryption.
+- RC4 stream cipher.
+- Python-based forensic scripting.
+
+### Investigation Stages
+
+**1. Memory Forensics**
+
+Investigated the Windows memory image to identify running processes, loaded modules and suspicious application activity.
+
+**2. Suspicious Process Identification**
+
+Identified `DepotView.exe` as the process requiring further investigation.
+
+**3. DLL Side-Loading**
+
+Investigated the suspicious `VERSION.dll` located in the application's directory and examined how the application loaded it.
+
+**4. Reverse Engineering**
+
+Used Ghidra to inspect the DLL's behaviour and understand how the hidden token was generated.
+
+**5. Network Forensics**
+
+Inspected `capture.pcapng` in Wireshark and identified the server `silent-night.thm` at `192.168.1.141`.
+
+**6. Cryptographic Investigation**
+
+Investigated the weak RSA configuration, recovered the relevant encrypted communication and examined the RC4-protected payload.
+
+**7. Final Flag Recovery**
+
+Combined the recovered token and decrypted payload to reconstruct the accepted flag.
+
+### Accepted Flag
+
+<details>
+<summary>🔐 Reveal the SQ5 flag</summary>
+
+`THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}`
+
+</details>
+
+### SOC Analyst / Blue Team Relevance
+
+This challenge connects endpoint and network forensics.
+
+A SOC Analyst should investigate:
+
+- Unexpected processes executing from user-writable directories.
+- Unusual DLLs loaded from application folders.
+- Duplicate DLL names loaded from different locations.
+- Suspicious environment variables.
+- Applications making unexpected network connections.
+- Unfamiliar hostnames and destination IP addresses.
+- Weak or outdated cryptographic configurations.
+- Suspicious encrypted payloads.
+- Unexpected application behaviour and process activity.
+
+### Defensive Recommendations
+
+- Install applications in protected directories.
+- Restrict write permissions on application directories.
+- Use secure DLL search configurations and safe DLL-loading APIs.
+- Monitor unexpected DLL loads using endpoint telemetry.
+- Protect sensitive process environment variables.
+- Avoid storing reusable secrets in process memory where possible.
+- Require modern TLS cipher suites that provide forward secrecy.
+- Use properly generated cryptographic keys.
+- Disable outdated cryptographic algorithms such as RC4.
+- Correlate endpoint and network telemetry during incident investigations.
+
+### Lessons Learned
+
+- A legitimate-looking executable does not guarantee legitimate behaviour.
+- DLL side-loading can hide malicious functionality inside an ordinary application.
+- Memory captures can preserve important evidence.
+- Reverse engineering can reveal how hidden tokens and configuration values are generated.
+- Environment variables can expose important security information.
+- Weak cryptographic configurations can compromise recorded communications.
+- Combining memory forensics with network forensics gives investigators a more complete picture.
+
+**Room:** TryHackMe — SQ5: Silent Night
+
+📖 [Read the full SQ5 technical write-up](./side-quests/sq5-silent-night/index.md)
+
+**Completion:** ✅ 100%
 
 ---
 
@@ -420,11 +566,9 @@ Topics:
 - Windows security event IDs.
 - Investigating suspicious user accounts.
 
-📖 [Read Day 01 Write-up](./day-01/)
+📖 [Read Day 01 Write-up](./day-01/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🔑 Day 02 — Key Under the Mat
 
@@ -439,11 +583,9 @@ Topics:
 - Password managers.
 - Multi-factor authentication (MFA).
 
-📖 [Read Day 02 Write-up](./day-02/)
+📖 [Read Day 02 Write-up](./day-02/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🎣 Day 03 — Gone Phishing
 
@@ -459,11 +601,9 @@ Topics:
 - Email header investigation.
 - Verification through a second channel.
 
-📖 [Read Day 03 Write-up](./day-03/)
+📖 [Read Day 03 Write-up](./day-03/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🐧 Day 04 — /home Alone
 
@@ -479,11 +619,9 @@ Topics:
 - Apache directories.
 - Bash script investigation.
 
-📖 [Read Day 04 Write-up](./day-04/)
+📖 [Read Day 04 Write-up](./day-04/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🔎 Day 05 — Open House
 
@@ -498,11 +636,9 @@ Topics:
 - Digital footprint analysis.
 - Identifying information useful in targeted phishing.
 
-📖 [Read Day 05 Write-up](./day-05/)
+📖 [Read Day 05 Write-up](./day-05/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🤖 Day 06 — hLLM Alone
 
@@ -517,13 +653,10 @@ Topics:
 - Phishing email analysis using AIDE.
 - AI-assisted security research.
 - Critical infrastructure security.
-- Lighthouse sensor security.
 
-📖 [Read Day 06 Write-up](./day-06/)
+📖 [Read Day 06 Write-up](./day-06/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🌐 Day 07 — Home (Page) Alone
 
@@ -540,11 +673,9 @@ Topics:
 - HTTP response status codes.
 - Phishing website investigation.
 
-📖 [Read Day 07 Write-up](./day-07/)
+📖 [Read Day 07 Write-up](./day-07/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🚪 Day 08 — Behind Every Door
 
@@ -562,11 +693,9 @@ Topics:
 - CMS credential exposure.
 - Web application security.
 
-📖 [Read Day 08 Write-up](./day-08/)
+📖 [Read Day 08 Write-up](./day-08/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🏠 Day 09 — Next Door Neighbour
 
@@ -583,11 +712,9 @@ Topics:
 - Server-side access-control checks.
 - Protecting private user data.
 
-📖 [Read Day 09 Write-up](./day-09/)
+📖 [Read Day 09 Write-up](./day-09/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🔓 Day 10 — Let Myself In
 
@@ -605,21 +732,9 @@ Topics:
 - Prepared statements.
 - Secure database interactions.
 
-**Practical Investigation:**
-
-Examined the Bank of Wareville Admin Portal, studied its Query Preview, and completed the authorised SQL injection login-bypass exercise.
-
-**Challenge Flag:**
-
-```text
-THM{SN34K3D_P45T_TH3_FR0NT_D00R}
-```
-
-📖 [Read Day 10 Write-up](./day-10/)
+📖 [Read Day 10 Write-up](./day-10/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🧠 Day 11 — Say the Magic Words
 
@@ -637,21 +752,9 @@ Topics:
 - Output filtering.
 - Protecting sensitive information in AI applications.
 
-**Practical Investigation:**
-
-Interacted with WarevilleBot, tested its normal behaviour and restrictions, and demonstrated direct prompt injection using an authority-style instruction.
-
-**Challenge Flag:**
-
-```text
-THM{Pr0mpt_1nj3ct10n_W4r3v1ll3}
-```
-
-📖 [Read Day 11 Write-up](./day-11/)
+📖 [Read Day 11 Write-up](./day-11/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🍪 Day 12 — Last Cookie Standing
 
@@ -671,17 +774,11 @@ Topics:
 
 **Practical Investigation:**
 
-Tested the Wareville Incident Review Portal's token-generation endpoint. After resetting the report, sent ten concurrent requests using Python. All ten returned HTTP 200 and generated different investigation tokens, confirming the race condition.
+Tested the Wareville Incident Review Portal's token-generation endpoint. After resetting the report, sent concurrent requests using Python. The exercise demonstrated why the backend must enforce uniqueness even when multiple requests arrive simultaneously.
 
-**Key Takeaway:**
-
-A report should generate only one investigation token. The backend must enforce this rule even when multiple requests arrive simultaneously.
-
-📖 [Read Day 12 Write-up](./day-12/)
+📖 [Read Day 12 Write-up](./day-12/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🏘️ Day 13 — Neighbourhood Watch
 
@@ -698,21 +795,9 @@ Topics:
 - Identifying unapproved network destinations.
 - Evidence-based escalation and SOC hand-offs.
 
-**Practical Investigation:**
-
-Reviewed Wareville Watch records and the SIEM alert for `GRID-TRAIN-01`. The controller contacted an unapproved destination (`10.10.24.19`) repeatedly before its heartbeat stopped. The evidence supported escalation for further investigation, not an unsupported attribution or definitive claim about the cause.
-
-**Challenge Flag:**
-
-```text
-THM{EV1DENCE_B4_CL41MS}
-```
-
-📖 [Read Day 13 Write-up](./day-13/)
+📖 [Read Day 13 Write-up](./day-13/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🕵️ Day 14 — The Pickpocket
 
@@ -722,31 +807,15 @@ Topics:
 
 - Malware terminology and common malware families.
 - Info stealers and spyware.
-- Common malware delivery methods, including cracked software and fake downloads.
-- Browser-saved password risks and local decryption capability.
+- Common malware delivery methods.
+- Browser-saved password risks.
 - Password managers and locked vaults.
 - Multi-factor authentication (MFA).
 - Safe software-download habits.
 
-**Practical Investigation:**
-
-Used the room's safe demonstration tool in the isolated Ubuntu-VNC lab with fictional practice credentials. The script displayed the simulated browser logins and exposed the room flag. When directed at the password-manager vault, it returned no credentials because the vault was protected by a master password not stored with the vault file.
-
-**Challenge Flag:**
-
-```text
-THM{y0ur_br0ws3r_sp1lls_secr3ts}
-```
-
-**Key Takeaway:**
-
-A password manager, MFA and careful download habits provide complementary layers of protection. A password manager is not a complete defence against every form of malware, but a locked vault helps prevent the simple file-grab demonstrated in the lab.
-
-📖 [Read Day 14 Write-up](./day-14/)
+📖 [Read Day 14 Write-up](./day-14/index.md)
 
 **Status:** ✅ Completed — 100%
-
----
 
 ## 🦺 Day 15 — Who Turned Out the Lights?
 
@@ -760,9 +829,7 @@ A password manager, MFA and careful download habits provide complementary layers
 
 ### Scenario
 
-Wareville experiences a blackout, and the GET Bandits are suspected of interfering with the town's power grid. McSkidy's SOC has preserved packet captures from before the incident.
-
-The investigation uses Wireshark to inspect network traffic, identify suspicious HTTP requests, reconstruct communication streams, and extract evidence from the captures.
+Wareville experiences a blackout, and the GET Bandits are suspected of interfering with the town's power grid. The investigation uses Wireshark to inspect network traffic, identify suspicious HTTP requests, reconstruct communication streams, and extract evidence from the captures.
 
 ### Topics
 
@@ -790,27 +857,16 @@ The challenge uses two packet captures:
 | `training.pcapng` | Wireshark basics, HTTP filtering, stream inspection and authentication analysis |
 | `blackout.pcapng` | Investigation of the GET Bandits' suspicious network traffic |
 
-### Task 2 — Verified Answers
+### Verified Findings
 
-| Question | Answer |
+| Question / Indicator | Finding |
 |---|---|
 | Single envelope of network data | `packet` |
-| From and to address information | `IP address` |
-| Saved recording of network traffic | `PCAP` |
-
-### Task 3 — Verified Answers
-
-| Question | Answer |
-|---|---|
+| From and to address information | IP address |
+| Saved recording of network traffic | PCAP |
 | HTTP display filter | `http` |
-| Destination column | `Destination` |
 | Training page title | `welcome` |
 | Accepted staff login credentials | `townhall:gingerbread` |
-
-### Task 4 — Investigation Findings
-
-| Question | Finding |
-|---|---|
 | Attacker User-Agent | `GET-Bandits/1.0` |
 | Power-grid endpoint | `/admin/blackout` |
 | Power-grid credentials | `gridops:black0ut` |
@@ -819,11 +875,10 @@ The challenge uses two packet captures:
 ### Key Technical Observations
 
 - Used `http` to filter HTTP traffic.
-- Used `http.request.uri == "/login"` to isolate login requests.
-- Identified a rejected authentication request returning `401 Unauthorized`.
-- Inspected the successful request's Authorization header.
-- Decoded Base64 credentials and observed the successful `200 OK` response.
-- Identified `GET-Bandits/1.0` as the distinctive attacker User-Agent.
+- Identified authentication requests and HTTP response codes.
+- Inspected Authorization headers.
+- Decoded Base64 credentials.
+- Identified `GET-Bandits/1.0` as a distinctive User-Agent.
 - Investigated the `/admin/blackout` endpoint.
 - Followed HTTP streams to reconstruct network communication.
 - Identified the final challenge flag in the check-in response.
@@ -840,9 +895,7 @@ The challenge uses two packet captures:
 
 Network traffic analysis helps security analysts investigate suspicious connections, inspect communication patterns, identify unusual HTTP requests, and preserve evidence during incident investigations.
 
-This room complements my SOC-focused practical learning in SIEM, log analysis, phishing investigation and security monitoring.
-
-📖 [Read Day 15 Technical Write-up](./day-15/)
+📖 [Read Day 15 Technical Write-up](./day-15/index.md)
 
 **Status:** ✅ Completed — 100%
 
@@ -854,7 +907,7 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 |---|---|
 | Windows Security | User enumeration, account investigation, Event Viewer |
 | Windows Reverse Engineering | Crash dump analysis, memory artefacts, service investigation |
-| Windows Process Security | Process handles, handle inheritance, `DuplicateHandle` |
+| Windows Process Security | Process handles, handle inheritance, DuplicateHandle |
 | Windows Privilege Escalation | LocalSystem services, debug-mode abuse, process security |
 | Authentication | Password security, credential stuffing, MFA |
 | Email Security | Phishing detection, URL inspection, sender verification |
@@ -865,15 +918,18 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 | AI Security | Prompt injection, context windows, input classification, output filtering |
 | Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
 | Web Enumeration | Gobuster, directory brute-forcing, wordlists |
-| Web Application Security | IDOR, broken access control, command injection, exposed configuration files |
+| Web Application Security | IDOR, broken access control, command injection |
 | Database Security | SQL Injection, authentication bypass, parameterised queries |
-| Concurrency & Backend Security | Race conditions, concurrent requests, atomic operations, database locking, idempotency |
-| SOC Operations | SIEM monitoring, log collection, detection rules, alert triage, evidence-based escalation, analyst hand-offs |
-| Malware Awareness | Info stealers, spyware, browser credential protection, password managers, MFA |
-| Network Traffic Analysis | Wireshark, PCAP/PCAPNG inspection, HTTP display filters, packet analysis |
+| Concurrency & Backend Security | Race conditions, concurrent requests, atomic operations, database locking |
+| SOC Operations | SIEM monitoring, log collection, detection rules, alert triage, escalation |
+| Malware Awareness | Info stealers, spyware, browser credential protection, password managers |
+| Network Traffic Analysis | Wireshark, PCAP/PCAPNG inspection, HTTP filters, packet analysis |
 | Network Authentication | HTTP Basic Authentication, Authorization headers, Base64 decoding |
 | Network Forensics | HTTP stream reconstruction, User-Agent analysis, suspicious request investigation |
-| File Forensics | MP4 container inspection, file-signature identification, ELF header recovery, binary reconstruction |
+| File Forensics | MP4 inspection, ELF header recovery, binary reconstruction |
+| Digital Forensics | Windows memory analysis, process investigation, DLL analysis |
+| Cryptography | XOR, RSA concepts, TLS analysis, RC4 |
+| Reverse Engineering | Ghidra, DLL inspection, application behaviour analysis |
 | Defensive Security | Threat identification, security analysis, risk assessment |
 | Documentation | Technical write-ups, investigation notes, reporting |
 
@@ -900,9 +956,7 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 | DNS | Domain resolution |
 | SQL | Database query fundamentals |
 | CyberChef / Base64 | Encoding and decoding concepts |
-| AI Assistants | LLM and phishing investigation exercises |
-| WarevilleBot | Prompt injection and AI security lab |
-| Python | Concurrent request testing and scripting |
+| Python | Automation, scripting and forensic analysis |
 | `file` | Identifying file types and executable formats |
 | `ffprobe` | Inspecting MP4 container and media-stream metadata |
 | `readelf` | Inspecting ELF executable headers and metadata |
@@ -910,13 +964,12 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 | `concurrent.futures` | Thread-pool execution and concurrent tasks |
 | Wareville Watch | Reviewing host/network records and investigation evidence |
 | SIEM Concepts | Central log collection, detection rules and alert investigation |
-| TryHackMe Lab Tools | Investigating simulated browser-password and vault data |
 | Wireshark | Packet capture inspection and network traffic analysis |
-| PCAP / PCAPNG | Saved network traffic evidence |
-| HTTP Display Filters | Filtering relevant web traffic |
-| Follow HTTP Stream | Reconstructing HTTP conversations |
-| HTTP Basic Authentication | Investigating authentication requests |
-| Network Forensics | Analysing captured network communications |
+| TShark | Command-line packet analysis |
+| Volatility 3 | Windows memory forensics |
+| Ghidra | Reverse engineering and binary analysis |
+| OpenSSL | Cryptographic and certificate investigation |
+| RC4 / Python | Understanding and analysing stream-cipher payloads |
 
 ---
 
@@ -951,21 +1004,23 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 
 ## Cypher Creek SideQuest Progress
 
-- [x] Complete SQ1 — The Unwinnable Game.
-- [x] Complete SQ2 — Box Office.
-- [x] Complete SQ3 — Doctors Orders.
-- [x] Complete SQ4 — Hand-Me-Down.
-- [ ] Continue with the next available SideQuest.
+- [x] SQ1 — The Unwinnable Game.
+- [x] SQ2 — Box Office.
+- [x] SQ3 — Doctors Orders.
+- [x] SQ4 — Hand-Me-Down.
+- [x] SQ5 — Silent Night.
+
+**SideQuest progress: 5/5 — 100%.**
 
 ## SideQuest Documentation Goals
 
-- [x] Create a separate write-up structure for every completed SideQuest.
-- [x] Document SQ1 technical investigation and accepted flags.
+- [x] Create a separate write-up structure for SQ1.
 - [x] Document SQ2 file-forensics methodology.
 - [x] Document SQ3 OSINT and privilege-escalation findings.
 - [x] Document SQ4 Windows reverse-engineering findings.
-- [ ] Publish all four individual SideQuest pages on GitHub.
-- [ ] Add original lab screenshots and evidence to each SideQuest write-up.
+- [x] Document SQ5 memory and network-forensics findings.
+- [ ] Publish and verify all five individual SideQuest pages on GitHub.
+- [ ] Add original lab screenshots and evidence to each write-up.
 - [ ] Review every write-up for technical accuracy and completeness.
 
 ## Portfolio Goals
@@ -986,7 +1041,7 @@ This room complements my SOC-focused practical learning in SIEM, log analysis, p
 
 # 🎯 Connection to My SOC Analyst L1 Goal
 
-My Advent of Cyber journey is helping me build the practical foundations required for a SOC Analyst L1 role.
+My Advent of Cyber journey is helping me build the practical foundations required for a **SOC Analyst L1 / Blue Team** role.
 
 | SOC Skill | Related Advent of Cyber Learning |
 |---|---|
@@ -1005,10 +1060,13 @@ My Advent of Cyber journey is helping me build the practical foundations require
 | Malware Awareness | Day 14 — The Pickpocket |
 | Network Forensics | Day 15 — Who Turned Out the Lights? |
 | Windows Endpoint Security | SQ4 — Hand-Me-Down |
+| Windows Memory Forensics | SQ5 — Silent Night |
+| DLL Side-Loading Investigation | SQ5 — Silent Night |
 | Linux Privilege Escalation | SQ1 and SQ3 |
 | File Forensics | SQ2 — Box Office |
+| Cryptographic Investigation | SQ5 — Silent Night |
 
-### Practical Career Focus
+## Practical Career Focus
 
 - Understand how security events and logs are generated.
 - Investigate suspicious user and process activity.
@@ -1018,8 +1076,10 @@ My Advent of Cyber journey is helping me build the practical foundations require
 - Connect technical evidence with security alerts.
 - Document investigation findings clearly.
 - Develop incident triage and escalation skills.
+- Correlate endpoint and network evidence.
+- Build practical investigation skills through hands-on labs.
 
-**Career Target:** SOC Analyst L1 / Blue Team
+**Career Target: SOC Analyst L1 / Blue Team**
 
 ---
 
@@ -1030,8 +1090,8 @@ My Advent of Cyber journey is helping me build the practical foundations require
 | 💻 GitHub | [github.com/arpitkumar28](https://github.com/arpitkumar28) |
 | 🔐 TryHackMe | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28) |
 | 💼 LinkedIn | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/) |
-| 🎄 Advent of Cyber | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) |
-| 🌍 Live Write-ups | [Advent of Cyber Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
+| 🎄 Advent of Cyber Repository | [Advent-of-Cyber-2026](https://github.com/arpitkumar28/Advent-of-Cyber-2026) |
+| 🌍 Live Write-ups | [GitHub Pages](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
 
 ---
 
@@ -1085,7 +1145,10 @@ Advent-of-Cyber-2026/
 │   ├── sq3-doctors-orders/
 │   │   └── index.md
 │   │
-│   └── sq4-hand-me-down/
+│   ├── sq4-hand-me-down/
+│   │   └── index.md
+│   │
+│   └── sq5-silent-night/
 │       └── index.md
 │
 └── day-16/ to day-24/
@@ -1107,7 +1170,7 @@ For every new Advent of Cyber challenge:
 3. Create a detailed write-up in `day-XX/index.md`.
 4. Update the corresponding challenge tracker row.
 5. Add the day's topics and key learning points.
-6. Update the progress badge, percentage and progress bar.
+6. Update the progress percentage and progress bar.
 7. Add the daily write-up section.
 8. Update the skills and tools sections where relevant.
 9. Mark the corresponding goal as completed.
@@ -1148,9 +1211,9 @@ Practical security testing described here is intended for authorised learning en
 <p align="center">
   <strong>15 Daily Challenges Completed. 9 More to Go.</strong>
   <br>
-  <strong>4 Cypher Creek SideQuests Completed.</strong>
+  <strong>5 Cypher Creek SideQuests Completed — 100%.</strong>
   <br>
   Learning cybersecurity one challenge at a time. 🚀
 </p>
 
-#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #WindowsSecurity #NetworkSecurity #Wireshark #AI Security #WebSecurity #LearningJourney
+#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #LearningJourney
