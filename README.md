@@ -1,7 +1,7 @@
 # 🎄 TryHackMe Advent of Cyber 2026
 
 ![Advent of Cyber 2026](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme)
-![Progress](https://img.shields.io/badge/Progress-14%2F24-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-15%2F24-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-blue?style=for-the-badge)
 
 > My 24-day cybersecurity learning journey through TryHackMe Advent of Cyber 2026. Exploring practical security concepts, investigating vulnerabilities, solving hands-on challenges, and documenting every day's learning.
@@ -15,15 +15,14 @@
 | Metric | Current Progress |
 |---|---:|
 | Total Challenges | 24 |
-| Completed Challenges | **14** |
-| Remaining Challenges | **10** |
-| Overall Completion | **58.3%** |
-| Latest Completed Challenge | Day 14 — The Pickpocket |
-| Currently Working On | Day 15 — Who Turned Out the Lights? |
+| Completed Challenges | **15** |
+| Remaining Challenges | **9** |
+| Overall Completion | **62.5%** |
+| Latest Completed Challenge | Day 15 — Who Turned Out the Lights? |
 
 **Overall progress**
 
-`██████████████░░░░░░░░░░` **14 / 24 — 58.3%**
+`███████████████░░░░░░░░░` **15 / 24 — 62.5%**
 
 **One challenge at a time. Building practical cybersecurity skills every day.**
 
@@ -49,7 +48,7 @@ All 24 Advent of Cyber challenges are tracked below. Completed challenges link t
 | 12 | Last Cookie Standing | Race Conditions, Concurrent Requests, Backend Security | ✅ Completed | [Read](./day-12/) |
 | 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis, Alert Triage | ✅ Completed | [Read](./day-13/) |
 | 14 | The Pickpocket | Malware Awareness, Info Stealers, Password Security, MFA | ✅ Completed | [Read](./day-14/) |
-| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Traffic Analysis | 🔄 In Progress | [Read](./day-15/) |
+| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Traffic Analysis | ✅ Completed | [Read](./day-15/) |
 | 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -393,3 +392,307 @@ THM{y0ur_br0ws3r_sp1lls_secr3ts}
 
 **Status:** ✅ Completed — 100%
 
+---
+
+### 🦺 Day 15 — Who Turned Out the Lights?
+
+**Focus:** Network Traffic Analysis and Wireshark-Based Investigation
+
+**Platform:** TryHackMe  
+**Event:** Advent of Cyber 2026  
+**Category:** Network Security · SOC · Blue Team  
+**Primary Tool:** Wireshark  
+**Capture Files:** `training.pcapng`, `blackout.pcapng`
+
+**Scenario:**
+
+Wareville experiences a blackout, and the GET Bandits are suspected of interfering with the town's power grid. McSkidy's SOC has preserved packet captures from before the incident.
+
+The investigation uses Wireshark to inspect network traffic, identify suspicious HTTP requests, reconstruct communication streams, and extract evidence from the captures.
+
+**Topics:**
+
+- Network packets and IP addresses.
+- PCAP and PCAPNG file analysis.
+- Wireshark interface and packet inspection.
+- HTTP display filters.
+- Packet source and destination analysis.
+- Follow HTTP Stream.
+- HTTP request and response inspection.
+- HTTP Basic Authentication.
+- Authorization headers.
+- Base64 encoding and decoding.
+- User-Agent analysis.
+- Suspicious HTTP endpoint investigation.
+- Network threat hunting.
+- Network forensics fundamentals.
+
+**Practical investigation:**
+
+The challenge uses two packet captures:
+
+| Capture | Purpose |
+|---|---|
+| `training.pcapng` | Wireshark basics, HTTP filtering, stream inspection and authentication analysis |
+| `blackout.pcapng` | Investigation of the GET Bandits' suspicious network traffic |
+
+**Task 2 — Verified answers:**
+
+| Question | Answer |
+|---|---|
+| Single envelope of network data | `packet` |
+| From and to address information | `IP address` |
+| Saved recording of network traffic | `PCAP` |
+
+**Task 3 — Verified answers:**
+
+| Question | Answer |
+|---|---|
+| HTTP display filter | `http` |
+| Destination column | `Destination` |
+| Training page title | `welcome` |
+| Accepted staff login credentials | `townhall:gingerbread` |
+
+**Task 4 — Investigation findings:**
+
+| Question | Finding |
+|---|---|
+| Attacker User-Agent | `GET-Bandits/1.0` |
+| Power-grid endpoint | `/admin/blackout` |
+| Power-grid credentials | `gridops:black0ut` |
+| Challenge flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+
+**Key technical observations:**
+
+- Used `http` to filter HTTP traffic.
+- Used `http.request.uri == "/login"` to isolate login requests.
+- Identified a rejected authentication request returning `401 Unauthorized`.
+- Inspected the successful request's Authorization header.
+- Decoded Base64 credentials and observed the successful `200 OK` response.
+- Identified `GET-Bandits/1.0` as the distinctive attacker User-Agent.
+- Investigated the `/admin/blackout` endpoint.
+- Followed HTTP streams to reconstruct network communication.
+- Identified the final challenge flag in the check-in response.
+
+**Security lessons:**
+
+- Base64 is encoding, not encryption.
+- Basic Authentication over unencrypted HTTP can expose credentials.
+- Suspicious User-Agent values can help identify related network requests.
+- HTTP streams help reconstruct communication during an investigation.
+- PCAP files provide evidence that can support network incident analysis.
+
+**SOC Analyst L1 relevance:**
+
+Network traffic analysis helps security analysts investigate suspicious connections, inspect communication patterns, identify unusual HTTP requests, and preserve evidence during incident investigations.
+
+This room complements my SOC-focused practical learning in SIEM, log analysis, phishing investigation, and security monitoring.
+
+📖 [Read Day 15 Technical Write-up](./day-15/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+## 🧠 Skills & Technical Knowledge
+
+| Security Domain | Skills and Concepts |
+|---|---|
+| Windows Security | User enumeration, account investigation, Event Viewer |
+| Authentication | Password security, credential stuffing, MFA |
+| Email Security | Phishing detection, URL inspection, sender verification |
+| Linux | CLI, filesystem navigation, services, Bash |
+| OSINT | Website investigation, metadata extraction, digital footprints |
+| Artificial Intelligence | LLMs, next-token prediction, prompt engineering |
+| AI Security | Prompt injection, context windows, input classification, output filtering |
+| Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
+| Web Enumeration | Gobuster, directory brute-forcing, wordlists |
+| Web Application Security | IDOR, broken access control, exposed configuration files |
+| Database Security | SQL Injection, authentication bypass, parameterised queries |
+| Concurrency & Backend Security | Race conditions, concurrent requests, atomic operations, database locking, idempotency |
+| SOC Operations | SIEM monitoring, log collection, detection rules, alert triage, evidence-based escalation, analyst hand-offs |
+| Malware Awareness | Info stealers, spyware, Trojan delivery, browser credential protection, password managers, MFA |
+| Network Traffic Analysis | Wireshark, PCAP/PCAPNG inspection, HTTP display filters, packet analysis |
+| Network Authentication | HTTP Basic Authentication, Authorization headers, Base64 decoding |
+| Network Forensics | HTTP stream reconstruction, User-Agent analysis, suspicious request investigation |
+| Defensive Security | Threat identification, security analysis, risk assessment |
+| Documentation | Technical write-ups, investigation notes, reporting |
+
+---
+
+## 🛠️ Tools & Technologies Explored
+
+| Tool / Technology | Application |
+|---|---|
+| TryHackMe | Hands-on cybersecurity learning |
+| Windows Event Viewer | Windows account and event investigation |
+| Linux Terminal | Command-line investigation |
+| ExifTool | File metadata analysis |
+| Gobuster | Web directory and file enumeration |
+| Wordlists | Directory enumeration |
+| Browser / Page Source | Webpage and request investigation |
+| HTTP | Understanding web communication |
+| DNS | Domain resolution |
+| SQL | Database query fundamentals |
+| CyberChef / Base64 | Encoding and decoding concepts |
+| AI Assistants | LLM and phishing investigation exercises |
+| WarevilleBot | Prompt injection and AI security lab |
+| Python | Concurrent request testing |
+| Requests | Sending HTTP requests |
+| `concurrent.futures` | Thread-pool execution and concurrent tasks |
+| Wareville Watch | Reviewing host/network records and investigation evidence |
+| SIEM concepts | Central log collection, detection rules and alert investigation |
+| `peek-passwords.sh` (TryHackMe lab) | Safe demonstration using fictional browser-password and vault data |
+| Wireshark | Packet capture inspection and network traffic analysis |
+| PCAP / PCAPNG | Saved network traffic evidence |
+| HTTP Display Filters | Filtering relevant web traffic |
+| Follow HTTP Stream | Reconstructing HTTP conversations |
+| HTTP Basic Authentication | Investigating authentication requests |
+| Network Forensics | Analysing captured network communications |
+
+---
+
+## 🎯 Learning Goals
+
+### Advent of Cyber Challenge Progress
+
+- [x] Complete Day 01
+- [x] Complete Day 02
+- [x] Complete Day 03
+- [x] Complete Day 04
+- [x] Complete Day 05
+- [x] Complete Day 06
+- [x] Complete Day 07
+- [x] Complete Day 08
+- [x] Complete Day 09
+- [x] Complete Day 10
+- [x] Complete Day 11
+- [x] Complete Day 12
+- [x] Complete Day 13
+- [x] Complete Day 14
+- [x] Complete Day 15
+- [ ] Complete Day 16
+- [ ] Complete Day 17
+- [ ] Complete Day 18
+- [ ] Complete Day 19
+- [ ] Complete Day 20
+- [ ] Complete Day 21
+- [ ] Complete Day 22
+- [ ] Complete Day 23
+- [ ] Complete Day 24
+
+### Portfolio Goals
+
+- [ ] Complete all 24 Advent of Cyber challenges.
+- [ ] Publish all 24 detailed GitHub write-ups.
+- [ ] Keep the live write-up website updated.
+- [ ] Publish cybersecurity learning updates on LinkedIn.
+- [ ] Improve practical web application security knowledge.
+- [ ] Strengthen AI and application security knowledge.
+- [ ] Improve cybersecurity investigation and reporting skills.
+- [ ] Develop practical Wireshark and network traffic analysis skills.
+- [ ] Connect practical labs with SOC projects.
+- [ ] Build a consistent cybersecurity portfolio.
+
+---
+
+## 🌐 Connect & Follow My Journey
+
+| Platform | Profile / Project |
+|---|---|
+| 💻 GitHub | [github.com/arpitkumar28](https://github.com/arpitkumar28) |
+| 🔐 TryHackMe | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28) |
+| 💼 LinkedIn | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/) |
+| 🎄 Advent of Cyber | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) |
+| 🌍 Live Write-ups | [Advent of Cyber Website](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
+
+---
+
+## 📁 Repository Structure
+
+```text
+Advent-of-Cyber-2026/
+│
+├── README.md
+├── sitemap.xml
+├── robots.txt
+│
+├── day-01/
+│   └── index.md
+├── day-02/
+│   └── index.md
+├── day-03/
+│   └── index.md
+├── day-04/
+│   └── index.md
+├── day-05/
+│   └── index.md
+├── day-06/
+│   └── index.md
+├── day-07/
+│   └── index.md
+├── day-08/
+│   └── index.md
+├── day-09/
+│   └── index.md
+├── day-10/
+│   └── index.md
+├── day-11/
+│   └── index.md
+├── day-12/
+│   └── index.md
+├── day-13/
+│   └── index.md
+├── day-14/
+│   └── index.md
+├── day-15/
+│   └── index.md
+│
+└── day-16/ to day-24/
+    └── index.md
+```
+
+**Naming convention:** Every daily write-up follows the same folder structure, from `day-01` through `day-24`.
+
+---
+
+## 🔄 Daily Documentation Workflow
+
+For every new Advent of Cyber challenge:
+
+1. Complete the TryHackMe room.
+2. Verify all accepted answers and challenge flags.
+3. Create a detailed write-up in `day-XX/index.md`.
+4. Update the corresponding challenge tracker row.
+5. Add the day's topics and key learning points.
+6. Update the progress badge, percentage and progress bar.
+7. Add the daily write-up section.
+8. Update the skills and tools sections where relevant.
+9. Mark the corresponding goal as completed.
+10. Add the new page to `sitemap.xml`.
+11. Publish a LinkedIn post with the learning summary and relevant links.
+12. Update the personal portfolio's Cybersecurity Labs section.
+
+This workflow keeps the repository, live website, progress tracker, personal portfolio and professional learning updates consistent throughout all 24 days.
+
+**15 challenges completed. 9 challenges remaining.**
+
+---
+
+## ⚠️ Disclaimer
+
+This repository contains personal learning notes, technical explanations, challenge walkthroughs and observations for educational purposes.
+
+All TryHackMe materials, trademarks and intellectual property belong to their respective owners. These notes document my personal learning journey and should be used in accordance with TryHackMe's room rules.
+
+Practical security testing described here is intended for authorised learning environments and systems where permission has been granted.
+
+---
+
+<p align="center">
+  <strong>15 Days Completed. 9 More to Go.</strong>
+  <br>
+  Learning cybersecurity one challenge at a time. 🚀
+</p>
+
+#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #Wireshark #NetworkSecurity #AISecurity #WebSecurity #LearningJourney
