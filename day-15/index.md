@@ -1,49 +1,56 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 15: Who Turned Out the Lights? — Wireshark PCAP Analysis"
-description: "TryHackMe Advent of Cyber 2026 Day 15 walkthrough covering Wireshark, PCAP analysis, HTTP filtering, Basic Authentication, suspicious User-Agent identification, and network traffic investigation."
+title: "TryHackMe Advent of Cyber 2026 Day 15: Who Turned Out the Lights? | Wireshark PCAP Analysis"
+description: "TryHackMe Advent of Cyber 2026 Day 15 walkthrough covering Wireshark, PCAP analysis, HTTP traffic filtering, Basic Authentication, User-Agent investigation, and network forensics."
 permalink: /day-15/
+tags:
+  - TryHackMe
+  - Advent of Cyber 2026
+  - Wireshark
+  - PCAP Analysis
+  - Network Traffic Analysis
+  - SOC
+  - Blue Team
 ---
 
-# TryHackMe Advent of Cyber 2026 — Day 15: Who Turned Out the Lights? (Wireshark PCAP Analysis)
+# TryHackMe Advent of Cyber 2026 — Day 15: Who Turned Out the Lights?
 
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026  
 **Day:** 15  
 **Room:** Who Turned Out the Lights?  
-**Category:** Network Traffic Analysis · Blue Team · SOC  
+**Category:** Network Traffic Analysis · SOC · Blue Team  
 **Primary Tool:** Wireshark  
 **Capture Files:** `training.pcapng`, `blackout.pcapng`  
-**Status:** In Progress at the time of documentation
-
-> This write-up documents my hands-on investigation of the Day 15 TryHackMe challenge. The network addresses, credentials and indicators discussed here belong to the authorised training environment.
+**Status:** ✅ Completed — 100%
 
 ---
 
 ## 1. Introduction
 
-In Advent of Cyber 2026 Day 15, I investigated suspicious network activity surrounding a blackout in Wareville.
+In Day 15 of TryHackMe Advent of Cyber 2026, I investigated suspicious network activity surrounding a blackout in Wareville.
 
-The GET Bandits are suspected of interfering with the town's power grid. McSkidy's SOC preserved a packet capture containing network communications from the minutes before the incident.
+The GET Bandits are suspected of interfering with the town's power grid. McSkidy's SOC preserved network traffic from the minutes before the blackout in packet-capture files.
 
-My objective was to analyse the captured traffic using Wireshark, identify suspicious HTTP requests, inspect authentication information, and follow the communication trail to recover the challenge evidence.
+My objective was to analyse the captured traffic using Wireshark, identify suspicious HTTP requests, inspect authentication information, follow communication streams, and extract evidence from the investigation.
 
-This exercise introduced practical network traffic analysis techniques that are useful for SOC operations, threat hunting, and incident investigation.
+This challenge provided practical exposure to network traffic analysis, HTTP investigation, packet inspection, and network forensics.
 
 ## 2. Learning Objectives
 
 Through this challenge, I practised:
 
-- Understanding packets and network traffic.
+- Understanding network packets and IP addresses.
+- Reading source and destination information in Wireshark.
 - Analysing PCAP and PCAPNG files.
-- Reading source and destination IP addresses.
-- Filtering HTTP traffic using Wireshark.
-- Following HTTP streams.
-- Analysing HTTP request and response headers.
+- Filtering HTTP traffic using display filters.
+- Reconstructing conversations using Follow HTTP Stream.
+- Inspecting HTTP requests and response headers.
 - Understanding HTTP Basic Authentication.
 - Decoding Base64-encoded values.
 - Identifying suspicious User-Agent strings.
 - Investigating suspicious network requests.
 - Extracting evidence from packet captures.
+- Understanding how network analysis supports SOC investigations.
 
 ## 3. Lab Environment
 
@@ -54,56 +61,82 @@ Through this challenge, I practised:
 | Challenge | Day 15 |
 | Room | Who Turned Out the Lights? |
 | Main Tool | Wireshark |
-| Training Capture | `training.pcapng` |
+| Practice Capture | `training.pcapng` |
 | Investigation Capture | `blackout.pcapng` |
 | Investigation Type | Network Traffic Analysis |
+| Room Status | Completed — 100% |
 
-## 4. Task 2 — What Is Network Traffic?
+---
 
-Before analysing the packet capture, I reviewed three fundamental networking concepts.
+## 4. Task 1 — Introduction
 
-### Packets
+The room introduces a blackout affecting Wareville and the GET Bandits' suspected activity against the town's power grid.
+
+McSkidy's SOC preserved a packet capture containing communications from the network before the incident.
+
+The investigation uses these captured packets to understand the suspicious activity and identify evidence.
+
+The lab environment provides two important files:
+
+- `training.pcapng`
+- `blackout.pcapng`
+
+The first file is used to practise Wireshark fundamentals, while the second is used for the main investigation.
+
+---
+
+## 5. Task 2 — What Is Network Traffic?
+
+Before analysing the packet captures, I reviewed three important networking fundamentals.
+
+### 5.1 Packets
 
 A packet is a unit of data transmitted across a network.
 
-### IP Addresses
+Network communication is divided into packets so that information can be transmitted between devices.
+
+### 5.2 IP Addresses
 
 An IP address identifies a device communicating over an IP network.
 
-A packet contains source and destination IP information that helps identify the communicating endpoints.
+Packet captures contain source and destination IP addresses, helping an analyst understand which devices are communicating.
 
-### PCAP
+### 5.3 PCAP
 
-A PCAP is a saved recording of network packets that can be reviewed during an investigation.
+A PCAP is a saved recording of network packets that can be examined later.
 
-The lab also uses the PCAPNG capture format.
+The challenge uses PCAPNG files for packet-capture analysis.
 
-### Verified Answers
+### Task 2 — Answers
 
 | Question | Answer |
 |---|---|
 | What do we call a single envelope of data sent across a network? | `packet` |
-| What identifies the from and to addresses? | `IP address` |
-| What is a saved recording of network traffic called? | `PCAP` |
+| What information acts like the from and to address? | `IP address` |
+| What is the name for a saved recording of network traffic? | `PCAP` |
 
-## 5. Task 3 — Getting Started With Wireshark
+**Key takeaway:** Packet captures preserve network communication and provide valuable evidence during security investigations.
 
-For this task, I used `training.pcapng` to understand the Wireshark interface and practise HTTP traffic analysis.
+---
 
-### 5.1 Understanding the Wireshark Interface
+## 6. Task 3 — Getting Started With Wireshark
 
-Wireshark provides three main sections:
+For this task, I used `training.pcapng` to practise reading the Wireshark interface, filtering HTTP traffic, following streams, and inspecting authentication headers.
+
+### 6.1 Understanding the Wireshark Interface
+
+Wireshark displays three main sections.
 
 **1. Packet List**
 
-Displays captured packets in rows, with columns such as:
+Displays captured packets in rows with columns such as:
 
 - No.
-- Time
-- Source
-- Destination
-- Protocol
-- Info
+- Time.
+- Source.
+- Destination.
+- Protocol.
+- Info.
 
 **2. Packet Details**
 
@@ -111,35 +144,35 @@ Displays the protocol layers and fields of the selected packet.
 
 **3. Packet Bytes**
 
-Displays the raw packet data.
+Displays the raw bytes associated with the selected packet.
 
 The Destination column identifies the IP address to which a packet is sent.
 
-### 5.2 Filtering HTTP Traffic
+### 6.2 Filtering HTTP Traffic
 
-To isolate web traffic, I used this Wireshark display filter:
+To isolate web traffic, I used the following Wireshark display filter:
 
 ```text
 http
 ```
 
-After pressing Enter, Wireshark displayed HTTP requests and responses.
+After pressing Enter, Wireshark narrowed the visible packet list to HTTP traffic.
 
-Display filters reduce visible noise without deleting packets from the original capture.
+Display filters reduce the number of packets shown without removing packets from the original capture file.
 
-### 5.3 Following HTTP Streams
+### 6.3 Following HTTP Streams
 
-A single packet may contain only part of a communication exchange.
+A single packet may contain only one part of a communication.
 
-To reconstruct the complete conversation:
+To reconstruct an HTTP conversation:
 
 1. Select an HTTP request.
 2. Right-click the packet.
-3. Select Follow.
-4. Select HTTP Stream.
+3. Select **Follow**.
+4. Select **HTTP Stream**.
 5. Inspect the reconstructed request and response.
 
-The first training HTTP stream contained the following page title:
+The first HTTP stream in the training capture contained the following HTML title:
 
 ```html
 <title>welcome</title>
@@ -147,15 +180,17 @@ The first training HTTP stream contained the following page title:
 
 **Answer:** `welcome`
 
-### 5.4 Investigating Login Requests
+**Important distinction:** The successful staff-login response contains a different title, `Town Hall Login`. The question asks for the one-word title from the first HTTP stream.
 
-To isolate requests sent to the login endpoint, I used:
+### 6.4 Investigating Login Requests
+
+To find requests sent to the login endpoint, I used:
 
 ```text
 http.request.uri == "/login"
 ```
 
-The training capture contained two requests:
+The training capture contained two login requests:
 
 - One rejected request.
 - One successfully authenticated request.
@@ -166,9 +201,11 @@ The rejected request returned:
 HTTP/1.1 401 UNAUTHORIZED
 ```
 
-This indicated that authentication had not been accepted.
+This indicated that authentication was not accepted.
 
-The successful request contained an Authorization header:
+### 6.5 Inspecting the Successful Login Request
+
+The successful request contained an HTTP Basic Authentication header:
 
 ```http
 GET /login HTTP/1.1
@@ -176,9 +213,7 @@ Host: 172.16.99.60
 Authorization: Basic dG93bmhhbGw6Z2luZ2VyYnJlYWQ=
 ```
 
-### 5.5 Base64 Credential Decoding
-
-The Authorization header contained a Base64-encoded value:
+The Base64-encoded value was:
 
 ```text
 dG93bmhhbGw6Z2luZ2VyYnJlYWQ=
@@ -196,28 +231,34 @@ The successful request returned:
 HTTP/1.1 200 OK
 ```
 
-This confirmed that the accepted login request was successful.
+The response contained the HTML title:
 
-**Important Security Lesson:**
+```html
+<title>Town Hall Login</title>
+```
 
-Base64 is an encoding mechanism, not encryption.
+This was different from the title requested in the earlier question.
 
-When HTTP Basic Authentication is transmitted over unencrypted HTTP, captured network traffic may expose the credentials.
+### Security Lesson — Base64 Is Not Encryption
 
-HTTPS helps protect authentication data while it is transmitted.
+Base64 is an encoding format, not an encryption mechanism.
+
+HTTP Basic Authentication credentials can be exposed when transmitted through unencrypted HTTP because the Authorization header can be inspected in captured network traffic.
+
+HTTPS provides encryption for data transmitted between the client and server.
 
 ### Task 3 — Verified Answers
 
 | Question | Answer |
 |---|---|
-| Display filter for web traffic | `http` |
-| Column showing the destination computer | `Destination` |
-| Page title from the first training HTTP stream | `welcome` |
-| Accepted staff login credentials | `townhall:gingerbread` |
+| Which display filter shows web traffic? | `http` |
+| Which column shows the computer a packet was sent to? | `Destination` |
+| What single word appears in the first training page title? | `welcome` |
+| What credentials does the accepted request use? | `townhall:gingerbread` |
 
 ---
 
-## 6. Task 4 — Practical: Catching the GET Bandits
+## 7. Task 4 — Practical: Catching the GET Bandits
 
 After practising with the training capture, I moved to the main investigation.
 
@@ -229,27 +270,27 @@ blackout.pcapng
 
 The objective was to identify the GET Bandits' activity among ordinary network traffic.
 
-### 6.1 Filtering HTTP Traffic
+### 7.1 Filtering HTTP Traffic
 
-I started with:
+I started with the following display filter:
 
 ```text
 http
 ```
 
-This reduced the visible packet list to HTTP traffic.
+This reduced the visible packet list to HTTP requests and responses.
 
 I then inspected:
 
 - Source IP addresses.
 - Destination IP addresses.
-- Request URIs.
+- HTTP request URIs.
 - HTTP methods.
 - User-Agent headers.
 - Authorization headers.
 - HTTP response codes.
 
-### 6.2 Identifying the Attacker's User-Agent
+### 7.2 Identifying the Attacker's User-Agent
 
 The attacker used a distinctive User-Agent:
 
@@ -259,7 +300,7 @@ User-Agent: GET-Bandits/1.0
 
 This differed from the normal browser User-Agent in the capture.
 
-An unusual and repeated User-Agent can be used as an indicator when identifying related requests.
+The unusual User-Agent provided a useful indicator for identifying the GET Bandits' requests.
 
 **Finding:**
 
@@ -267,31 +308,31 @@ An unusual and repeated User-Agent can be used as an indicator when identifying 
 GET-Bandits/1.0
 ```
 
-### 6.3 Identifying the Power-Grid Endpoint
+### 7.3 Identifying the Power-Grid Endpoint
 
-The investigation showed an unsuccessful request to:
+The traffic showed an unsuccessful request to the admin endpoint:
 
 ```http
 GET /admin HTTP/1.1
 ```
 
-This was followed by an authenticated POST request to:
+The request was followed by an authenticated POST request to:
 
 ```http
 POST /admin/blackout HTTP/1.1
 ```
 
-The relevant requested path was:
+The requested path associated with the blackout action was:
 
 ```text
 /admin/blackout
 ```
 
-This was the endpoint associated with the simulated blackout action.
+**Finding:** `/admin/blackout`
 
-### 6.4 Investigating Power-Grid Authentication
+### 7.4 Investigating Power-Grid Authentication
 
-The successful request contained an HTTP Basic Authentication header.
+The successful admin request contained an HTTP Basic Authentication header.
 
 The Base64-encoded value was:
 
@@ -307,15 +348,15 @@ gridops:black0ut
 
 **Important:** The password contains the number zero (`0`), not the letter `o`.
 
-This demonstrates why inspecting the actual decoded value matters during an investigation.
+**Finding:** `gridops:black0ut`
 
-### 6.5 Following HTTP Streams
+### 7.5 Following HTTP Streams
 
 To inspect complete conversations, I used:
 
 **Right-click packet → Follow → HTTP Stream**
 
-Following HTTP streams helped reconstruct the sequence of requests and responses.
+Following HTTP streams helped reconstruct requests and responses that were otherwise spread across multiple packets.
 
 The investigation included check-in requests such as:
 
@@ -323,9 +364,9 @@ The investigation included check-in requests such as:
 GET /checkin?id=6
 ```
 
-The response to the final check-in contained JSON with the challenge flag.
+The final check-in response contained JSON data with the challenge flag.
 
-### 6.6 Extracting the Challenge Flag
+### 7.6 Extracting the Challenge Flag
 
 The final check-in response contained:
 
@@ -336,7 +377,7 @@ The final check-in response contained:
 }
 ```
 
-The extracted flag was:
+The extracted challenge flag was:
 
 ```text
 THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}
@@ -346,36 +387,57 @@ THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}
 
 | Question | Answer |
 |---|---|
-| Attacker User-Agent | `GET-Bandits/1.0` |
-| Page requested to cut the power | `/admin/blackout` |
-| Power Grid admin credentials | `gridops:black0ut` |
-| Challenge flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+| What User-Agent is the attacker using? | `GET-Bandits/1.0` |
+| What page did the attacker request to cut the power? | `/admin/blackout` |
+| What credentials did the attacker use? | `gridops:black0ut` |
+| What flag was found in the final check-in response? | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
 
 ---
 
-## 7. Investigation Timeline
+## 8. Task 5 — Conclusion
+
+The final task concludes the investigation and reinforces the practical concepts covered throughout the challenge.
+
+After completing the room, I strengthened my understanding of:
+
+- Packet inspection.
+- HTTP display filters.
+- HTTP request and response analysis.
+- Following HTTP streams.
+- Authentication investigation.
+- Base64 encoding.
+- Suspicious User-Agent identification.
+- Network traffic investigation.
+- Evidence collection from packet captures.
+
+**Final room status:** ✅ Completed — 100%
+
+---
+
+## 9. Investigation Timeline
 
 | Evidence | Observation | Security Relevance |
 |---|---|---|
-| HTTP traffic | HTTP requests isolated with a display filter | Reduced unrelated network traffic |
-| Failed admin request | `GET /admin` returned `401 Unauthorized` | Identified an unsuccessful authentication attempt |
-| User-Agent | `GET-Bandits/1.0` | Provided a distinctive traffic indicator |
-| Authenticated request | `POST /admin/blackout` | Identified the simulated blackout endpoint |
-| Authentication header | Base64 value decoded to `gridops:black0ut` | Demonstrated credential exposure over plaintext HTTP |
+| HTTP traffic | HTTP requests isolated using a display filter | Reduced unrelated traffic |
+| Failed login | `401 Unauthorized` response | Identified an unsuccessful authentication attempt |
+| User-Agent | `GET-Bandits/1.0` | Provided a distinctive indicator |
+| Admin request | `GET /admin` | Identified an attempted admin access |
+| Blackout request | `POST /admin/blackout` | Identified the simulated blackout endpoint |
+| Authorization header | Base64 decoded to `gridops:black0ut` | Demonstrated credential exposure over plaintext HTTP |
 | Final check-in response | JSON response contained the challenge flag | Provided the final investigation evidence |
 
 ---
 
-## 8. SOC Analyst L1 Skills Practised
+## 10. SOC Analyst L1 Skills Practised
 
-This challenge provided hands-on exposure to several network investigation techniques.
+This challenge provided practical exposure to network investigation techniques relevant to defensive security operations.
 
 ### Network Traffic Analysis
 
 - Understanding packet communication.
 - Analysing network endpoints.
 - Reading source and destination information.
-- Filtering relevant traffic.
+- Filtering relevant network traffic.
 
 ### Wireshark
 
@@ -386,28 +448,30 @@ This challenge provided hands-on exposure to several network investigation techn
 
 ### Authentication Investigation
 
-- Identifying Basic Authentication.
+- Identifying HTTP Basic Authentication.
 - Reading Authorization headers.
 - Decoding Base64 values.
-- Understanding credential exposure.
+- Understanding credential exposure over unencrypted HTTP.
 
 ### Threat Hunting
 
 - Identifying suspicious User-Agent strings.
 - Investigating suspicious HTTP endpoints.
-- Correlating repeated network requests.
-- Inspecting complete request and response sequences.
+- Correlating related network requests.
+- Inspecting request and response sequences.
 
 ### Evidence Collection
 
-- Recording indicators.
+- Recording network indicators.
 - Analysing packet information.
 - Reconstructing communication.
-- Supporting findings with captured evidence.
+- Supporting findings with packet-capture evidence.
 
-## 9. Connection to SOC Analyst L1
+---
 
-Network traffic analysis is useful during security monitoring and incident investigation.
+## 11. Connection to SOC Analyst L1
+
+Network traffic analysis is an important practical skill for security operations.
 
 A SOC Analyst may need to:
 
@@ -418,46 +482,49 @@ A SOC Analyst may need to:
 5. Identify suspicious User-Agent values.
 6. Reconstruct network conversations.
 7. Document indicators and relevant evidence.
-8. Escalate findings when further investigation is required.
+8. Escalate findings when additional investigation is required.
 
-This challenge helped me practise these investigation techniques in a controlled environment.
+This room provided practical exposure to these investigation techniques in a controlled learning environment.
 
-It also complements my ongoing SOC-focused projects, including:
+It also complements my SOC-focused practical projects:
 
 - SOC Log Analyzer.
 - Phishing Email Analyzer.
-- Network and security investigation labs.
+- Network security investigations.
+- TryHackMe and Hack The Box practical labs.
 
-## 10. Key Takeaways
+---
+
+## 12. Key Takeaways
 
 The most important lessons from this challenge:
 
 - Network packets provide useful evidence about communication.
-- PCAP files allow investigators to examine recorded network traffic.
+- PCAP and PCAPNG files preserve network traffic for investigation.
 - Wireshark display filters help reduce investigation noise.
 - Follow HTTP Stream reconstructs complete HTTP conversations.
 - Basic Authentication does not encrypt credentials.
 - Base64 is encoding, not encryption.
-- Unusual User-Agent values can help identify suspicious traffic.
-- Network investigation should be evidence-driven.
+- User-Agent values can help distinguish different clients.
+- Suspicious request paths can provide useful investigation leads.
+- Network investigations should be evidence-driven.
 - Findings should be documented carefully before drawing conclusions.
 
-## 11. Task 5 — Conclusion
+---
 
-The Day 15 challenge demonstrated how network traffic analysis can reveal suspicious activities that may not be obvious from a high-level alert.
+## 13. Final Challenge Summary
 
-By using Wireshark, HTTP display filters, packet inspection, and Follow HTTP Stream, I investigated the simulated blackout and extracted important evidence from the packet captures.
-
-This exercise strengthened my practical understanding of:
-
-- Wireshark.
-- PCAP analysis.
-- HTTP investigation.
-- Authentication mechanisms.
-- Network threat hunting.
-- SOC investigation fundamentals.
-
-**Learning status:** The room should be marked completed in this repository only after all TryHackMe tasks have been submitted and the room displays 100% completion.
+| Category | Result |
+|---|---|
+| TryHackMe Challenge | Day 15 — Who Turned Out the Lights? |
+| Main Tool | Wireshark |
+| Capture Files | `training.pcapng`, `blackout.pcapng` |
+| Main Skill | Network Traffic Analysis |
+| Authentication Technique | HTTP Basic Authentication |
+| Encoding Technique | Base64 |
+| Investigation Method | HTTP Stream Analysis |
+| Challenge Flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+| Final Status | ✅ Completed — 100% |
 
 ---
 
@@ -468,10 +535,13 @@ This exercise strengthened my practical understanding of:
 - [GitHub — Advent of Cyber 2026](https://github.com/arpitkumar28/Advent-of-Cyber-2026)
 - [Live Cybersecurity Write-ups](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
 - [Personal Portfolio](https://github.com/arpitkumar28/Portfolio)
+- [Wireshark Documentation](https://www.wireshark.org/docs/)
 
 ---
 
 **Author:** Arpit Kumar  
-**Focus:** Cybersecurity · SOC Analyst · Blue Team · Network Security
+**Learning Focus:** Cybersecurity · SOC Analyst · Blue Team · Network Security
 
-*Part of my continuous hands-on cybersecurity learning journey through TryHackMe, Hack The Box, CTFs, and practical security projects.*
+*Part of my ongoing hands-on cybersecurity learning journey through TryHackMe, Hack The Box, CTFs, and practical security projects.*
+
+**15/24 Advent of Cyber 2026 challenges completed. 9 more to go. 🚀**
