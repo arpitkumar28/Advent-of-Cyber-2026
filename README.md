@@ -18,7 +18,8 @@
 | Completed Challenges | **14** |
 | Remaining Challenges | **10** |
 | Overall Completion | **58.3%** |
-| Current Milestone | Day 14 completed; Day 15 in progress |
+| Latest Completed Challenge | Day 14 — The Pickpocket |
+| Currently Working On | Day 15 — Who Turned Out the Lights? |
 
 **Overall progress**
 
@@ -28,209 +29,367 @@
 
 ---
 
-## 📅 Challenge Tracker — Updated Day 15
+## 📅 Complete Challenge Tracker
 
-Add this row immediately after Day 14 in your existing challenge tracker:
+All 24 Advent of Cyber challenges are tracked below. Completed challenges link to their individual technical write-ups.
 
 | Day | Challenge | Main Topics | Status | Write-up |
 |---|---|---|---|---|
-| 15 | Who Turned Out the Lights? | Wireshark, PCAP, HTTP, Network Traffic Analysis | 🔄 In Progress | [Read](./day-15/) |
+| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/) |
+| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/) |
+| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed | [Read](./day-03/) |
+| 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/) |
+| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/) |
+| 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/) |
+| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/) |
+| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/) |
+| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/) |
+| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/) |
+| 11 | Say the Magic Words | Prompt Injection, LLM Security, AI Security | ✅ Completed | [Read](./day-11/) |
+| 12 | Last Cookie Standing | Race Conditions, Concurrent Requests, Backend Security | ✅ Completed | [Read](./day-12/) |
+| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis, Alert Triage | ✅ Completed | [Read](./day-13/) |
+| 14 | The Pickpocket | Malware Awareness, Info Stealers, Password Security, MFA | ✅ Completed | [Read](./day-14/) |
+| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Traffic Analysis | 🔄 In Progress | [Read](./day-15/) |
+| 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 21 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 22 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 23 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 24 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 
-Days 16–24 remain pending.
+**Legend:** ✅ Completed · 🔄 In Progress · ⏳ Pending
 
 ---
 
-## 🌐 Day 15 — Who Turned Out the Lights?
+# 📚 Daily Write-ups & Learning Notes
 
-**Focus:** Network Traffic Analysis and Wireshark-Based Investigation
+Each completed room is documented with its objectives, investigation process, commands, technical explanations, security lessons, and key takeaways.
 
-**Platform:** TryHackMe  
-**Event:** Advent of Cyber 2026  
-**Category:** Network Security · SOC · Blue Team
+### 🎄 Day 01 — Who's Home?
 
-**Status:** 🔄 In Progress
+**Focus:** Windows Security and User Account Investigation
 
-### Topics covered
+Topics:
 
-- Wireshark packet-capture analysis.
-- PCAP and PCAPNG file inspection.
-- HTTP display filters.
-- Packet-list analysis.
-- Following HTTP streams.
-- HTTP request and response analysis.
-- Basic Authentication.
-- Base64 decoding.
-- Suspicious User-Agent identification.
-- Network threat hunting.
-- Extracting evidence from packet captures.
+- Windows user enumeration.
+- Local Users and Groups.
+- Administrator group membership.
+- Windows Event Viewer.
+- Windows security event IDs.
+- Investigating suspicious user accounts.
 
-### Practical investigation
+📖 [Read Day 01 Write-up](./day-01/)
 
-Investigated the simulated Wareville blackout using two packet captures:
+**Status:** ✅ Completed — 100%
 
-- `training.pcapng`
-- `blackout.pcapng`
+---
 
-The training capture introduced HTTP filtering, packet inspection, Follow HTTP Stream, and Basic Authentication.
+### 🔑 Day 02 — Key Under the Mat
 
-The investigation capture was used to identify suspicious GET Bandits traffic, inspect authentication headers, and follow the HTTP check-in communication.
+**Focus:** Password Security and Credential Protection
 
-### Task 3 — Verified findings
+Topics:
 
-| Question | Answer |
-|---|---|
-| HTTP display filter | `http` |
-| Destination column | `Destination` |
-| Training page title | `welcome` |
-| Accepted login credentials | `townhall:gingerbread` |
+- Weak and strong passwords.
+- Dictionary attacks.
+- Credential stuffing.
+- Password security.
+- Password managers.
+- Multi-factor authentication (MFA).
 
-### Task 4 — Investigation findings
+📖 [Read Day 02 Write-up](./day-02/)
 
-| Question | Finding |
-|---|---|
-| Attacker User-Agent | `GET-Bandits/1.0` |
-| Power-grid endpoint | `/admin/blackout` |
-| Power-grid credentials | `gridops:black0ut` |
-| Final check-in flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+**Status:** ✅ Completed — 100%
 
-### Key technical observations
+---
 
-**1. Attacker identification**
+### 🎣 Day 03 — Gone Phishing
 
-The User-Agent `GET-Bandits/1.0` provides a distinctive indicator for identifying the attacker's requests.
+**Focus:** Phishing Detection and Email Security
 
-**2. Suspicious HTTP request**
+Topics:
 
-The investigation identified an unsuccessful request to `/admin`, followed by an authenticated POST request to:
+- Social engineering.
+- Urgency and psychological pressure.
+- Suspicious sender addresses.
+- Lookalike domains.
+- URL inspection.
+- Email header investigation.
+- Verification through a second channel.
 
-```http
-POST /admin/blackout HTTP/1.1
-```
+📖 [Read Day 03 Write-up](./day-03/)
 
-**3. Authentication investigation**
+**Status:** ✅ Completed — 100%
 
-The Authorization header contained Base64-encoded credentials:
+---
+
+### 🐧 Day 04 — /home Alone
+
+**Focus:** Linux Command-Line Fundamentals
+
+Topics:
+
+- Linux filesystem navigation.
+- User and hostname identification.
+- System uptime and distribution information.
+- RAM and disk usage.
+- Linux services using `systemctl`.
+- Apache directories.
+- Bash script investigation.
+
+📖 [Read Day 04 Write-up](./day-04/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🔎 Day 05 — Open House
+
+**Focus:** Open Source Intelligence (OSINT)
+
+Topics:
+
+- Public website investigation.
+- `robots.txt` discovery.
+- PDF metadata extraction using ExifTool.
+- Username investigation.
+- Digital footprint analysis.
+- Identifying information useful in targeted phishing.
+
+📖 [Read Day 05 Write-up](./day-05/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🤖 Day 06 — hLLM Alone
+
+**Focus:** Large Language Models and AI-Assisted Security
+
+Topics:
+
+- Large Language Models (LLMs).
+- Next-token prediction.
+- Transformer architecture.
+- AI hallucinations.
+- Phishing email analysis using AIDE.
+- AI-assisted security research.
+- Critical infrastructure security.
+- Lighthouse sensor security.
+
+📖 [Read Day 06 Write-up](./day-06/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🌐 Day 07 — Home (Page) Alone
+
+**Focus:** Web Fundamentals and HTTP Communication
+
+Topics:
+
+- HTML, CSS and JavaScript.
+- Webpage structure and styling.
+- DNS resolution.
+- HTTP and HTTPS.
+- GET and POST requests.
+- HTTP headers and User-Agent.
+- HTTP response status codes.
+- Phishing website investigation.
+
+📖 [Read Day 07 Write-up](./day-07/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🚪 Day 08 — Behind Every Door
+
+**Focus:** Directory Brute-Forcing and Web Enumeration
+
+Topics:
+
+- Hidden website directories and files.
+- Directory brute-forcing.
+- Gobuster.
+- Wordlists and enumeration.
+- HTTP status codes.
+- Discovering hidden admin panels.
+- Exposed `.env` configuration files.
+- CMS credential exposure.
+- Web application security.
+
+📖 [Read Day 08 Write-up](./day-08/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🏠 Day 09 — Next Door Neighbour
+
+**Focus:** IDOR and Broken Access Control
+
+Topics:
+
+- Insecure Direct Object References (IDOR).
+- Identifying URL parameters.
+- Manipulating object identifiers in an authorised lab.
+- Subscriber account enumeration.
+- Base64 encoding and decoding.
+- Authentication vs authorisation.
+- Server-side access-control checks.
+- Protecting private user data.
+
+📖 [Read Day 09 Write-up](./day-09/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🔓 Day 10 — Let Myself In
+
+**Focus:** SQL Injection and Authentication Bypass
+
+Topics:
+
+- SQL Injection (SQLi).
+- Authentication bypass.
+- Vulnerable SQL login queries.
+- SQL tautologies such as `1=1`.
+- SQL comments using `--`.
+- Query manipulation.
+- Parameterised queries.
+- Prepared statements.
+- Secure database interactions.
+
+**Practical investigation:** Examined the Bank of Wareville Admin Portal, studied its Query Preview, and completed the authorised SQL injection login-bypass exercise.
+
+**Challenge flag:**
 
 ```text
-gridops:black0ut
+THM{SN34K3D_P45T_TH3_FR0NT_D00R}
 ```
 
-Base64 is encoding, not encryption. Credentials sent through unencrypted HTTP can be exposed through packet capture.
+📖 [Read Day 10 Write-up](./day-10/)
 
-**4. Network investigation**
-
-Following HTTP streams helped reconstruct the simulated attack activity and inspect the final check-in response.
-
-### SOC Analyst L1 skills practised
-
-- Network traffic analysis.
-- Wireshark and PCAP investigation.
-- HTTP request and response inspection.
-- Authentication investigation.
-- Suspicious User-Agent identification.
-- Network evidence collection.
-- Threat hunting fundamentals.
-- Security incident investigation.
-
-📖 **[Read Complete Day 15 Technical Write-up](./day-15/)**
+**Status:** ✅ Completed — 100%
 
 ---
 
-## 🧠 Skills & Technical Knowledge — Additions
+### 🧠 Day 11 — Say the Magic Words
 
-Add these rows to your existing skills table:
+**Focus:** Prompt Injection and AI Security
 
-| Security Domain | Skills and Concepts |
-|---|---|
-| Network Traffic Analysis | Wireshark, PCAP/PCAPNG inspection, HTTP filters, Follow HTTP Stream |
-| Network Authentication | HTTP Basic Authentication, Authorization headers, Base64 decoding |
-| HTTP Investigation | User-Agent inspection, request/response analysis, endpoint investigation |
-| Network Forensics | Packet inspection, communication reconstruction, evidence collection |
-| Blue Team | Network threat hunting, suspicious traffic identification, incident investigation |
+Topics:
 
----
+- System prompts and context windows.
+- Direct prompt injection.
+- Indirect prompt injection.
+- Chatbot boundary testing.
+- AI instruction manipulation.
+- Confidential information exposure.
+- Input classification.
+- Output filtering.
+- Protecting sensitive information in AI applications.
 
-## 🛠️ Tools & Technologies — Additions
+**Practical investigation:** Interacted with WarevilleBot, tested its normal behaviour and restrictions, and demonstrated direct prompt injection using an authority-style instruction.
 
-Add these entries to your existing tools table:
-
-| Tool / Technology | Application |
-|---|---|
-| Wireshark | Packet capture inspection and HTTP traffic analysis |
-| PCAP / PCAPNG | Saved network traffic evidence |
-| HTTP Display Filters | Filtering relevant web traffic |
-| Follow HTTP Stream | Reconstructing HTTP conversations |
-| Base64 | Understanding encoding and authentication headers |
-| HTTP Basic Authentication | Investigating authentication requests |
-| Network Forensics | Analysing captured network communications |
-
----
-
-## 🎯 Learning Goals — Updated
-
-Keep Days 1–14 checked and add:
-
-- [ ] Complete Day 15 — Who Turned Out the Lights?
-- [ ] Complete Day 16–24
-
----
-
-## 📁 Repository Structure — Updated
-
-Your repository structure should now include:
+**Challenge flag:**
 
 ```text
-Advent-of-Cyber-2026/
-│
-├── README.md
-├── sitemap.xml
-├── robots.txt
-│
-├── day-01/
-├── day-02/
-├── day-03/
-├── day-04/
-├── day-05/
-├── day-06/
-├── day-07/
-├── day-08/
-├── day-09/
-├── day-10/
-├── day-11/
-├── day-12/
-├── day-13/
-├── day-14/
-│
-├── day-15/
-│   └── index.md
-│
-└── day-16/ to day-24/
+THM{Pr0mpt_1nj3ct10n_W4r3v1ll3}
 ```
 
----
+📖 [Read Day 11 Write-up](./day-11/)
 
-## 🔄 Daily Documentation Workflow
-
-For every new Advent of Cyber challenge:
-
-1. Complete the TryHackMe room.
-2. Verify all accepted answers and challenge flags.
-3. Create a detailed write-up in `day-XX/index.md`.
-4. Update the challenge tracker.
-5. Add relevant topics, skills and technical findings.
-6. Update the progress badge and dashboard.
-7. Update the live website and sitemap.
-8. Update your personal portfolio.
-9. Publish the learning experience on LinkedIn.
-
-This keeps the repository, live website, portfolio and professional learning updates consistent.
+**Status:** ✅ Completed — 100%
 
 ---
 
-<p align="center">
-  <strong>14 Days Completed. Day 15 In Progress. 9 More Challenges Upcoming.</strong>
-  <br>
-  Learning cybersecurity one challenge at a time. 🚀
-</p>
+### 🍪 Day 12 — Last Cookie Standing
 
-#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #Wireshark #NetworkSecurity #SOC #BlueTeam #LearningJourney
+**Focus:** Race Conditions and Concurrent Request Handling
+
+Topics:
+
+- Race conditions.
+- Concurrent HTTP requests.
+- Python `concurrent.futures`.
+- HTTP POST requests.
+- Backend state validation.
+- Atomic operations.
+- Database locking.
+- Transactions and uniqueness constraints.
+- Idempotency controls.
+
+**Practical investigation:** Tested the Wareville Incident Review Portal's token-generation endpoint. After resetting the report, sent ten concurrent requests using Python. All ten returned HTTP 200 and generated different investigation tokens, confirming the race condition.
+
+**Key takeaway:** A report should generate only one investigation token. The backend must enforce this rule even when multiple requests arrive simultaneously.
+
+📖 [Read Day 12 Write-up](./day-12/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🏘️ Day 13 — Neighbourhood Watch
+
+**Focus:** SOC Fundamentals, SIEM Monitoring and Alert Investigation
+
+Topics:
+
+- Security Operations Centre (SOC) responsibilities.
+- Security Information and Event Management (SIEM).
+- Host logs and network logs.
+- Log collection, normalisation and detection rules.
+- Events, logs, alerts and incidents.
+- Alert triage and investigation timelines.
+- Identifying unapproved network destinations.
+- Evidence-based escalation and SOC hand-offs.
+
+**Practical investigation:** Reviewed Wareville Watch records and the SIEM alert for `GRID-TRAIN-01`. The controller contacted an unapproved destination (`10.10.24.19`) repeatedly before its heartbeat stopped. The evidence supported escalation for further investigation, not an unsupported attribution or definitive claim about the cause.
+
+**Challenge flag:**
+
+```text
+THM{EV1DENCE_B4_CL41MS}
+```
+
+📖 [Read Day 13 Write-up](./day-13/)
+
+**Status:** ✅ Completed — 100%
+
+---
+
+### 🕵️ Day 14 — The Pickpocket
+
+**Focus:** Malware Awareness and Browser Credential Theft
+
+Topics:
+
+- Malware terminology and common malware families.
+- Info stealers and spyware.
+- Common malware delivery methods, including cracked software and fake downloads.
+- Browser-saved password risks and local decryption capability.
+- Password managers and locked vaults.
+- Multi-factor authentication (MFA).
+- Safe software-download habits.
+
+**Practical investigation:** Used the room's safe demonstration tool in the isolated Ubuntu-VNC lab with fictional practice credentials. The script displayed the simulated browser logins and exposed the room flag. When directed at the password-manager vault, it returned no credentials because the vault was protected by a master password not stored with the vault file.
+
+**Challenge flag:**
+
+```text
+THM{y0ur_br0ws3r_sp1lls_secr3ts}
+```
+
+**Key takeaway:** A password manager, MFA and careful download habits provide complementary layers of protection. A password manager is not a complete defence against every form of malware, but a locked vault helps prevent the simple file-grab demonstrated in the lab.
+
+📖 [Read Day 14 Write-up](./day-14/)
+
+**Status:** ✅ Completed — 100%
+
