@@ -43,8 +43,8 @@ This repository is more than an answer collection. It documents:
 ## 📊 Progress Dashboard
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Daily%20Challenges-15%2F24-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Completion-62.5%25-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Daily%20Challenges-16%2F24-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Completion-66.7%25-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" />
 </p>
@@ -53,16 +53,16 @@ This repository is more than an answer collection. It documents:
 
 | Metric | Progress |
 |---|---:|
-| Daily challenges completed | 15 / 24 |
-| Daily challenges remaining | 9 |
-| Daily completion | 62.5% |
+| Daily challenges completed | 16 / 24 |
+| Daily challenges remaining | 8 |
+| Daily completion | 66.7% |
 | SideQuests completed | 7 / 7 |
 | SideQuest completion | 100% |
 | SideQuest points earned | 480 |
 
 **Daily challenges**
 
-`███████████████░░░░░░░░░` **15/24 — 62.5%**
+`████████████████░░░░░░░░` **16/24 — 66.7%**
 
 **SideQuests**
 
@@ -70,7 +70,7 @@ This repository is more than an answer collection. It documents:
 
 > Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 15 — Who Turned Out the Lights?
+**Latest daily challenge:** Day 16 — Footprints in the Snow
 
 **Latest SideQuest:** SQ7 — Peak 404: Summit Not Found
 
@@ -97,7 +97,7 @@ The main Advent of Cyber challenge tracker.
 | 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis | ✅ Complete | [Read](./day-13/index.md) |
 | 14 | The Pickpocket | Malware Awareness, Info Stealers | ✅ Complete | [Read](./day-14/index.md) |
 | 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/index.md) |
-| 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
 | 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -146,6 +146,7 @@ Seven additional challenges completed, covering advanced enumeration, exploitati
 **Skills:** Client-side trust, HMAC, command injection, Linux enumeration, predictable credentials, privilege escalation.
 
 **Accepted flags**
+
 ```text
 THM{never_trust_a_client_side_scoreboard}
 THM{the_stream_gives_up_its_files}
@@ -173,6 +174,7 @@ THM{the_yeti_trusted_too_soon}
 **Skills:** MP4 inspection, binary analysis, ELF structure, hexadecimal recovery, file reconstruction, digital forensics.
 
 **Accepted answer**
+
 ```text
 BCA-BGHCD
 ```
@@ -198,6 +200,7 @@ BCA-BGHCD
 **Skills:** OSINT, DICOM, command injection, Linux service enumeration, cron, tar wildcard injection, privilege escalation.
 
 **Accepted flags**
+
 ```text
 CCPACS7QK2XM4RT9
 THM{th1s_institut1on_run5_sh3lls}
@@ -235,6 +238,7 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 - Unsafe process handle inheritance.
 
 **Accepted flags**
+
 ```text
 THM{cr4sh_dump5_n3v3r_f0rg3t}
 THM{4_d00r_k3pt_0p3n_f0r_y}
@@ -269,6 +273,7 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 **Skills:** Windows memory forensics, Volatility 3, DLL side-loading, Ghidra, XOR, PCAPNG, Wireshark, TLS, RSA, Fermat factorisation, RC4.
 
 **Accepted flag**
+
 ```text
 THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 ```
@@ -336,6 +341,7 @@ Host Docker Socket
 - AppArmor and Redis exposure.
 
 **Accepted flags**
+
 ```text
 THM{the_portal_was_only_the_first_wall}
 THM{the_stream_compiles_what_you_feed_it}
@@ -435,6 +441,7 @@ THM{nothing_in_this_town_is_where_it_should_be}
 | 9401 | BLUE Key Lock |
 
 **Accepted flags**
+
 ```text
 THM{peak404_base_red_9de94c726419}
 THM{peak404_base_blue_c1d196d682ce}
@@ -472,9 +479,9 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-## 🔍 Section 03 — Featured Investigation: Day 15
+## 🔍 Section 03 — Featured Investigations: Days 15–16
 
-### Who Turned Out the Lights?
+### Day 15 — Who Turned Out the Lights?
 
 **Focus:** Wireshark · PCAP analysis · HTTP · Network forensics
 
@@ -505,21 +512,78 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
+### Day 16 — Footprints in the Snow
+
+**Focus:** SSH · Linux Authentication Logs · Brute-Force Detection · SOC Investigation
+
+**Evidence source:** `/var/log/auth.log.1`
+
+**Investigation findings**
+
+| Investigation | Finding |
+|---|---|
+| Attack type | SSH Password Brute-Force |
+| Attacker IP | `192.168.130.54` |
+| Targeted usernames | `it-admin`, `it-backup`, `it-support` |
+| Existing account | `it-support` |
+| First successful authentication | `2026-07-28 10:27:29` |
+| Room completion | 100% |
+
+**Key concepts practised**
+- SSH password and public-key authentication.
+- Linux user identification using `id`.
+- Authentication-log analysis.
+- Identifying failed and successful SSH login attempts.
+- Detecting repeated login failures.
+- Identifying attacker source IP addresses.
+- Recognising invalid and existing usernames.
+- Constructing an incident timeline.
+
+**Useful Linux commands**
+
+```bash
+id
+```
+
+```bash
+cat /var/log/auth.log.1
+```
+
+```bash
+grep "Failed password" /var/log/auth.log.1
+```
+
+```bash
+grep "Accepted password" /var/log/auth.log.1
+```
+
+```bash
+grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
+```
+
+**SOC relevance:** Detect brute-force attempts, investigate authentication patterns, identify compromised accounts, analyse Linux logs, correlate source IP addresses, and build incident timelines.
+
+**Defensive lessons:** Prefer SSH key authentication where appropriate, restrict SSH access, enforce strong unique credentials, apply rate limiting, disable direct root login, and monitor authentication logs centrally.
+
+[Read the Day 16 writeup](./day-16/index.md)
+
+---
+
 ## 🧠 Section 04 — Technical Skills Developed
 
 | Domain | Skills and concepts |
 |---|---|
 | Windows Security | Event logs, user enumeration, Windows services, process security |
-| Linux Security | Bash, Linux enumeration, restricted shells, privilege escalation |
+| Linux Security | Bash, Linux enumeration, restricted shells, privilege escalation, authentication logs |
 | Network Security | TCP/IP, HTTP, DNS, network enumeration, packet analysis |
 | Web Security | HTML, JavaScript, directory enumeration, IDOR, SQL injection, SSTI |
-| Authentication | Password security, MFA, session handling, access control |
+| Authentication | Password security, MFA, SSH authentication, session handling, access control |
 | Digital Forensics | PCAP analysis, memory analysis, file recovery, metadata |
 | Malware Analysis | Info stealers, suspicious processes, DLL side-loading |
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
 | Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
-| Defensive Security | SIEM fundamentals, log analysis, alert triage, detection opportunities |
+| Defensive Security | SIEM fundamentals, Linux log analysis, authentication monitoring, alert triage |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
 
 ---
@@ -530,9 +594,10 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 |---|---|
 | Lab Platform | TryHackMe |
 | Network Enumeration | Nmap |
+| Password Auditing | Hydra |
 | Windows Investigation | Event Viewer, PowerShell, WinDbg, Sysinternals, Process Explorer, System Informer |
 | Windows Internals | Windows APIs, process handles, crash dumps |
-| Linux | Linux Terminal, Bash, rbash, SSH |
+| Linux | Linux Terminal, Bash, rbash, SSH, grep |
 | Web Testing | curl, Gobuster, wordlists, browser developer tools |
 | File Forensics | ExifTool, `file`, `ffprobe`, `readelf` |
 | Network Forensics | Wireshark, TShark |
@@ -541,7 +606,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 | Cryptography | OpenSSL, CyberChef, Python |
 | Programming | Python, SQL |
 | Infrastructure | Docker CLI, Redis CLI, AppArmor |
-| SOC Concepts | SIEM, log analysis, alert triage, incident investigation |
+| SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation |
 
 ---
 
@@ -562,6 +627,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 | Day 12 | Race conditions and backend security |
 | Day 13 | SIEM fundamentals, log analysis, alert triage |
 | Day 14 | Malware awareness and information stealers |
+| Day 16 | SSH brute-force detection, Linux authentication logs, account compromise investigation |
 | SQ1, SQ3 | Linux enumeration and privilege escalation |
 | SQ2 | File and binary forensics |
 | SQ4 | Windows endpoint and process security |
@@ -573,6 +639,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 - Analysing Windows and Linux logs.
 - Identifying suspicious authentication and user activity.
+- Detecting SSH brute-force activity.
 - Investigating suspicious processes and services.
 - Analysing network traffic and PCAP files.
 - Understanding common web and infrastructure attacks.
@@ -589,8 +656,8 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–15
-- [ ] Day 16–20
+- [x] Day 11–16
+- [ ] Day 17–20
 - [ ] Day 21–24
 - [ ] Complete all 24 writeups
 
@@ -611,6 +678,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 - [x] Record important findings and accepted flags.
 - [x] Track tools and technical skills.
 - [x] Document defensive security lessons.
+- [x] Document Day 16 SSH brute-force investigation.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Publish all 24 daily writeups.
@@ -659,8 +727,12 @@ Advent-of-Cyber-2026/
 │   └── index.md
 ├── day-15/
 │   └── index.md
-│
-├── day-16/ ... day-24/
+├── day-16/
+│   └── index.md
+├── day-17/
+│   └── index.md
+├── ...
+├── day-24/
 │   └── index.md
 │
 └── side-quests/
@@ -721,10 +793,12 @@ For SideQuests, I also maintain separate technical writeups, challenge metadata,
   </a>
 </p>
 
-**Project repository:**  
+**Project repository:**
+
 https://github.com/arpitkumar28/Advent-of-Cyber-2026
 
-**Live GitHub Pages portfolio:**  
+**Live GitHub Pages portfolio:**
+
 https://arpitkumar28.github.io/Advent-of-Cyber-2026/
 
 ---
@@ -741,13 +815,14 @@ All testing and security exercises are performed within the intended lab environ
 
 | Achievement | Result |
 |---|---:|
-| Daily Advent challenges | 15 / 24 |
+| Daily Advent challenges | 16 / 24 |
+| Daily challenges remaining | 8 |
 | SideQuests | 7 / 7 |
 | SideQuest points | 480 |
-| Current daily completion | 62.5% |
+| Current daily completion | 66.7% |
 | SideQuest completion | 100% |
 
-**15 daily challenges completed. 9 to go.**
+**16 daily challenges completed. 8 to go.**
 
 **7 SideQuests completed. 480 points earned.**
 
@@ -760,5 +835,5 @@ All testing and security exercises are performed within the intended lab environ
 </p>
 
 <p align="center">
-  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LearningJourney
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #LearningJourney
 </p>
