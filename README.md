@@ -6,33 +6,23 @@ This repository documents my daily Advent of Cyber challenges and Cypher Creek S
 
 My primary objective is to strengthen my practical cybersecurity skills and build a portfolio aligned with my career goal of becoming a **SOC Analyst L1 / Blue Team professional**.
 
-<p align="center">
-  <a href="https://tryhackme.com/p/ArpitKumar28">
-    <img src="https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Profile" />
-  </a>
-  <a href="https://github.com/arpitkumar28">
-    <img src="https://img.shields.io/badge/GitHub-arpitkumar28-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
-  </a>
-  <a href="https://www.linkedin.com/in/arpitkumar0211/">
-    <img src="https://img.shields.io/badge/LinkedIn-Arpit_Kumar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn Profile" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://tryhackme.com/p/ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)">     \<img src="[https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Profile" />   \</a>   \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">     \<img src="[https://img.shields.io/badge/GitHub-arpitkumar28-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-arpitkumar28-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a>   \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Arpit_Kumar-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Arpit_Kumar-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn Profile" />   \</a> \</p>
 
 ---
 
 ## 📊 Journey Dashboard
 
-| Metric | Current Progress |
-|---|---:|
-| Total Daily Challenges | 24 |
-| Completed Daily Challenges | 15 |
-| Remaining Daily Challenges | 9 |
-| Daily Challenge Completion | 62.5% |
-| Completed Cypher Creek SideQuests | 6/6 |
-| SideQuest Completion | 100% |
-| Total SideQuest Room Points | 390 |
-| Latest Completed Daily Challenge | Day 15 – Who Turned Out the Lights? |
-| Latest Completed SideQuest | SQ6 – The Matryoshka |
+| Metric                            |                    Current Progress |
+| --------------------------------- | ----------------------------------: |
+| Total Daily Challenges            |                                  24 |
+| Completed Daily Challenges        |                                  15 |
+| Remaining Daily Challenges        |                                   9 |
+| Daily Challenge Completion        |                               62.5% |
+| Completed Cypher Creek SideQuests |                                 7/7 |
+| SideQuest Completion              |                                100% |
+| Total SideQuest Room Points       |                                 480 |
+| Latest Completed Daily Challenge  | Day 15 – Who Turned Out the Lights? |
+| Latest Completed SideQuest        |    SQ7 – Peak 404: Summit Not Found |
 
 ### Daily Advent of Cyber Progress
 
@@ -40,7 +30,7 @@ My primary objective is to strengthen my practical cybersecurity skills and buil
 
 ### Cypher Creek SideQuest Progress
 
-`████████████████████` **6/6 – 100%**
+`████████████████████` **7/7 – 100%**
 
 > **Progress tracking:** Daily Advent of Cyber challenges and Cypher Creek SideQuests are tracked independently. Completing a SideQuest does not increase the 24-day challenge count.
 
@@ -48,32 +38,32 @@ My primary objective is to strengthen my practical cybersecurity skills and buil
 
 ## 📅 Daily Advent of Cyber Challenge Tracker
 
-| Day | Challenge | Main Topics | Status | Write-up |
-|---|---|---|---|---|
-| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Completed | [Read](./day-01/index.md) |
-| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Completed | [Read](./day-02/index.md) |
-| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Completed | [Read](./day-03/index.md) |
-| 04 | /home Alone | Linux CLI, Filesystem, System Services, Bash | ✅ Completed | [Read](./day-04/index.md) |
-| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Completed | [Read](./day-05/index.md) |
-| 06 | hLLM Alone | LLMs, Next-Token Prediction, AI Security | ✅ Completed | [Read](./day-06/index.md) |
-| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Completed | [Read](./day-07/index.md) |
-| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing, Web Enumeration | ✅ Completed | [Read](./day-08/index.md) |
-| 09 | Next Door Neighbour | IDOR, Broken Access Control, Account Enumeration | ✅ Completed | [Read](./day-09/index.md) |
-| 10 | Let Myself In | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/index.md) |
-| 11 | Say the Magic Words | Prompt Injection, LLM Security, AI Security | ✅ Completed | [Read](./day-11/index.md) |
-| 12 | Last Cookie Standing | Race Conditions, Concurrent Requests, Backend Security | ✅ Completed | [Read](./day-12/index.md) |
-| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis, Alert Triage | ✅ Completed | [Read](./day-13/index.md) |
-| 14 | The Pickpocket | Malware Awareness, Info Stealers, Password Security | ✅ Completed | [Read](./day-14/index.md) |
-| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Forensics | ✅ Completed | [Read](./day-15/index.md) |
-| 16 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 21 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 22 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 23 | Upcoming Challenge | To be updated | ⏳ Pending | — |
-| 24 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| Day | Challenge                  | Main Topics                                               | Status      | Write-up                  |
+| --- | -------------------------- | --------------------------------------------------------- | ----------- | ------------------------- |
+| 01  | Who's Home?                | Windows Security, User Enumeration, Event Logs            | ✅ Completed | [Read](./day-01/index.md) |
+| 02  | Key Under the Mat          | Password Security, Credential Stuffing, MFA               | ✅ Completed | [Read](./day-02/index.md) |
+| 03  | Gone Phishing              | Phishing, Social Engineering, Email Security              | ✅ Completed | [Read](./day-03/index.md) |
+| 04  | /home Alone                | Linux CLI, Filesystem, System Services, Bash              | ✅ Completed | [Read](./day-04/index.md) |
+| 05  | Open House                 | OSINT, Website Enumeration, PDF Metadata                  | ✅ Completed | [Read](./day-05/index.md) |
+| 06  | hLLM Alone                 | LLMs, Next-Token Prediction, AI Security                  | ✅ Completed | [Read](./day-06/index.md) |
+| 07  | Home (Page) Alone          | HTML, CSS, JavaScript, DNS, HTTP                          | ✅ Completed | [Read](./day-07/index.md) |
+| 08  | Behind Every Door          | Gobuster, Directory Brute-Forcing, Web Enumeration        | ✅ Completed | [Read](./day-08/index.md) |
+| 09  | Next Door Neighbour        | IDOR, Broken Access Control, Account Enumeration          | ✅ Completed | [Read](./day-09/index.md) |
+| 10  | Let Myself In              | SQL Injection, Authentication Bypass, Prepared Statements | ✅ Completed | [Read](./day-10/index.md) |
+| 11  | Say the Magic Words        | Prompt Injection, LLM Security, AI Security               | ✅ Completed | [Read](./day-11/index.md) |
+| 12  | Last Cookie Standing       | Race Conditions, Concurrent Requests, Backend Security    | ✅ Completed | [Read](./day-12/index.md) |
+| 13  | Neighbourhood Watch        | SOC Fundamentals, SIEM, Log Analysis, Alert Triage        | ✅ Completed | [Read](./day-13/index.md) |
+| 14  | The Pickpocket             | Malware Awareness, Info Stealers, Password Security       | ✅ Completed | [Read](./day-14/index.md) |
+| 15  | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP, Network Forensics         | ✅ Completed | [Read](./day-15/index.md) |
+| 16  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 17  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 18  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 19  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 20  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 21  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 22  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 23  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
+| 24  | Upcoming Challenge         | To be updated                                             | ⏳ Pending   | —                         |
 
 **Legend:** ✅ Completed · 🔄 In Progress · ⏳ Pending
 
@@ -87,32 +77,33 @@ These challenges are maintained separately from the regular 24 daily Advent of C
 
 ## SideQuest Tracker
 
-| SideQuest | Focus Areas | Category | Difficulty | Points | Status |
-|---|---|---|---|---:|---|
-| SQ1 – The Unwinnable Game | Client-side validation, command injection, Linux enumeration, privilege escalation | Boot 2 Root | Easy | 30 | ✅ 100% |
-| SQ2 – Box Office | MP4 inspection, ELF-header recovery, file reconstruction | File Forensics | Medium | 30 | ✅ 100% |
-| SQ3 – Doctors Orders | OSINT, DICOM investigation, command injection, Linux privilege escalation | OSINT + Priv Esc | Medium | 60 | ✅ 100% |
-| SQ4 – Hand-Me-Down | Windows reverse engineering, crash dumps, service investigation, handle inheritance | Windows Reverse Engineering | Medium | 60 | ✅ 100% |
-| SQ5 – Silent Night | Windows memory forensics, DLL side-loading, TLS and RC4 analysis | Forensics | Hard | 120 | ✅ 100% |
-| SQ6 – The Matryoshka | SSTI, unsafe YAML, restricted shells, Docker socket, Redis | Boot 2 Root + Nesting | Hard | 90 | ✅ 100% |
+| SideQuest                        | Focus Areas                                                                                                                | Category                    | Difficulty | Points | Status |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------- | ---------- | -----: | ------ |
+| SQ1 – The Unwinnable Game        | Client-side validation, command injection, Linux enumeration, privilege escalation                                         | Boot 2 Root                 | Easy       |     30 | ✅ 100% |
+| SQ2 – Box Office                 | MP4 inspection, ELF-header recovery, file reconstruction                                                                   | File Forensics              | Medium     |     30 | ✅ 100% |
+| SQ3 – Doctors Orders             | OSINT, DICOM investigation, command injection, Linux privilege escalation                                                  | OSINT + Priv Esc            | Medium     |     60 | ✅ 100% |
+| SQ4 – Hand-Me-Down               | Windows reverse engineering, crash dumps, service investigation, handle inheritance                                        | Windows Reverse Engineering | Medium     |     60 | ✅ 100% |
+| SQ5 – Silent Night               | Windows memory forensics, DLL side-loading, TLS and RC4 analysis                                                           | Forensics                   | Hard       |    120 | ✅ 100% |
+| SQ6 – The Matryoshka             | SSTI, unsafe YAML, restricted shells, Docker socket, Redis                                                                 | Boot 2 Root + Nesting       | Hard       |     90 | ✅ 100% |
+| SQ7 – Peak 404: Summit Not Found | Unicode homoglyphs, MD5 length extension, SQL injection, heap disclosure, Linux privilege escalation, race conditions, UAF | Boot2Root                   | Hard       |     90 | ✅ 100% |
 
 ### SideQuest Summary
 
-| Metric | Result |
-|---|---:|
-| Total SideQuests Completed | 6 |
-| Completed Rooms | 6/6 |
-| Completion Rate | 100% |
-| Total Room Points | 390 |
-| Latest Completed SideQuest | SQ6 – The Matryoshka |
+| Metric                     |                           Result |
+| -------------------------- | -------------------------------: |
+| Total SideQuests Completed |                                7 |
+| Completed Rooms            |                              7/7 |
+| Completion Rate            |                             100% |
+| Total Room Points          |                              480 |
+| Latest Completed SideQuest | SQ7 – Peak 404: Summit Not Found |
 
 ---
 
 ## 🎮 SQ1 – The Unwinnable Game
 
-**Category:** Boot 2 Root  
-**Difficulty:** Easy  
-**Points:** 30  
+**Category:** Boot 2 Root
+**Difficulty:** Easy
+**Points:** 30
 **Completion:** 100%
 
 ### Objective
@@ -137,28 +128,28 @@ Investigate the browser-based game, recover the town's files, gain access to the
 - Predictable credential generation.
 - Privilege escalation through unsafe maintenance workflows.
 
-<details>
-<summary>🔐 Reveal all five accepted SQ1 flags</summary>
+\<details>
+\<summary>🔐 Reveal all five accepted SQ1 flags\</summary>
 
-| Objective | Accepted Flag |
-|---|---|
-| Claim the prize | `THM{never_trust_a_client_side_scoreboard}` |
-| First foothold | `THM{the_stream_gives_up_its_files}` |
-| Relay's notes | `THM{the_key_was_hiding_in_the_comments}` |
-| Same recipe | `THM{same_recipe_every_time}` |
-| Who runs the relay | `THM{the_yeti_trusted_too_soon}` |
+| Objective          | Accepted Flag                               |
+| ------------------ | ------------------------------------------- |
+| Claim the prize    | `THM{never_trust_a_client_side_scoreboard}` |
+| First foothold     | `THM{the_stream_gives_up_its_files}`        |
+| Relay's notes      | `THM{the_key_was_hiding_in_the_comments}`   |
+| Same recipe        | `THM{same_recipe_every_time}`               |
+| Who runs the relay | `THM{the_yeti_trusted_too_soon}`            |
 
-</details>
+\</details>
 
-📖 **[Read the full SQ1 technical write-up](./side-quests/sq1-the-unwinnable-game/index.md)**
+📖 [**Read the full SQ1 technical write-up**](./side-quests/sq1-the-unwinnable-game/index.md)
 
 ---
 
 ## 🎟️ SQ2 – Box Office
 
-**Category:** File Forensics  
-**Difficulty:** Medium  
-**Points:** 30  
+**Category:** File Forensics
+**Difficulty:** Medium
+**Points:** 30
 **Completion:** 100%
 
 ### Objective
@@ -186,22 +177,22 @@ Recover the code hidden inside the Bandit Yeti's video message.
 - Linux executable formats.
 - Digital file forensics.
 
-<details>
-<summary>🔐 Reveal SQ2 accepted answer</summary>
+\<details>
+\<summary>🔐 Reveal SQ2 accepted answer\</summary>
 
 `BCA-BGHCD`
 
-</details>
+\</details>
 
-📖 **[Read the full SQ2 technical write-up](./side-quests/sq2-box-office/index.md)**
+📖 [**Read the full SQ2 technical write-up**](./side-quests/sq2-box-office/index.md)
 
 ---
 
 ## 🩺 SQ3 – Doctors Orders
 
-**Category:** OSINT + Privilege Escalation  
-**Difficulty:** Medium  
-**Points:** 60  
+**Category:** OSINT + Privilege Escalation
+**Difficulty:** Medium
+**Points:** 60
 **Completion:** 100%
 
 ### Objective
@@ -230,26 +221,26 @@ Investigate the targeting of Cypher Creek Clinic through OSINT, retrace the atta
 - Tar wildcard injection.
 - Linux privilege escalation.
 
-<details>
-<summary>🔐 Reveal SQ3 answers and flags</summary>
+\<details>
+\<summary>🔐 Reveal SQ3 answers and flags\</summary>
 
-| Question | Accepted Answer |
-|---|---|
-| DICOM Called AE Title | `CCPACS7QK2XM4RT9` |
-| User flag | `THM{th1s_institut1on_run5_sh3lls}` |
-| Root flag | `THM{d4shing_thr0ugh_th3_sh3ll}` |
+| Question              | Accepted Answer                     |
+| --------------------- | ----------------------------------- |
+| DICOM Called AE Title | `CCPACS7QK2XM4RT9`                  |
+| User flag             | `THM{th1s_institut1on_run5_sh3lls}` |
+| Root flag             | `THM{d4shing_thr0ugh_th3_sh3ll}`    |
 
-</details>
+\</details>
 
-📖 **[Read the full SQ3 technical write-up](./side-quests/sq3-doctors-orders/index.md)**
+📖 [**Read the full SQ3 technical write-up**](./side-quests/sq3-doctors-orders/index.md)
 
 ---
 
 ## 🪟 SQ4 – Hand-Me-Down
 
-**Category:** Windows Reverse Engineering  
-**Difficulty:** Medium  
-**Points:** 60  
+**Category:** Windows Reverse Engineering
+**Difficulty:** Medium
+**Points:** 60
 **Completion:** 100%
 
 ### Objective
@@ -269,16 +260,16 @@ Investigate the contractor's Timberline monitoring agent on the isolated Windows
 
 ### Important Investigation Findings
 
-| Area | Finding |
-|---|---|
-| Target | `TBL-JUMP-01` |
-| Application | Timberline Device Health |
-| Initial Account | `testuser` |
-| Service | `TimberlineDHS` |
-| Service Privilege | LocalSystem |
-| Debug Marker | `TDHADEBUG.log` |
-| Main Weakness | Unsafe inheritance of a privileged process handle |
-| Final Privilege Level | SYSTEM |
+| Area                  | Finding                                           |
+| --------------------- | ------------------------------------------------- |
+| Target                | `TBL-JUMP-01`                                     |
+| Application           | Timberline Device Health                          |
+| Initial Account       | `testuser`                                        |
+| Service               | `TimberlineDHS`                                   |
+| Service Privilege     | LocalSystem                                       |
+| Debug Marker          | `TDHADEBUG.log`                                   |
+| Main Weakness         | Unsafe inheritance of a privileged process handle |
+| Final Privilege Level | SYSTEM                                            |
 
 ### Key Technical Concepts
 
@@ -293,19 +284,17 @@ Investigate the contractor's Timberline monitoring agent on the isolated Windows
 - `DuplicateHandle`.
 - Windows privilege escalation.
 
-<details>
-<summary>🔐 Reveal SQ4 licence key / user flag</summary>
+\<details> \<summary>🔐 Reveal SQ4 licence key / user flag\</summary>
 
 `THM{cr4sh_dump5_n3v3r_f0rg3t}`
 
-</details>
+\</details>
 
-<details>
-<summary>🔐 Reveal SQ4 root flag</summary>
+\<details> \<summary>🔐 Reveal SQ4 root flag\</summary>
 
 `THM{4_d00r_k3pt_0p3n_f0r_y}`
 
-</details>
+\</details>
 
 ### SOC Analyst / Blue Team Relevance
 
@@ -321,15 +310,15 @@ Investigate unexpected crash dumps, sensitive information exposed in process mem
 - Grant process handles only the access rights they require.
 - Monitor unusual process creation and process-access activity.
 
-📖 **[Read the full SQ4 technical write-up](./side-quests/sq4-hand-me-down/index.md)**
+📖 [**Read the full SQ4 technical write-up**](./side-quests/sq4-hand-me-down/index.md)
 
 ---
 
 ## 🌙 SQ5 – Silent Night
 
-**Category:** Forensics  
-**Difficulty:** Hard  
-**Points:** 120  
+**Category:** Forensics
+**Difficulty:** Hard
+**Points:** 120
 **Completion:** 100%
 
 ### Objective
@@ -365,19 +354,19 @@ artifacts/
 
 ### Key Investigation Findings
 
-| Area | Finding |
-|---|---|
-| Suspicious Process | `DepotView.exe` |
-| Process ID | `8844` |
-| Suspicious DLL | `VERSION.dll` |
-| Malicious Technique | DLL side-loading |
-| Remote Hostname | `silent-night.thm` |
-| Remote IP | `192.168.1.141` |
-| Memory Analysis | Volatility 3 |
-| Reverse Engineering | Ghidra |
-| Network Analysis | Wireshark |
-| Cryptographic Analysis | RSA and RC4 |
-| Completion | 100% |
+| Area                   | Finding            |
+| ---------------------- | ------------------ |
+| Suspicious Process     | `DepotView.exe`    |
+| Process ID             | `8844`             |
+| Suspicious DLL         | `VERSION.dll`      |
+| Malicious Technique    | DLL side-loading   |
+| Remote Hostname        | `silent-night.thm` |
+| Remote IP              | `192.168.1.141`    |
+| Memory Analysis        | Volatility 3       |
+| Reverse Engineering    | Ghidra             |
+| Network Analysis       | Wireshark          |
+| Cryptographic Analysis | RSA and RC4        |
+| Completion             | 100%               |
 
 ### Key Technical Concepts
 
@@ -396,23 +385,16 @@ artifacts/
 - RC4 stream cipher.
 - Python-based forensic scripting.
 
-<details>
-<summary>🔐 Reveal the SQ5 accepted flag</summary>
+\<details>
+\<summary>🔐 Reveal the SQ5 accepted flag\</summary>
 
 `THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}`
 
-</details>
+\</details>
 
 ### SOC Analyst / Blue Team Relevance
 
-Investigate:
-
-- Unexpected processes executing from user-writable directories.
-- Unusual DLLs loaded from application folders.
-- Suspicious network connections.
-- Unfamiliar hostnames and destination IP addresses.
-- Weak cryptographic configurations.
-- Unexpected encrypted payloads.
+Investigate unexpected processes executing from user-writable directories, unusual DLLs loaded from application folders, suspicious network connections, unfamiliar hostnames and destination IP addresses, weak cryptographic configurations, and unexpected encrypted payloads.
 
 ### Defensive Recommendations
 
@@ -425,79 +407,77 @@ Investigate:
 - Disable outdated cryptographic algorithms such as RC4.
 - Correlate endpoint and network telemetry during investigations.
 
-📖 **[Read the full SQ5 technical write-up](./side-quests/sq5-silent-night/index.md)**
+📖 [**Read the full SQ5 technical write-up**](./side-quests/sq5-silent-night/index.md)
 
 ---
 
 ## 🪆 SQ6 – The Matryoshka
 
-**Category:** Boot 2 Root + Nesting  
-**Difficulty:** Hard  
-**Points:** 90  
+**Category:** Boot 2 Root + Nesting
+**Difficulty:** Hard
+**Points:** 90
 **Completion:** 100%
 
 ### Room Information
 
-| Field | Details |
-|---|---|
-| Platform | TryHackMe |
-| Event | Advent of Cyber 2026 |
-| Room | SQ6 – The Matryoshka |
-| Difficulty | Hard |
-| Category | Boot 2 Root + Nesting |
-| Room Points | 90 |
-| Completion | 100% |
-| Accepted Flags | 6/6 |
+| Field            | Details                                |
+| ---------------- | -------------------------------------- |
+| Platform         | TryHackMe                              |
+| Event            | Advent of Cyber 2026                   |
+| Room             | SQ6 – The Matryoshka                   |
+| Difficulty       | Hard                                   |
+| Category         | Boot 2 Root + Nesting                  |
+| Room Points      | 90                                     |
+| Completion       | 100%                                   |
+| Accepted Flags   | 6/6                                    |
 | TryHackMe Reward | +33 XP, including +7 XP XP Boost bonus |
 
-**[TryHackMe Room – SQ6 The Matryoshka](https://tryhackme.com/room/sq6-the-matryoshka-h34s)**
+[**TryHackMe Room – SQ6 The Matryoshka**](https://tryhackme.com/room/sq6-the-matryoshka-h34s)
 
 ### Objective
 
 Unravel the nested infrastructure disguised as a civic telemetry node, investigate each confinement boundary, and identify the weaknesses connecting the portal, telemetry pipeline, build service, gate, deployment runner, host container runtime, and Redis.
 
-The investigation required following data between multiple services instead of relying only on service banners and exposed ports.
-
 ### Tools Used
 
-| Tool | Purpose |
-|---|---|
-| Nmap | TCP port scanning and service discovery |
-| curl | HTTP request and endpoint testing |
-| FTP / Python ftplib | FTP enumeration and file ingestion |
-| Python 3 | Automation and forensic scripting |
-| SSH | Remote access to the gate |
-| Redis CLI | Redis key and value inspection |
-| Linux Utilities | Filesystem, mount and permission investigation |
-| Docker CLI | Container and Docker socket investigation |
-| AppArmor | Linux mandatory access-control investigation |
+| Tool                | Purpose                                        |
+| ------------------- | ---------------------------------------------- |
+| Nmap                | TCP port scanning and service discovery        |
+| curl                | HTTP request and endpoint testing              |
+| FTP / Python ftplib | FTP enumeration and file ingestion             |
+| Python 3            | Automation and forensic scripting              |
+| SSH                 | Remote access to the gate                      |
+| Redis CLI           | Redis key and value inspection                 |
+| Linux Utilities     | Filesystem, mount and permission investigation |
+| Docker CLI          | Container and Docker socket investigation      |
+| AppArmor            | Linux mandatory access-control investigation   |
 
 ### Attack Chain Overview
 
 ```text
 External Reconnaissance
-        |
-        v
+       |
+       v
 Operator Portal
 Jinja2 SSTI
-        |
-        v
+       |
+       v
 Anonymous FTP / Collector
 Path Traversal and File Placement
-        |
-        v
+       |
+       v
 Builder
 Unsafe YAML Deserialization
-        |
-        v
+       |
+       v
 Gate
 Restricted rbash and SUID Helper
-        |
-        v
+       |
+       v
 Internal Deployment Runner
 Host Filesystem Mounted at /host
-        |
-        v
+       |
+       v
 Host Docker Socket
 Container and Protected Vault Investigation
 ```
@@ -506,316 +486,13 @@ Container and Protected Vault Investigation
 
 ```text
 Redis Service
-      |
-      v
+     |
+     v
 Unauthenticated Access
-      |
-      v
+     |
+     v
 Independent Side Flag
 ```
-
-### Phase 1 – Initial Reconnaissance
-
-Start the TryHackMe machine and wait until it becomes available.
-
-Set the target to the lab machine IP displayed in the room, not the AttackBox IP.
-
-```bash
-export TARGET="YOUR_LAB_MACHINE_IP"
-
-mkdir -p ~/sq6-matryoshka
-cd ~/sq6-matryoshka
-```
-
-Perform a full TCP port scan:
-
-```bash
-sudo nmap -Pn -n -p- --open -T4 \
-  --min-rate 2000 \
-  -oN full-port-scan.txt "$TARGET"
-```
-
-Enumerate discovered services:
-
-```bash
-PORTS=$(grep -oE '^[0-9]+/tcp' full-port-scan.txt |
-  cut -d/ -f1 | paste -sd,)
-
-echo "$PORTS"
-
-sudo nmap -Pn -n -sC -sV -p "$PORTS" \
-  -oN service-scan.txt "$TARGET"
-```
-
-The following ports were relevant in the observed walkthrough instance. Port mappings can vary, so verify them against your own instance.
-
-| Port | Service / Role | Finding |
-|---|---|---|
-| 5723 | Operator Portal | Flask/Jinja2 status endpoint |
-| 7319 | Anonymous FTP Dropbox | Telemetry file-ingestion channel |
-| 2341 | Redis | Independent side flag |
-| 4117 | SSH Gate | Restricted relay account |
-
-**Reconnaissance takeaway:** Many exposed services were decoys. The useful attack path came from understanding how internal services exchanged data.
-
-### Phase 2 – Flag 1: Through the First Wall
-
-**Vulnerability:** Server-Side Template Injection (SSTI)
-
-The Operator Portal exposed a `/status` endpoint with a `node` parameter.
-
-A simple arithmetic expression confirmed Jinja2 template evaluation:
-
-```bash
-curl -G --data-urlencode 'node={{7*7}}' \
-  "http://$TARGET:5723/status"
-```
-
-A response containing `49` confirmed template evaluation.
-
-The template context could then be abused to execute a command inside the portal container and read:
-
-```text
-/app/flag.txt
-```
-
-The foothold also exposed configuration describing the telemetry pipeline and internal service names.
-
-**Accepted Flag 1:**
-
-```text
-THM{the_portal_was_only_the_first_wall}
-```
-
-**Investigation takeaway:** A server-side template must never evaluate untrusted user input. Template injection can turn an ordinary diagnostic parameter into code execution inside an application environment.
-
-### Phase 3 – Flag 2: Feed the Stream and See What It Builds
-
-**Vulnerabilities:** Collector path traversal, arbitrary file placement, and unsafe YAML deserialization.
-
-The anonymous FTP dropbox accepted telemetry log files.
-
-The sample log established this record structure:
-
-```text
-timestamp|source|message
-```
-
-The collector processed uploaded `.log` files and wrote normalised records into a shared volume.
-
-Its path handling allowed the source field to influence where records were placed.
-
-The builder watched:
-
-```text
-/ingest/normalized/manifests
-```
-
-The observed builder processed `.yml` files.
-
-**Important findings:**
-
-- The collector and builder shared a storage volume.
-- The collector's source field influenced the destination path.
-- The builder watched the manifests directory.
-- The `.yml` extension was significant.
-- The builder used unsafe YAML loading through `yaml.load(..., Loader=yaml.Loader)`.
-- Python object construction through YAML tags could cause execution during parsing.
-- Builder environment information exposed relay deployment configuration for the next stage.
-
-The builder flag was stored at:
-
-```text
-/opt/build/flag.txt
-```
-
-A useful troubleshooting observation was that the builder could consume and delete a manifest after processing. An empty inbox did not automatically mean the builder had crashed; processing receipts and the shared volume were important evidence.
-
-**Accepted Flag 2:**
-
-```text
-THM{the_stream_compiles_what_you_feed_it}
-```
-
-**Investigation takeaway:** File-processing pipelines are security boundaries. An upload accepted by one service can become executable input to another service if paths and file formats are not validated safely.
-
-### Phase 4 – Flag 3: A Shell That Isn't a Shell
-
-**Vulnerabilities:** Restricted-shell escape and SUID helper investigation.
-
-The previous stage exposed relay configuration for the SSH-accessible gate service.
-
-Connect to the gate:
-
-```bash
-ssh relay@"$TARGET" -p 4117
-```
-
-Use the relay password recovered from the builder configuration.
-
-The login opened a restricted Bash environment:
-
-```text
-rbash
-```
-
-The allowed command set included:
-
-```text
-cat
-echo
-id
-ls
-pwd
-vi
-whoami
-```
-
-The editor `vi` was particularly important because editor shell integration can provide command-execution paths that a restricted command allowlist does not properly account for.
-
-The gate also contained a root-owned SUID helper:
-
-```text
-/usr/local/bin/relay-token
-```
-
-Inspect its permissions:
-
-```bash
-ls -la /usr/local/bin/relay-token
-```
-
-Running the helper disclosed the gate's local flag.
-
-This was a local privilege boundary inside the gate container; it did not itself provide host-level root access.
-
-The gate was dual-homed and had access to a second internal network:
-
-```text
-172.20.0.0/16
-```
-
-This led to the next layer of infrastructure.
-
-**Accepted Flag 3:**
-
-```text
-THM{a_shell_that_isnt_a_shell}
-```
-
-**Investigation takeaway:** Restricted shells are not complete security boundaries when escape-capable editors and privileged helper programs remain available.
-
-### Phase 5 – Flag 4: Out of the Box
-
-**Vulnerability:** Unauthenticated deployment runner with a host filesystem mount.
-
-The second internal network contained a Cypher Relay deployment runner at:
-
-```text
-172.20.0.2:8000
-```
-
-in the observed instance.
-
-Its `POST /deploy` endpoint accepted a shell command in the request body.
-
-The runner executed commands as root inside its sandbox and exposed the host filesystem at:
-
-```text
-/host
-```
-
-The host root flag was stored at:
-
-```text
-/host/root/host_root.flag
-```
-
-This demonstrated the impact of combining unauthenticated command execution with a host filesystem mount.
-
-**Accepted Flag 4:**
-
-```text
-THM{the_socket_was_the_skeleton_key}
-```
-
-**Investigation takeaway:** A deployment endpoint that accepts shell commands must be authenticated, authorised, isolated, and restricted to a controlled set of operations.
-
-### Phase 6 – Flag 5: Past the Last Wall
-
-**Vulnerability:** Exposed Docker socket and container security-context weakness.
-
-The deployment sandbox used an AppArmor profile.
-
-Although the host filesystem was mounted at `/host`, direct access to the protected vault path was blocked.
-
-The host Docker socket was also reachable through:
-
-```text
-/host/run/docker.sock
-```
-
-Access to a privileged Docker socket grants powerful control over the host's container runtime.
-
-A new container could be launched with the host root filesystem mounted inside it, under a different security context.
-
-The protected vault flag was located at:
-
-```text
-/opt/relay/vault/flag.txt
-```
-
-The observed Alpine sandbox used musl, while the host Docker client depended on glibc.
-
-An apparent `not found` error when invoking the host binary could therefore indicate a missing dynamic loader rather than a missing executable.
-
-**Accepted Flag 5:**
-
-```text
-THM{root_in_a_box_is_not_root_on_the_mountain}
-```
-
-**Investigation takeaway:** Root inside a container is not automatically root on the host, but exposure of the host Docker socket can undermine container isolation.
-
-### Phase 7 – Flag 6: The One Service Standing All Alone
-
-**Vulnerability:** Unauthenticated Redis exposure.
-
-The last flag was independent of the nested shell and container chain.
-
-Redis was available on external port `2341` in the observed instance and did not require authentication.
-
-The relevant key was:
-
-```text
-cypher:side_flag
-```
-
-The key could be identified by inspecting the Redis keyspace and retrieving the corresponding value.
-
-**Accepted Flag 6:**
-
-```text
-THM{nothing_in_this_town_is_where_it_should_be}
-```
-
-**Investigation takeaway:** Not every useful finding belongs to the main exploitation chain. Independent exposed services must also be enumerated and reviewed.
-
-### All Six Accepted SQ6 Flags
-
-<details>
-<summary>🔐 Click to reveal all six SQ6 flags</summary>
-
-| # | Objective | Accepted Flag |
-|---|---|---|
-| 1 | Through the First Wall | `THM{the_portal_was_only_the_first_wall}` |
-| 2 | Feed the Stream and See What It Builds | `THM{the_stream_compiles_what_you_feed_it}` |
-| 3 | A Shell That Isn't a Shell | `THM{a_shell_that_isnt_a_shell}` |
-| 4 | Out of the Box | `THM{the_socket_was_the_skeleton_key}` |
-| 5 | Past the Last Wall | `THM{root_in_a_box_is_not_root_on_the_mountain}` |
-| 6 | The One Service Standing All Alone | `THM{nothing_in_this_town_is_where_it_should_be}` |
-
-</details>
 
 ### Key Technical Concepts
 
@@ -833,40 +510,310 @@ THM{nothing_in_this_town_is_where_it_should_be}
 - AppArmor confinement and container isolation.
 - Unauthenticated Redis exposure.
 
+### Six Accepted SQ6 Flags
+
+\<details>
+\<summary>🔐 Click to reveal all six SQ6 flags\</summary>
+
+| # | Objective                              | Accepted Flag                                     |
+| - | -------------------------------------- | ------------------------------------------------- |
+| 1 | Through the First Wall                 | `THM{the_portal_was_only_the_first_wall}`         |
+| 2 | Feed the Stream and See What It Builds | `THM{the_stream_compiles_what_you_feed_it}`       |
+| 3 | A Shell That Isn't a Shell             | `THM{a_shell_that_isnt_a_shell}`                  |
+| 4 | Out of the Box                         | `THM{the_socket_was_the_skeleton_key}`            |
+| 5 | Past the Last Wall                     | `THM{root_in_a_box_is_not_root_on_the_mountain}`  |
+| 6 | The One Service Standing All Alone     | `THM{nothing_in_this_town_is_where_it_should_be}` |
+
+\</details>
+
 ### SOC Analyst L1 / Blue Team Relevance
 
-| Detection Area | What a Defender Should Investigate |
-|---|---|
-| Web Application | Template-injection indicators and unexpected web-server child processes |
-| File Ingestion | Unusual FTP uploads, traversal strings and unexpected manifest extensions |
-| Build Pipeline | Unexpected YAML tags and commands spawned by parsers |
-| Linux Access | SSH access to service accounts and restricted-shell escape behaviour |
-| Internal Network | Unexpected connections between container subnets |
-| Deployment Service | Unauthenticated deployment requests and unusual shell commands |
-| Container Runtime | Docker socket access, unexpected container creation and host filesystem mounts |
-| Redis | Unauthenticated access, unusual key enumeration and sensitive values |
+| Detection Area     | What a Defender Should Investigate                                             |
+| ------------------ | ------------------------------------------------------------------------------ |
+| Web Application    | Template-injection indicators and unexpected web-server child processes        |
+| File Ingestion     | Unusual FTP uploads, traversal strings and unexpected manifest extensions      |
+| Build Pipeline     | Unexpected YAML tags and commands spawned by parsers                           |
+| Linux Access       | SSH access to service accounts and restricted-shell escape behaviour           |
+| Internal Network   | Unexpected connections between container subnets                               |
+| Deployment Service | Unauthenticated deployment requests and unusual shell commands                 |
+| Container Runtime  | Docker socket access, unexpected container creation and host filesystem mounts |
+| Redis              | Unauthenticated access and unusual key enumeration                             |
 
 ### Defensive Recommendations
 
-1. Treat uploaded files and telemetry records as untrusted input. Canonicalise paths and enforce allow-listed destinations.
-2. Avoid unsafe YAML loaders. Use safe parsing and validate a strict schema before processing manifests.
-3. Keep build workers isolated and remove unnecessary credentials, network access, and filesystem mounts.
-4. Do not rely on restricted shells as a security boundary. Remove escape-capable tools and apply least-privilege controls.
-5. Do not expose unauthenticated command-execution or deployment endpoints.
-6. Protect the Docker socket and avoid mounting it into untrusted workloads.
-7. Apply least privilege to host mounts and container capabilities; use AppArmor as defence in depth.
-8. Require authentication and network restrictions for Redis.
-9. Monitor container creation, Docker socket access, unusual process trees, and unexpected writes to host-mounted paths.
+- Treat uploaded files and telemetry records as untrusted input.
+- Canonicalise paths and enforce allow-listed destinations.
+- Avoid unsafe YAML loaders.
+- Keep build workers isolated and remove unnecessary credentials.
+- Do not rely on restricted shells as a complete security boundary.
+- Protect the Docker socket and avoid mounting it into untrusted workloads.
+- Apply least privilege to host mounts and container capabilities.
+- Require authentication and network restrictions for Redis.
+- Monitor container creation, Docker socket access, unusual process trees, and unexpected writes to host-mounted paths.
 
 ### What I Learned
 
 The biggest takeaway from SQ6 was that a system can look like ordinary infrastructure while hiding a chain of weak trust boundaries.
 
-The challenge required more than finding open ports. It required understanding how data moved between the portal, collector, builder, gate, deployment runner, host runtime, and Redis.
+The challenge required understanding how data moved between the portal, collector, builder, gate, deployment runner, host runtime, and Redis.
 
 Most importantly, I learned to connect offensive findings with the defensive evidence a SOC analyst should monitor.
 
-📖 **[Read the full SQ6 technical write-up](./side-quests/sq6-the-matryoshka/index.md)**
+📖 [**Read the full SQ6 technical write-up**](./side-quests/sq6-the-matryoshka/index.md)
+
+---
+
+## 🏔️ SQ7 – Peak 404: Summit Not Found
+
+**Category:** Boot2Root
+**Difficulty:** Hard
+**Points:** 90
+**Completion:** 100%
+**Flags:** 7/7
+
+### Room Information
+
+| Field          | Details                                       |
+| -------------- | --------------------------------------------- |
+| Platform       | TryHackMe                                     |
+| Event          | Advent of Cyber 2026 – Cypher Creek SideQuest |
+| Room           | SQ7 – Peak 404: Summit Not Found              |
+| Difficulty     | Hard                                          |
+| Category       | Boot2Root                                     |
+| Room Points    | 90                                            |
+| Completion     | 100%                                          |
+| Accepted Flags | 7/7                                           |
+
+[**TryHackMe Room – SQ7: Peak 404**](https://tryhackme.com/room/sq7-peak404-hb8ahdfo)
+
+### 🎯 Objective
+
+The Aurora Beacon at the summit of Peak 404 has gone dark. The mission involves two interconnected attack paths, RED and BLUE, where each path contains information needed to progress through the other.
+
+The objectives were:
+
+- Obtain both RED and BLUE base permits.
+- Clear Camp Red and Camp Blue.
+- Gain access to High Camp RED and BLUE.
+- Obtain both engineer flags.
+- Coordinate both paths to reach the summit.
+- Light the Aurora Beacon.
+
+### 🔎 Attack Chain Overview
+
+| Phase     | RED Path                                       | BLUE Path                              |
+| --------- | ---------------------------------------------- | -------------------------------------- |
+| Base Camp | Unicode Homoglyph Attack                       | MD5 Length Extension Attack            |
+| Camp      | Blind SQL Injection                            | Integer Truncation and Heap Disclosure |
+| High Camp | Signed Configuration Include and Symlink Abuse | PID Reuse and Race Condition           |
+| Summit    | Two-key coordination                           | Two-key coordination                   |
+
+### 🔴 RED Path – Base Permit
+
+**Vulnerability:** Unicode Homoglyph / Account Canonicalisation
+
+The authentication workflow handled visually similar Unicode characters inconsistently.
+
+This created an account identity collision that could be abused to access privileged expedition functionality.
+
+**Key Concepts:**
+
+- Unicode normalization.
+- Authentication logic flaws.
+- Account identity collisions.
+- Secure username validation.
+
+### 🔵 BLUE Path – Base Permit
+
+**Vulnerability:** MD5 Length Extension Attack
+
+The session authentication mechanism used a secret-prefix MD5 construction.
+
+The weakness allowed a valid signed message to be extended, potentially modifying session information without knowing the original secret.
+
+**Key Concepts:**
+
+- MD5 internals.
+- Length extension attacks.
+- Session manipulation.
+- HMAC-based authentication.
+
+### 🔴 RED Path – Camp Permit
+
+**Vulnerability:** Blind SQL Injection
+
+The route-planning functionality processed GPX data and exposed different responses depending on database query conditions.
+
+This created a blind SQL injection opportunity.
+
+Further investigation involved database enumeration, recovering station enrollment information, and understanding the station administration workflow.
+
+**Key Concepts:**
+
+- Blind SQL Injection.
+- Database enumeration.
+- SQLite.
+- HMAC authentication.
+- Cross-service trust weaknesses.
+
+### 🔵 BLUE Path – Camp Permit
+
+**Vulnerability:** Integer Truncation and Heap Disclosure
+
+The RED sensor used a custom binary protocol called MST1.
+
+Incorrect length validation and integer handling created an opportunity for heap memory disclosure.
+
+The investigation involved recovering sensitive signing material and understanding how the route planner handled signed file references.
+
+**Key Concepts:**
+
+- Binary protocol analysis.
+- Integer truncation.
+- Heap memory disclosure.
+- Cryptographic keys.
+- Directory traversal.
+- File access control.
+
+### 🔴 RED Path – High Camp
+
+**Vulnerability:** Signed Configuration Include and Symlink Abuse
+
+The configuration import workflow involved signed include directives and privileged file operations.
+
+Unsafe symlink handling created a trust-boundary weakness that could affect files belonging to the engineer-red account.
+
+**Key Concepts:**
+
+- Privileged file operations.
+- Signed configuration imports.
+- Symbolic link attacks.
+- SSH authentication.
+- Linux access controls.
+
+### 🔵 BLUE Path – High Camp
+
+**Vulnerability:** PID Reuse and Race Condition
+
+The maintenance service relied on process information for authentication.
+
+PID reuse created an opportunity to abuse weaknesses in its process-verification logic.
+
+The investigation also highlighted the danger of exposed signing material in repository history.
+
+**Key Concepts:**
+
+- Race conditions.
+- PID reuse.
+- Unix domain sockets.
+- Process authentication.
+- Git history secret exposure.
+- Linux privilege escalation.
+
+### 🏔️ Final Summit – Aurora Beacon
+
+The final stage required coordination between both engineer paths.
+
+The RED and BLUE key-lock services were associated with separate ports:
+
+| Service       | Port |
+| ------------- | ---: |
+| RED Key Lock  | 9400 |
+| BLUE Key Lock | 9401 |
+
+The final stage involved a Use-After-Free vulnerability in the release mechanism.
+
+The challenge demonstrated how memory-management errors and insufficient object-lifetime validation can affect privileged operations.
+
+**Key Concepts:**
+
+- Heap memory management.
+- Use-After-Free vulnerabilities.
+- Race conditions.
+- Two-party synchronization.
+- Privileged operation handling.
+
+### 🌐 Service Enumeration
+
+The observed lab service map included:
+
+| Port | Component          | Purpose                |
+| ---: | ------------------ | ---------------------- |
+| 8080 | Summit Station     | Web application        |
+| 8443 | Permit Office      | Permit management      |
+| 9100 | RED Sensor         | Binary communication   |
+| 9101 | RED Admin          | Station administration |
+| 9200 | BLUE Route Planner | GPX processing         |
+| 2201 | High Camp RED      | SSH access             |
+| 2202 | High Camp BLUE     | SSH access             |
+| 9400 | RED Key Lock       | Summit synchronization |
+| 9401 | BLUE Key Lock      | Summit synchronization |
+
+Initial service enumeration was performed against the authorised lab environment.
+
+### 🚩 Flag Collection – 7/7
+
+\<details>
+\<summary>\<b>🔐 Reveal all seven accepted SQ7 flags\</b>\</summary>
+
+| # | Objective        | Accepted Flag                                    |
+| - | ---------------- | ------------------------------------------------ |
+| 1 | RED Base Permit  | `THM{peak404_base_red_9de94c726419}`             |
+| 2 | BLUE Base Permit | `THM{peak404_base_blue_c1d196d682ce}`            |
+| 3 | Camp Red         | `THM{peak404_camp_red_6cdb09b25060}`             |
+| 4 | Camp Blue        | `THM{peak404_camp_blue_3485b9722120}`            |
+| 5 | High Camp Red    | `THM{peak404_red_rope_engineer_cb5df9b32072}`    |
+| 6 | High Camp Blue   | `THM{peak404_blue_rope_engineer_e30359c97d46}`   |
+| 7 | Summit           | `THM{peak404_twin_anchor_released_82f673c3aa20}` |
+
+\</details>
+
+### 🛡️ SOC Analyst / Blue Team Relevance
+
+This challenge demonstrated how multiple weaknesses across separate services can create a complete compromise.
+
+| Attack Technique           | Defensive Recommendation                                              |
+| -------------------------- | --------------------------------------------------------------------- |
+| Unicode identity collision | Normalize usernames consistently                                      |
+| MD5 length extension       | Use HMAC-SHA-256                                                      |
+| Blind SQL injection        | Use parameterized SQL queries                                         |
+| Integer truncation         | Validate lengths and use safe integer arithmetic                      |
+| Heap disclosure            | Initialize buffers and validate memory operations                     |
+| Symlink abuse              | Use safe file-opening methods and restrict privileged file operations |
+| PID reuse                  | Use kernel-backed process authentication                              |
+| Use-After-Free             | Enforce correct memory ownership and object lifetimes                 |
+| Secret exposure            | Avoid storing sensitive credentials in repositories                   |
+
+### 🧠 Key Takeaways
+
+1. Authentication and cryptographic implementation weaknesses can expose privileged functionality.
+2. Vulnerabilities in one service can affect other connected services.
+3. Binary protocol validation and memory safety are important security boundaries.
+4. Linux file permissions, process handling, and SSH authentication require careful configuration.
+5. Multi-stage attacks require correlation of findings across different services.
+6. Understanding exploitation techniques also improves defensive monitoring and incident response.
+
+### 📸 Lab Evidence
+
+Add original screenshots from the completed room:
+
+```text
+sq7-peak-404/
+├── README.md
+└── screenshots/
+    ├── room-completed.png
+    ├── enumeration.png
+    ├── red-path.png
+    ├── blue-path.png
+    ├── high-camp.png
+    └── summit.png
+```
+
+**Room Status:** COMPLETED ✅
+**Progress:** 100%
+**Flags Captured:** 7/7
+
+📖 [**Read the full SQ7 technical write-up**](./side-quests/sq7-peak-404/README.md)
 
 ---
 
@@ -874,37 +821,37 @@ Most importantly, I learned to connect offensive findings with the defensive evi
 
 Each completed daily room has its own technical write-up containing objectives, investigation steps, commands, technical explanations, security lessons, and key takeaways.
 
-| Day | Challenge | Learning Highlights | Write-up |
-|---|---|---|---|
-| 01 | Who's Home? | Windows user enumeration, local groups, Event Viewer and security events | [Day 01](./day-01/index.md) |
-| 02 | Key Under the Mat | Weak passwords, credential stuffing, password managers and MFA | [Day 02](./day-02/index.md) |
-| 03 | Gone Phishing | Phishing indicators, sender verification, suspicious URLs and email headers | [Day 03](./day-03/index.md) |
-| 04 | /home Alone | Linux filesystem, users, uptime, RAM, disk usage and systemd services | [Day 04](./day-04/index.md) |
-| 05 | Open House | OSINT, public websites, robots.txt, PDF metadata and digital footprints | [Day 05](./day-05/index.md) |
-| 06 | hLLM Alone | LLM fundamentals, next-token prediction, hallucinations and AI security | [Day 06](./day-06/index.md) |
-| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP requests, headers and status codes | [Day 07](./day-07/index.md) |
-| 08 | Behind Every Door | Gobuster, wordlists, directory enumeration and exposed configuration files | [Day 08](./day-08/index.md) |
-| 09 | Next Door Neighbour | IDOR, broken access control, Base64 and server-side access control | [Day 09](./day-09/index.md) |
-| 10 | Let Myself In | SQL injection, authentication bypass, SQL comments and prepared statements | [Day 10](./day-10/index.md) |
-| 11 | Say the Magic Words | Direct and indirect prompt injection, context boundaries and output filtering | [Day 11](./day-11/index.md) |
-| 12 | Last Cookie Standing | Race conditions, concurrent HTTP requests, atomic operations and database locking | [Day 12](./day-12/index.md) |
-| 13 | Neighbourhood Watch | SOC responsibilities, SIEM, log collection, detection rules and alert triage | [Day 13](./day-13/index.md) |
-| 14 | The Pickpocket | Info stealers, spyware, browser credential risks, password managers and MFA | [Day 14](./day-14/index.md) |
-| 15 | Who Turned Out the Lights? | Wireshark, PCAPNG, HTTP filters, Basic Authentication and stream reconstruction | [Day 15](./day-15/index.md) |
+| Day | Challenge                  | Learning Highlights                                                               | Write-up                    |
+| --- | -------------------------- | --------------------------------------------------------------------------------- | --------------------------- |
+| 01  | Who's Home?                | Windows user enumeration, local groups, Event Viewer and security events          | [Day 01](./day-01/index.md) |
+| 02  | Key Under the Mat          | Weak passwords, credential stuffing, password managers and MFA                    | [Day 02](./day-02/index.md) |
+| 03  | Gone Phishing              | Phishing indicators, sender verification, suspicious URLs and email headers       | [Day 03](./day-03/index.md) |
+| 04  | /home Alone                | Linux filesystem, users, uptime, RAM, disk usage and systemd services             | [Day 04](./day-04/index.md) |
+| 05  | Open House                 | OSINT, public websites, robots.txt, PDF metadata and digital footprints           | [Day 05](./day-05/index.md) |
+| 06  | hLLM Alone                 | LLM fundamentals, next-token prediction, hallucinations and AI security           | [Day 06](./day-06/index.md) |
+| 07  | Home (Page) Alone          | HTML, CSS, JavaScript, DNS, HTTP requests, headers and status codes               | [Day 07](./day-07/index.md) |
+| 08  | Behind Every Door          | Gobuster, wordlists, directory enumeration and exposed configuration files        | [Day 08](./day-08/index.md) |
+| 09  | Next Door Neighbour        | IDOR, broken access control, Base64 and server-side access control                | [Day 09](./day-09/index.md) |
+| 10  | Let Myself In              | SQL injection, authentication bypass, SQL comments and prepared statements        | [Day 10](./day-10/index.md) |
+| 11  | Say the Magic Words        | Direct and indirect prompt injection, context boundaries and output filtering     | [Day 11](./day-11/index.md) |
+| 12  | Last Cookie Standing       | Race conditions, concurrent HTTP requests, atomic operations and database locking | [Day 12](./day-12/index.md) |
+| 13  | Neighbourhood Watch        | SOC responsibilities, SIEM, log collection, detection rules and alert triage      | [Day 13](./day-13/index.md) |
+| 14  | The Pickpocket             | Info stealers, spyware, browser credential risks, password managers and MFA       | [Day 14](./day-14/index.md) |
+| 15  | Who Turned Out the Lights? | Wireshark, PCAPNG, HTTP filters, Basic Authentication and stream reconstruction   | [Day 15](./day-15/index.md) |
 
 ## Day 15 – Verified Network Forensics Findings
 
 The Day 15 investigation used `training.pcapng` and `blackout.pcapng`.
 
-| Indicator | Finding |
-|---|---|
-| HTTP Display Filter | `http` |
-| Training Page Title | `welcome` |
-| Staff Credentials | `townhall:gingerbread` |
-| Attacker User-Agent | `GET-Bandits/1.0` |
-| Power-Grid Endpoint | `/admin/blackout` |
-| Power-Grid Credentials | `gridops:black0ut` |
-| Accepted Flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+| Indicator              | Finding                            |
+| ---------------------- | ---------------------------------- |
+| HTTP Display Filter    | `http`                             |
+| Training Page Title    | `welcome`                          |
+| Staff Credentials      | `townhall:gingerbread`             |
+| Attacker User-Agent    | `GET-Bandits/1.0`                  |
+| Power-Grid Endpoint    | `/admin/blackout`                  |
+| Power-Grid Credentials | `gridops:black0ut`                 |
+| Accepted Flag          | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
 
 ### Day 15 Security Lessons
 
@@ -918,84 +865,86 @@ The Day 15 investigation used `training.pcapng` and `blackout.pcapng`.
 
 # 🧠 Skills & Technical Knowledge
 
-The following table summarises the technical areas explored through daily challenges and SideQuests.
-
-| Security Domain | Skills and Concepts |
-|---|---|
-| Windows Security | User enumeration, account investigation, Event Viewer |
-| Windows Reverse Engineering | Crash dump analysis, memory artefacts, service investigation |
-| Windows Process Security | Process handles, handle inheritance, DuplicateHandle |
-| Windows Privilege Escalation | LocalSystem services, debug-mode abuse, process security |
-| Authentication | Password security, credential stuffing, MFA |
-| Email Security | Phishing detection, URL inspection, sender verification |
-| Linux | CLI, filesystem navigation, services, Bash |
-| Linux Privilege Escalation | Cron jobs, tar wildcard injection, restricted-shell escape, SUID investigation |
-| OSINT | Website investigation, metadata extraction, digital footprints |
-| Artificial Intelligence | LLMs, next-token prediction, prompt engineering |
-| AI Security | Prompt injection, context windows, input classification, output filtering |
-| Web Fundamentals | HTML, CSS, JavaScript, DNS, HTTP, HTTPS |
-| Web Enumeration | Gobuster, directory brute-forcing, wordlists |
-| Web Application Security | IDOR, broken access control, command injection, SSTI |
-| Database Security | SQL injection, authentication bypass, parameterised queries |
-| Deserialization Security | Unsafe YAML loading, Python object construction, manifest validation |
-| Concurrency & Backend Security | Race conditions, concurrent requests, atomic operations, database locking |
-| SOC Operations | SIEM monitoring, log collection, detection rules, alert triage, escalation |
-| Malware Awareness | Info stealers, spyware, browser credential protection |
-| Network Traffic Analysis | Wireshark, PCAP/PCAPNG inspection, HTTP filters |
-| Network Authentication | HTTP Basic Authentication, Authorization headers, Base64 decoding |
-| Network Forensics | HTTP stream reconstruction, User-Agent analysis, suspicious request investigation |
-| File Forensics | MP4 inspection, ELF header recovery, binary reconstruction |
-| Digital Forensics | Windows memory analysis, process investigation, DLL analysis |
-| Cryptography | XOR, RSA concepts, TLS analysis, RC4 |
-| Container Security | Docker socket exposure, host mounts, container isolation, AppArmor |
-| Infrastructure Security | Internal network pivoting, service trust boundaries, Redis exposure |
-| Reverse Engineering | Ghidra, DLL inspection, application behaviour analysis |
-| Defensive Security | Threat identification, security analysis, risk assessment |
-| Documentation | Technical write-ups, investigation notes, reporting |
+| Security Domain                | Skills and Concepts                                                               |
+| ------------------------------ | --------------------------------------------------------------------------------- |
+| Windows Security               | User enumeration, account investigation, Event Viewer                             |
+| Windows Reverse Engineering    | Crash dump analysis, memory artefacts, service investigation                      |
+| Windows Process Security       | Process handles, handle inheritance, DuplicateHandle                              |
+| Windows Privilege Escalation   | LocalSystem services, debug-mode abuse, process security                          |
+| Authentication                 | Password security, credential stuffing, MFA                                       |
+| Email Security                 | Phishing detection, URL inspection, sender verification                           |
+| Linux                          | CLI, filesystem navigation, services, Bash                                        |
+| Linux Privilege Escalation     | Cron jobs, tar wildcard injection, restricted-shell escape, SUID investigation    |
+| OSINT                          | Website investigation, metadata extraction, digital footprints                    |
+| Artificial Intelligence        | LLMs, next-token prediction, prompt engineering                                   |
+| AI Security                    | Prompt injection, context windows, input classification, output filtering         |
+| Web Fundamentals               | HTML, CSS, JavaScript, DNS, HTTP, HTTPS                                           |
+| Web Enumeration                | Gobuster, directory brute-forcing, wordlists                                      |
+| Web Application Security       | IDOR, broken access control, command injection, SSTI                              |
+| Database Security              | SQL injection, authentication bypass, parameterised queries                       |
+| Deserialization Security       | Unsafe YAML loading, Python object construction, manifest validation              |
+| Concurrency & Backend Security | Race conditions, concurrent requests, atomic operations, database locking         |
+| SOC Operations                 | SIEM monitoring, log collection, detection rules, alert triage, escalation        |
+| Malware Awareness              | Info stealers, spyware, browser credential protection                             |
+| Network Traffic Analysis       | Wireshark, PCAP/PCAPNG inspection, HTTP filters                                   |
+| Network Authentication         | HTTP Basic Authentication, Authorization headers, Base64 decoding                 |
+| Network Forensics              | HTTP stream reconstruction, User-Agent analysis, suspicious request investigation |
+| File Forensics                 | MP4 inspection, ELF header recovery, binary reconstruction                        |
+| Digital Forensics              | Windows memory analysis, process investigation, DLL analysis                      |
+| Cryptography                   | XOR, RSA concepts, TLS analysis, RC4, MD5 length extension, HMAC                  |
+| Binary Exploitation            | Integer truncation, heap disclosure, Use-After-Free                               |
+| Process Security               | PID reuse, race conditions, Unix domain sockets                                   |
+| Container Security             | Docker socket exposure, host mounts, container isolation, AppArmor                |
+| Infrastructure Security        | Internal network pivoting, service trust boundaries, Redis exposure               |
+| Reverse Engineering            | Ghidra, DLL inspection, application behaviour analysis                            |
+| Defensive Security             | Threat identification, security analysis, risk assessment                         |
+| Documentation                  | Technical write-ups, investigation notes, reporting                               |
 
 ---
 
 # 🛠️ Tools & Technologies Explored
 
-| Tool / Technology | Application |
-|---|---|
-| TryHackMe | Hands-on cybersecurity learning |
-| Nmap | TCP port scanning and service discovery |
-| Windows Event Viewer | Windows account and event investigation |
-| PowerShell | Windows enumeration and system investigation |
-| WinDbg | Windows debugging and crash dump investigation |
-| Sysinternals | Windows process and system investigation |
-| System Informer | Process, handle and service investigation |
-| Process Explorer | Windows process inspection |
-| Windows APIs | Understanding process creation and handle security |
-| Linux Terminal | Command-line investigation |
-| Bash / rbash | Shell interaction and restricted-shell investigation |
-| curl | HTTP request testing and endpoint interaction |
-| FTP / Python ftplib | File-ingestion service investigation |
-| Redis CLI | Redis key and value inspection |
-| Docker CLI | Container and Docker socket investigation |
-| AppArmor | Linux mandatory access-control investigation |
-| ExifTool | File metadata analysis |
-| Gobuster | Web directory and file enumeration |
-| Wordlists | Directory enumeration |
-| Browser / Page Source | Webpage and request investigation |
-| HTTP / DNS | Web communication and domain resolution |
-| SQL | Database query fundamentals |
-| CyberChef / Base64 | Encoding and decoding concepts |
-| Python | Automation, scripting and forensic analysis |
-| file | Identifying file types and executable formats |
-| ffprobe | MP4 container and media-stream inspection |
-| readelf | ELF executable headers and metadata |
-| Requests | Sending HTTP requests |
-| concurrent.futures | Thread-pool execution and concurrent tasks |
-| Wareville Watch | Reviewing host and network records |
-| SIEM Concepts | Central log collection, detection rules and alert investigation |
-| Wireshark | Packet capture inspection and network traffic analysis |
-| TShark | Command-line packet analysis |
-| Volatility 3 | Windows memory forensics |
-| Ghidra | Reverse engineering and binary analysis |
-| OpenSSL | Cryptographic and certificate investigation |
-| RC4 / Python | Stream-cipher analysis |
+| Tool / Technology        | Application                                                     |
+| ------------------------ | --------------------------------------------------------------- |
+| TryHackMe                | Hands-on cybersecurity learning                                 |
+| Nmap                     | TCP port scanning and service discovery                         |
+| Windows Event Viewer     | Windows account and event investigation                         |
+| PowerShell               | Windows enumeration and system investigation                    |
+| WinDbg                   | Windows debugging and crash dump investigation                  |
+| Sysinternals             | Windows process and system investigation                        |
+| System Informer          | Process, handle and service investigation                       |
+| Process Explorer         | Windows process inspection                                      |
+| Windows APIs             | Understanding process creation and handle security              |
+| Linux Terminal           | Command-line investigation                                      |
+| Bash / rbash             | Shell interaction and restricted-shell investigation            |
+| curl                     | HTTP request testing and endpoint interaction                   |
+| FTP / Python ftplib      | File-ingestion service investigation                            |
+| Redis CLI                | Redis key and value inspection                                  |
+| Docker CLI               | Container and Docker socket investigation                       |
+| AppArmor                 | Linux mandatory access-control investigation                    |
+| ExifTool                 | File metadata analysis                                          |
+| Gobuster                 | Web directory and file enumeration                              |
+| Wordlists                | Directory enumeration                                           |
+| Browser / Page Source    | Webpage and request investigation                               |
+| HTTP / DNS               | Web communication and domain resolution                         |
+| SQL                      | Database query fundamentals                                     |
+| CyberChef / Base64       | Encoding and decoding concepts                                  |
+| Python                   | Automation, scripting and forensic analysis                     |
+| file                     | Identifying file types and executable formats                   |
+| ffprobe                  | MP4 container and media-stream inspection                       |
+| readelf                  | ELF executable headers and metadata                             |
+| Requests                 | Sending HTTP requests                                           |
+| concurrent.futures       | Thread-pool execution and concurrent tasks                      |
+| Wareville Watch          | Reviewing host and network records                              |
+| SIEM Concepts            | Central log collection, detection rules and alert investigation |
+| Wireshark                | Packet capture inspection and network traffic analysis          |
+| TShark                   | Command-line packet analysis                                    |
+| Volatility 3             | Windows memory forensics                                        |
+| Ghidra                   | Reverse engineering and binary analysis                         |
+| OpenSSL                  | Cryptographic and certificate investigation                     |
+| RC4 / Python             | Stream-cipher analysis                                          |
+| SSH                      | Remote access and Linux security investigation                  |
+| Binary Protocol Analysis | Custom protocol and packet structure investigation              |
 
 ---
 
@@ -1036,8 +985,9 @@ The following table summarises the technical areas explored through daily challe
 - [x] SQ4 – Hand-Me-Down.
 - [x] SQ5 – Silent Night.
 - [x] SQ6 – The Matryoshka.
+- [x] SQ7 – Peak 404: Summit Not Found.
 
-**SideQuest Progress: 6/6 – 100% | Total Room Points: 390**
+**SideQuest Progress: 7/7 – 100% | Total Room Points: 480**
 
 ## SideQuest Documentation Goals
 
@@ -1047,6 +997,10 @@ The following table summarises the technical areas explored through daily challe
 - [x] Document SQ4 Windows reverse-engineering findings.
 - [x] Document SQ5 memory and network-forensics findings.
 - [x] Document SQ6 nested infrastructure and container-security findings.
+- [x] Document SQ7 RED and BLUE attack paths.
+- [x] Document SQ7 cryptographic and web vulnerabilities.
+- [x] Document SQ7 binary protocol and memory-safety concepts.
+- [x] Record SQ7 completion and seven challenge flags.
 - [ ] Add original lab screenshots and evidence to each write-up.
 - [ ] Review every write-up for technical accuracy and completeness.
 
@@ -1073,33 +1027,37 @@ I am focusing on understanding how attacks happen, how security events are gener
 
 ## SOC Skills Mapping
 
-| SOC Skill | Related Advent of Cyber Learning |
-|---|---|
-| Windows Event Investigation | Day 01 – Who's Home? |
-| Authentication Monitoring | Day 02 – Key Under the Mat |
-| Phishing Analysis | Day 03 – Gone Phishing |
-| Linux Investigation | Day 04 – /home Alone |
-| OSINT | Day 05 – Open House and SQ3 |
-| AI Security Awareness | Day 06 and Day 11 |
-| Web Traffic Analysis | Day 07 and Day 15 |
-| Web Enumeration | Day 08 |
-| Access Control Investigation | Day 09 |
-| Application Security | Day 10 |
-| Backend Security | Day 12 |
-| SIEM and Alert Triage | Day 13 – Neighbourhood Watch |
-| Malware Awareness | Day 14 – The Pickpocket |
-| Network Forensics | Day 15 – Who Turned Out the Lights? |
-| Windows Endpoint Security | SQ4 – Hand-Me-Down |
-| Windows Memory Forensics | SQ5 – Silent Night |
-| DLL Side-Loading Investigation | SQ5 – Silent Night |
-| Linux Privilege Escalation | SQ1 and SQ3 |
-| File Forensics | SQ2 – Box Office |
-| Cryptographic Investigation | SQ5 – Silent Night |
-| Web Exploitation / SSTI | SQ6 – The Matryoshka |
-| Secure File Processing / YAML | SQ6 – The Matryoshka |
-| Container and Docker Runtime Security | SQ6 – The Matryoshka |
-| Linux Restricted Shell / SUID | SQ6 – The Matryoshka |
-| Redis Exposure Investigation | SQ6 – The Matryoshka |
+| SOC Skill                                   | Related Advent of Cyber Learning      |
+| ------------------------------------------- | ------------------------------------- |
+| Windows Event Investigation                 | Day 01 – Who's Home?                  |
+| Authentication Monitoring                   | Day 02 – Key Under the Mat            |
+| Phishing Analysis                           | Day 03 – Gone Phishing                |
+| Linux Investigation                         | Day 04 – /home Alone                  |
+| OSINT                                       | Day 05 – Open House and SQ3           |
+| AI Security Awareness                       | Day 06 and Day 11                     |
+| Web Traffic Analysis                        | Day 07 and Day 15                     |
+| Web Enumeration                             | Day 08                                |
+| Access Control Investigation                | Day 09                                |
+| Application Security                        | Day 10                                |
+| Backend Security                            | Day 12                                |
+| SIEM and Alert Triage                       | Day 13 – Neighbourhood Watch          |
+| Malware Awareness                           | Day 14 – The Pickpocket               |
+| Network Forensics                           | Day 15 – Who Turned Out the Lights?   |
+| Windows Endpoint Security                   | SQ4 – Hand-Me-Down                    |
+| Windows Memory Forensics                    | SQ5 – Silent Night                    |
+| DLL Side-Loading Investigation              | SQ5 – Silent Night                    |
+| Linux Privilege Escalation                  | SQ1 and SQ3                           |
+| File Forensics                              | SQ2 – Box Office                      |
+| Cryptographic Investigation                 | SQ5 – Silent Night and SQ7 – Peak 404 |
+| Web Exploitation / SSTI                     | SQ6 – The Matryoshka                  |
+| Secure File Processing / YAML               | SQ6 – The Matryoshka                  |
+| Container and Docker Runtime Security       | SQ6 – The Matryoshka                  |
+| Linux Restricted Shell / SUID               | SQ6 – The Matryoshka                  |
+| Redis Exposure Investigation                | SQ6 – The Matryoshka                  |
+| Authentication and Cryptographic Weaknesses | SQ7 – Peak 404                        |
+| Binary Protocol Investigation               | SQ7 – Peak 404                        |
+| Linux Process Security                      | SQ7 – Peak 404                        |
+| Memory Safety and Race Conditions           | SQ7 – Peak 404                        |
 
 ## Practical Career Focus
 
@@ -1120,13 +1078,13 @@ I am focusing on understanding how attacks happen, how security events are gener
 
 # 🌐 Connect & Follow My Journey
 
-| Platform | Profile / Project |
-|---|---|
-| 💻 GitHub | [github.com/arpitkumar28](https://github.com/arpitkumar28) |
-| 🔐 TryHackMe | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28) |
-| 💼 LinkedIn | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/) |
+| Platform                      | Profile / Project                                                            |
+| ----------------------------- | ---------------------------------------------------------------------------- |
+| 💻 GitHub                     | [github.com/arpitkumar28](https://github.com/arpitkumar28)                   |
+| 🔐 TryHackMe                  | [ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)                         |
+| 💼 LinkedIn                   | [Arpit Kumar](https://www.linkedin.com/in/arpitkumar0211/)                   |
 | 🎄 Advent of Cyber Repository | [Advent-of-Cyber-2026](https://github.com/arpitkumar28/Advent-of-Cyber-2026) |
-| 🌍 Live Write-ups | [GitHub Pages](https://arpitkumar28.github.io/Advent-of-Cyber-2026/) |
+| 🌍 Live Write-ups             | [GitHub Pages](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)         |
 
 ---
 
@@ -1181,15 +1139,18 @@ Advent-of-Cyber-2026/
 │   │   └── index.md
 │   ├── sq5-silent-night/
 │   │   └── index.md
-│   └── sq6-the-matryoshka/
-│       ├── index.md
-│       └── linkedin-post.md
+│   ├── sq6-the-matryoshka/
+│   │   ├── index.md
+│   │   └── linkedin-post.md
+│   └── sq7-peak-404/
+│       ├── README.md
+│       └── screenshots/
 │
 └── day-16/ to day-24/
     └── index.md
 ```
 
-**Naming convention:** Every daily write-up follows the same folder structure, from `day-01` through `day-24`. Every completed SideQuest has its own independent directory and `index.md` technical write-up.
+**Naming convention:** Every daily write-up follows the same folder structure, from `day-01` through `day-24`. Every completed SideQuest has its own independent directory and technical write-up.
 
 ---
 
@@ -1219,7 +1180,7 @@ For each Cypher Creek SideQuest:
 3. Document the investigation steps and verified findings.
 4. Add commands and outputs that were actually used or independently verified.
 5. Keep challenge codes and flags clearly marked as spoilers.
-6. Save the write-up under `side-quests/<sidequest-slug>/index.md`.
+6. Save the write-up under `side-quests/<sidequest-slug>/`.
 7. Add the SideQuest to the separate tracker without changing the 24-day daily progress.
 8. Add original screenshots after removing personal or sensitive information.
 9. Update the portfolio and LinkedIn when the write-up is published.
@@ -1236,18 +1197,8 @@ Practical security testing described here is intended for authorised learning en
 
 ---
 
-<p align="center">
-  <strong>15 Daily Challenges Completed. 9 More to Go.</strong>
-  <br />
-  <strong>6 Cypher Creek SideQuests Completed – 100% (390 Points).</strong>
-  <br /><br />
-  Learning cybersecurity one challenge at a time. 🚀
-</p>
+\<p align="center">   \<strong>15 Daily Challenges Completed – 9 More to Go.\</strong>   \<br />   \<strong>7 Cypher Creek SideQuests Completed – 100% (480 Points).\</strong>   \<br />\<br />   Learning cybersecurity one challenge at a time. 🚀 \</p>
 
-<p align="center">
-  <a href="https://tryhackme.com/p/ArpitKumar28">TryHackMe</a> •
-  <a href="https://github.com/arpitkumar28">GitHub</a> •
-  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a>
-</p>
+\<p align="center">   \<a href="[https://tryhackme.com/p/ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)">TryHackMe\</a> •   \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">LinkedIn\</a> \</p>
 
-#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LearningJourney
+\#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LearningJourney
