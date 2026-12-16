@@ -38,9 +38,9 @@ tags:
 Watch my Advent of Cyber 2026 Day 16 walkthrough on YouTube.
 
 <p align="center">
-  <a href="https://youtu.be/TDwmg2FkGJI">
+  <a href="https://youtu.be/69z4FalrdSE">
     <img
-      src="https://img.youtube.com/vi/TDwmg2FkGJI/maxresdefault.jpg"
+      src="https://img.youtube.com/vi/69z4FalrdSE/maxresdefault.jpg"
       alt="TryHackMe Advent of Cyber 2026 Day 16 — Footprints in the Snow"
       width="800"
     />
@@ -48,7 +48,7 @@ Watch my Advent of Cyber 2026 Day 16 walkthrough on YouTube.
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/TDwmg2FkGJI">
+  <a href="https://youtu.be/69z4FalrdSE">
     ▶️ Watch the Complete Video on YouTube
   </a>
 </p>
@@ -534,4 +534,159 @@ A SOC analyst should monitor the following indicators:
 | Many usernames from one IP | Possible username enumeration |
 | Repeated failures against one account | Possible targeted attack |
 | Invalid user events | Possible account discovery |
-| Successful login after multiple failures
+| Successful login after multiple failures | Possible account compromise |
+| Unusual login time | Potentially suspicious authentication |
+| Unfamiliar source IP | Possible unauthorised access |
+
+### 9.2 Recommended Incident Response
+
+When suspicious SSH authentication activity is detected:
+
+1. Preserve authentication logs and record the investigation time range.
+2. Identify the suspicious source IP.
+3. Determine which accounts were targeted.
+4. Check whether any authentication attempts succeeded.
+5. Escalate the suspected account compromise.
+6. Contain the activity using approved security controls.
+7. Reset affected credentials and revoke compromised sessions or keys where appropriate.
+8. Review shell history, processes, scheduled tasks, and recently changed files associated with the account.
+9. Investigate possible lateral movement.
+10. Document the evidence, timeline, and response actions.
+
+A successful login alone does not establish the full extent of an intrusion. Additional endpoint and network investigation is necessary.
+
+### 9.3 Defensive Recommendations
+
+| Security Control | Defensive Purpose |
+|---|---|
+| SSH key authentication | Reduces password-guessing exposure |
+| Strong unique passwords | Reduces weak-password risks |
+| Disable password SSH authentication where appropriate | Removes password-based SSH access |
+| Disable direct root login | Reduces privileged-account exposure |
+| Restrict SSH through VPN or firewall rules | Reduces network exposure |
+| Fail2ban or equivalent rate limiting | Helps restrict repeated failed attempts |
+| Centralised log monitoring | Supports detection and investigation |
+| Account permission reviews | Limits compromise impact |
+| Credential rotation | Reduces the usefulness of exposed passwords |
+
+Lockout and rate-limiting policies should be designed carefully to prevent attackers from causing denial of service against legitimate users.
+
+---
+
+## 💻 10. Useful Linux Commands Reference
+
+| Command | SOC Investigation Purpose |
+|---|---|
+| `ssh analyst@<LAB_MACHINE_IP>` | Connect to the authorised lab host |
+| `id` | Display UID and group information |
+| `cat /var/log/auth.log.1` | Read rotated authentication logs |
+| `grep "Failed password" /var/log/auth.log.1` | Find failed login attempts |
+| `grep "Accepted password" /var/log/auth.log.1` | Find successful password logins |
+| `grep -E 'Failed password\|Accepted password\|Invalid user' /var/log/auth.log.1` | Filter important authentication events |
+
+### Count Failed Attempts by Source IP
+
+```bash
+grep 'Failed password' /var/log/auth.log.1 \
+  | grep -oP 'from \K[0-9.]+' \
+  | sort | uniq -c | sort -nr
+```
+
+### Extract Targeted Usernames
+
+```bash
+grep 'Failed password' /var/log/auth.log.1 \
+  | sed -E 's/.*Failed password for (invalid user )?([^ ]+) from .*/\2/' \
+  | sort -u
+```
+
+### Review Successful Password Logins
+
+```bash
+grep 'Accepted password' /var/log/auth.log.1
+```
+
+These are read-only examples for analysing authentication records on authorised systems.
+
+---
+
+## 🧠 11. Skills Practised
+
+| Skill | Learning Outcome |
+|---|---|
+| SSH | Understand remote authentication |
+| Linux CLI | Navigate and inspect Linux systems |
+| User Enumeration | Understand Linux UID information |
+| Authentication Logs | Investigate SSH login activity |
+| Grep | Filter authentication records |
+| Brute-Force Detection | Identify suspicious login patterns |
+| IP Investigation | Identify suspicious source addresses |
+| Incident Timeline | Correlate authentication events |
+| SOC Analysis | Identify and report possible compromise |
+| Defensive Security | Recommend preventive controls |
+
+---
+
+## 📚 12. Key Takeaways
+
+1. SSH is commonly used for secure remote administration.
+2. Weak passwords can expose accounts to brute-force attacks.
+3. Hydra is a tool used for authorised network login auditing.
+4. Linux authentication logs provide valuable evidence of login activity.
+5. Repeated failures from the same IP can indicate brute-force activity.
+6. Invalid usernames and existing accounts must be distinguished.
+7. A successful login after repeated failures is a significant compromise indicator.
+8. Source IP addresses, timestamps, and usernames help establish an incident timeline.
+9. Strong authentication and centralised monitoring improve SSH security.
+10. SOC analysts must preserve evidence and investigate activity after suspected compromise.
+
+---
+
+## 🏆 13. Day 16 Completion Summary
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Day%2016-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Day 16" />
+  <img src="https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge" alt="100% Complete" />
+</p>
+
+| Achievement | Result |
+|---|---|
+| Room | Footprints in the Snow |
+| Tasks Completed | 4 / 4 |
+| Questions | All Correct |
+| Room Progress | 100% |
+| Main Focus | SSH Brute-Force Detection |
+| Primary Skill | Linux Authentication Log Analysis |
+| Career Relevance | SOC Analyst L1 / Blue Team |
+
+### What I Gained From This Room
+
+- Practical understanding of SSH authentication.
+- Knowledge of password brute-force behaviour.
+- Experience investigating Linux authentication logs.
+- Ability to identify suspicious IP addresses and usernames.
+- Ability to distinguish failed and successful authentications.
+- Understanding of incident timelines and account compromise.
+- Defensive recommendations for SSH security.
+
+---
+
+## ⚠️ Disclaimer
+
+This write-up documents an educational exercise performed in the authorised TryHackMe Advent of Cyber lab environment.
+
+It is intended for cybersecurity education, defensive analysis, and authorised security testing.
+
+All testing should be performed only on systems for which explicit permission has been granted.
+
+---
+
+<p align="center">
+  <b>🎄 TryHackMe Advent of Cyber 2026 — Day 16 Completed!</b>
+  <br />
+  Keep learning. Keep investigating. Keep securing. 🔐
+</p>
+
+<p align="center">
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #LinuxSecurity #SSH #BruteForce #SOCAnalyst #BlueTeam #AuthenticationLogs #CyberSecurityLearning
+</p>
