@@ -121,7 +121,7 @@ Seven additional challenges completed, covering advanced enumeration, exploitati
 | SQ4 | Hand-Me-Down | Medium | 60 | ✅ 100% | [Read](./side-quests/sq4-hand-me-down/index.md) |
 | SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md) |
 | SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md) |
-| SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/README.md) |
+| SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" />
@@ -465,15 +465,18 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 **Completion:** Room completed · 100% · 7/7 flags.
 
-**Screenshots**
+**Suggested screenshots** (add only captures from your own completed lab)
 - `screenshots/room-completed.png`
-- `screenshots/enumeration.png`
-- `screenshots/red-path.png`
-- `screenshots/blue-path.png`
-- `screenshots/high-camp.png`
+- `screenshots/initial-enumeration.png`
+- `screenshots/red-base-camp.png`
+- `screenshots/blue-base-camp.png`
+- `screenshots/camp-red.png`
+- `screenshots/camp-blue.png`
+- `screenshots/high-camp-red.png`
+- `screenshots/high-camp-blue.png`
 - `screenshots/summit.png`
 
-[Full writeup and screenshots](./side-quests/sq7-peak-404/README.md)
+[Full writeup](./side-quests/sq7-peak-404/index.md)
 
 </details>
 
@@ -633,7 +636,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 | SQ4 | Windows endpoint and process security |
 | SQ5 | Windows memory forensics and DLL side-loading |
 | SQ6 | SSTI, YAML deserialization, Docker, Redis |
-| SQ7 | Authentication, cryptography, binary protocols, memory safety |
+| SQ7 | Unicode identity handling, SQL injection, cryptography, binary protocols, Linux security, memory safety |
 
 ### Practical SOC skills I'm building
 
@@ -749,13 +752,16 @@ Advent-of-Cyber-2026/
     ├── sq6-the-matryoshka/
     │   └── index.md
     └── sq7-peak-404/
-        ├── README.md
+        ├── index.md
         └── screenshots/
             ├── room-completed.png
-            ├── enumeration.png
-            ├── red-path.png
-            ├── blue-path.png
-            ├── high-camp.png
+            ├── initial-enumeration.png
+            ├── red-base-camp.png
+            ├── blue-base-camp.png
+            ├── camp-red.png
+            ├── camp-blue.png
+            ├── high-camp-red.png
+            ├── high-camp-blue.png
             └── summit.png
 ```
 
