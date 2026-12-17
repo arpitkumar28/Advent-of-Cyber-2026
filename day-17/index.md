@@ -1,40 +1,37 @@
 ---
-
 title: "TryHackMe Advent of Cyber 2026 Day 17: Unwrap the Evidence | Digital Forensics"
 description: "Complete Day 17 walkthrough covering JPEG file signature repair, EXIF metadata analysis, GPS investigation, hidden ZIP archive detection, and digital forensics."
 permalink: /day-17/
 tags:
-
-- TryHackMe
-- Advent of Cyber 2026
-- Unwrap the Evidence
-- Digital Forensics
-- File Signatures
-- EXIF Metadata
-- JPEG
-- Binwalk
-- File Recovery
-- SOC
-- Blue Team
-
+  - TryHackMe
+  - Advent of Cyber 2026
+  - Unwrap the Evidence
+  - Digital Forensics
+  - File Signatures
+  - EXIF Metadata
+  - JPEG
+  - Binwalk
+  - File Recovery
+  - SOC
+  - Blue Team
 ---
 
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 17: Unwrap the Evidence
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />
-&#x20; \<img src="[https://img.shields.io/badge/Day-17-blue?style=for-the-badge](https://img.shields.io/badge/Day-17-blue?style=for-the-badge)" alt="Day 17" />
-&#x20; \<img src="[https://img.shields.io/badge/Category-Digital%20Forensics-purple?style=for-the-badge](https://img.shields.io/badge/Category-Digital%20Forensics-purple?style=for-the-badge)" alt="Digital Forensics" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Day-17-blue?style=for-the-badge" alt="Day 17" />
+  <img src="https://img.shields.io/badge/Category-Digital%20Forensics-purple?style=for-the-badge" alt="Digital Forensics" />
+</p>
 
-**Platform:** TryHackMe
-**Event:** Advent of Cyber 2026
-**Day:** 17
-**Room:** Unwrap the Evidence
-**Category:** Digital Forensics · File Signatures · EXIF Metadata · Embedded Files
-**Primary Evidence:** `grid_dump`
-**Recovered Archive:** `orders.txt`
-**Primary Focus:** Digital Forensics and Hidden-Data Investigation
+**Platform:** TryHackMe  
+**Event:** Advent of Cyber 2026  
+**Day:** 17  
+**Room:** Unwrap the Evidence  
+**Category:** Digital Forensics · File Signatures · EXIF Metadata · Embedded Files  
+**Primary Evidence:** `grid_dump`  
+**Recovered Archive:** `orders.txt`  
+**Primary Focus:** Digital Forensics and Hidden-Data Investigation  
 **Write-up Status:** Complete
 
 ---
@@ -43,21 +40,21 @@ tags:
 
 Watch my TryHackMe Advent of Cyber 2026 Day 17 walkthrough.
 
-\<p align="center">
-&#x20; \<a href="[https://youtu.be/DVUDvMBvzsA](https://youtu.be/DVUDvMBvzsA)">
-&#x20;   \<img
-&#x20;     src="[https://img.youtube.com/vi/DVUDvMBvzsA/maxresdefault.jpg](https://img.youtube.com/vi/DVUDvMBvzsA/maxresdefault.jpg)"
-&#x20;     alt="TryHackMe Advent of Cyber 2026 Day 17 — Unwrap the Evidence"
-&#x20;     width="800"
-&#x20;   />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://youtu.be/DVUDvMBvzsA">
+    <img
+      src="https://img.youtube.com/vi/DVUDvMBvzsA/maxresdefault.jpg"
+      alt="TryHackMe Advent of Cyber 2026 Day 17 — Unwrap the Evidence"
+      width="800"
+    />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://youtu.be/DVUDvMBvzsA](https://youtu.be/DVUDvMBvzsA)">
-&#x20;   ▶️ Watch the Complete Video on YouTube
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://youtu.be/DVUDvMBvzsA">
+    ▶️ Watch the Complete Video on YouTube
+  </a>
+</p>
 
 ---
 
@@ -116,18 +113,18 @@ Through this room, I practised the following skills:
 
 ## 🖥️ 3. Lab Environment
 
-| Detail                | Information                                           |
-| --------------------- | ----------------------------------------------------- |
-| Platform              | TryHackMe                                             |
-| Event                 | Advent of Cyber 2026                                  |
-| Challenge             | Day 17                                                |
-| Room                  | Unwrap the Evidence                                   |
-| Operating Environment | Ubuntu                                                |
-| Evidence Directory    | `~/Desktop`                                           |
-| Evidence Filename     | `grid_dump`                                           |
-| Recovered Archive     | `orders.txt`                                          |
-| Investigation Type    | Digital Forensics                                     |
-| Tools Used            | file, xxd, hexedit, exiftool, strings, binwalk, unzip |
+| Detail | Information |
+|---|---|
+| Platform | TryHackMe |
+| Event | Advent of Cyber 2026 |
+| Challenge | Day 17 |
+| Room | Unwrap the Evidence |
+| Operating Environment | Ubuntu |
+| Evidence Directory | `~/Desktop` |
+| Evidence Filename | `grid_dump` |
+| Recovered Archive | `orders.txt` |
+| Investigation Type | Digital Forensics |
+| Tools Used | `file`, `xxd`, `hexedit`, `exiftool`, `strings`, `binwalk`, `unzip` |
 
 ### 3.1 Lab Setup
 
@@ -219,13 +216,13 @@ To investigate the file further, I used `xxd`:
 xxd grid_dump | head -10
 ```
 
-The beginning of the file contained the following hexadecimal sequence:
+The beginning of the file contained the readable marker:
 
 ```text
-0000 00e0 0010 4a46 4946
+JFIF
 ```
 
-The important bytes were:
+The important hexadecimal bytes representing this marker were:
 
 ```text
 4A 46 49 46
@@ -303,12 +300,12 @@ This was the operation associated with the GET Bandits incident.
 
 ## 5.6 Task 2 — Final Answers
 
-| Question                                      | Answer               |
-| --------------------------------------------- | -------------------- |
-| What did the `file` command report initially? | `data`               |
-| What was the original file type?              | `JPEG`               |
-| Which magic bytes were restored?              | `FF D8 FF`           |
-| What was the operation name?                  | `OPERATION-BLACKOUT` |
+| Question | Answer |
+|---|---|
+| What did the `file` command report initially? | `data` |
+| What was the original file type? | `JPEG` |
+| Which magic bytes were restored? | `FF D8 FF` |
+| What was the operation name? | `OPERATION-BLACKOUT` |
 
 **Task 2:** ✅ Evidence file successfully repaired.
 
@@ -473,11 +470,11 @@ The final coordinates for Google Maps were:
 ### Understanding GPS Coordinate Signs
 
 | Direction | Decimal Sign |
-| --------- | ------------ |
-| North (N) | Positive     |
-| South (S) | Negative     |
-| East (E)  | Positive     |
-| West (W)  | Negative     |
+|---|---|
+| North (N) | Positive |
+| South (S) | Negative |
+| East (E) | Positive |
+| West (W) | Negative |
 
 This is important because incorrectly entering a West or South coordinate can point to a different geographical location.
 
@@ -499,10 +496,10 @@ This provided a geographical clue associated with the evidence.
 
 ## 6.7 Task 3 — Final Answers
 
-| Question                                                     | Answer                |
-| ------------------------------------------------------------ | --------------------- |
+| Question | Answer |
+|---|---|
 | What is the original date and time the photograph was taken? | `2026:12:15 03:47:22` |
-| Which city do the GPS coordinates point to?                  | `London`              |
+| Which city do the GPS coordinates point to? | `London` |
 
 **Task 3:** ✅ Timestamp and geographical location recovered.
 
@@ -588,9 +585,7 @@ DECIMAL       HEXADECIMAL     DESCRIPTION
 --------------------------------------------------------------------------------
 0             0x0             JPEG image data, JFIF standard 1.01
 30            0x1E            TIFF image data, big-endian, offset of first image directory: 8
-600587        0x92A0B         Zip archive data, encrypted at least v2.0 to extract,
-                              compressed size: 86, uncompressed size: 75,
-                              name: orders.txt
+600587        0x92A0B         Zip archive data, encrypted at least v2.0 to extract, compressed size: 86, uncompressed size: 75, name: orders.txt
 600837        0x92B05         End of Zip archive, footer length: 22
 ```
 
@@ -604,15 +599,15 @@ This confirmed that an encrypted ZIP archive was embedded inside the JPEG.
 
 ### Important Findings
 
-| Field              | Value        |
-| ------------------ | ------------ |
-| Embedded file type | ZIP archive  |
-| Archive filename   | `orders.txt` |
-| Decimal offset     | `600587`     |
-| Hexadecimal offset | `0x92A0B`    |
-| Archive protection | Encrypted    |
-| Compressed size    | 86 bytes     |
-| Uncompressed size  | 75 bytes     |
+| Field | Value |
+|---|---|
+| Embedded file type | ZIP archive |
+| Archive filename | `orders.txt` |
+| Decimal offset | `600587` |
+| Hexadecimal offset | `0x92A0B` |
+| Archive protection | Encrypted |
+| Compressed size | 86 bytes |
+| Uncompressed size | 75 bytes |
 
 The ZIP archive was located at decimal offset `600587`, which is hexadecimal `0x92A0B`.
 
@@ -722,12 +717,12 @@ This was the instruction required to restore the power in the room's scenario.
 
 ## 7.6 Task 4 — Final Answers
 
-| Question                                                             | Answer         |
-| -------------------------------------------------------------------- | -------------- |
-| What password was hidden inside the file?                            | `bl4ck0ut`     |
-| According to Binwalk, what type of file was hidden inside the image? | `ZIP`          |
-| What is the GET Bandits' control server IP address in the note?      | `10.10.13.37`  |
-| What must be disabled to restore the power?                          | `grid lockout` |
+| Question | Answer |
+|---|---|
+| What password was hidden inside the file? | `bl4ck0ut` |
+| According to Binwalk, what type of file was hidden inside the image? | `ZIP` |
+| What is the GET Bandits' control server IP address in the note? | `10.10.13.37` |
+| What must be disabled to restore the power? | `grid lockout` |
 
 **Task 4:** ✅ Hidden archive extracted and note recovered.
 
@@ -746,23 +741,23 @@ This was the instruction required to restore the power in the room's scenario.
 
 The following table summarises the answers recovered during the investigation.
 
-| Task   | Question                                     | Answer                |
-| ------ | -------------------------------------------- | --------------------- |
-| Task 2 | What did `file` report initially?            | `data`                |
-| Task 2 | What was the original file type?             | `JPEG`                |
-| Task 2 | Which magic bytes were restored?             | `FF D8 FF`            |
-| Task 2 | What was the operation name?                 | `OPERATION-BLACKOUT`  |
-| Task 3 | What was the original capture timestamp?     | `2026:12:15 03:47:22` |
-| Task 3 | Which city did the GPS coordinates identify? | `London`              |
-| Task 4 | What was the hidden archive password?        | `bl4ck0ut`            |
-| Task 4 | What type of file was embedded?              | `ZIP`                 |
-| Task 4 | What was the C2 server IP in the note?       | `10.10.13.37`         |
-| Task 4 | What needed to be disabled to restore power? | `grid lockout`        |
+| Task | Question | Answer |
+|---|---|---|
+| Task 2 | What did `file` report initially? | `data` |
+| Task 2 | What was the original file type? | `JPEG` |
+| Task 2 | Which magic bytes were restored? | `FF D8 FF` |
+| Task 2 | What was the operation name? | `OPERATION-BLACKOUT` |
+| Task 3 | What was the original capture timestamp? | `2026:12:15 03:47:22` |
+| Task 3 | Which city did the GPS coordinates identify? | `London` |
+| Task 4 | What was the hidden archive password? | `bl4ck0ut` |
+| Task 4 | What type of file was embedded? | `ZIP` |
+| Task 4 | What was the C2 server IP in the note? | `10.10.13.37` |
+| Task 4 | What needed to be disabled to restore power? | `grid lockout` |
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Tasks-4%20Investigated-success?style=for-the-badge](https://img.shields.io/badge/Tasks-4%20Investigated-success?style=for-the-badge)" alt="Four tasks investigated" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Digital%20Forensics-purple?style=for-the-badge](https://img.shields.io/badge/Focus-Digital%20Forensics-purple?style=for-the-badge)" alt="Digital Forensics" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Tasks-4%20Investigated-success?style=for-the-badge" alt="Four tasks investigated" />
+  <img src="https://img.shields.io/badge/Focus-Digital%20Forensics-purple?style=for-the-badge" alt="Digital Forensics" />
+</p>
 
 **Investigation result:** The corrupted JPEG was repaired, its metadata was recovered, an embedded encrypted ZIP archive was identified, and the hidden note was successfully extracted.
 
@@ -868,16 +863,16 @@ When an analyst receives a suspicious image or file, a reasonable workflow is:
 
 ## 9.6 Useful Defensive Tools
 
-| Tool        | Purpose                                       |
-| ----------- | --------------------------------------------- |
-| `file`      | Identify file formats                         |
-| `xxd`       | Inspect hexadecimal data                      |
-| `hexedit`   | Modify binary bytes when recovery requires it |
-| `exiftool`  | Extract metadata                              |
-| `strings`   | Find readable text                            |
-| `binwalk`   | Identify embedded file structures             |
-| `unzip`     | Extract ZIP archives                          |
-| `sha256sum` | Calculate file hashes                         |
+| Tool | Purpose |
+|---|---|
+| `file` | Identify file formats |
+| `xxd` | Inspect hexadecimal data |
+| `hexedit` | Modify binary bytes when recovery requires it |
+| `exiftool` | Extract metadata |
+| `strings` | Find readable text |
+| `binwalk` | Identify embedded file structures |
+| `unzip` | Extract ZIP archives |
+| `sha256sum` | Calculate file hashes |
 
 Forensic integrity is important. In a real investigation, avoid modifying original evidence. Preserve a read-only copy and document every analysis or repair step.
 
@@ -885,23 +880,23 @@ Forensic integrity is important. In a real investigation, avoid modifying origin
 
 ## 💻 10. Useful Linux Commands Reference
 
-| Command                                     | Investigation Purpose                  |
-| ------------------------------------------- | -------------------------------------- |
-| `cd ~/Desktop`                              | Move to the evidence directory         |
-| `ls -lah`                                   | List files and details                 |
-| `file grid_dump`                            | Identify the file format               |
-| `xxd grid_dump \| head -10`                 | Inspect the first bytes                |
-| `hexedit grid_dump`                         | Edit the file's hexadecimal bytes      |
-| `exiftool grid_dump`                        | Display image metadata                 |
-| `exiftool -DateTimeOriginal grid_dump`      | Extract the original timestamp         |
-| `exiftool -GPSPosition grid_dump`           | Extract GPS position                   |
+| Command | Investigation Purpose |
+|---|---|
+| `cd ~/Desktop` | Move to the evidence directory |
+| `ls -lah` | List files and details |
+| `file grid_dump` | Identify the file format |
+| `xxd grid_dump \| head -10` | Inspect the first bytes |
+| `hexedit grid_dump` | Edit the file's hexadecimal bytes |
+| `exiftool grid_dump` | Display image metadata |
+| `exiftool -DateTimeOriginal grid_dump` | Extract the original timestamp |
+| `exiftool -GPSPosition grid_dump` | Extract GPS position |
 | `exiftool -c "%.6f" -GPSPosition grid_dump` | Format GPS coordinates in decimal form |
-| `strings grid_dump`                         | Search for readable text               |
-| `binwalk grid_dump`                         | Identify embedded files                |
-| `unzip grid_dump`                           | Attempt to extract the archive         |
-| `unzip -P 'bl4ck0ut' grid_dump`             | Extract the encrypted ZIP archive      |
-| `cat orders.txt`                            | Read the recovered note                |
-| `sha256sum grid_dump`                       | Calculate the SHA-256 hash             |
+| `strings grid_dump` | Search for readable text |
+| `binwalk grid_dump` | Identify embedded files |
+| `unzip grid_dump` | Attempt to extract the archive |
+| `unzip -P 'bl4ck0ut' grid_dump` | Extract the encrypted ZIP archive |
+| `cat orders.txt` | Read the recovered note |
+| `sha256sum grid_dump` | Calculate the SHA-256 hash |
 
 ### Useful Investigation Examples
 
@@ -962,37 +957,41 @@ cat orders.txt
 
 ## 📚 12. Skills Practised
 
-| Skill                   | Practical Experience                                      |
-| ----------------------- | --------------------------------------------------------- |
-| File Signature Analysis | Identified and repaired a corrupted JPEG signature        |
-| Hexadecimal Analysis    | Inspected file bytes with `xxd`                           |
-| Binary File Editing     | Used `hexedit` to restore magic bytes                     |
-| EXIF Analysis           | Recovered the original timestamp and GPS position         |
-| Geolocation             | Converted GPS coordinates and identified London           |
-| String Analysis         | Found a hidden password clue and filename                 |
-| Embedded File Detection | Used `binwalk` to identify an encrypted ZIP archive       |
-| Archive Extraction      | Recovered `orders.txt` using a password                   |
-| Evidence Analysis       | Identified an IP address and incident instruction         |
-| Digital Forensics       | Correlated multiple evidence sources in one investigation |
+| Skill | Practical Experience |
+|---|---|
+| File Signature Analysis | Identified and repaired a corrupted JPEG signature |
+| Hexadecimal Analysis | Inspected file bytes with `xxd` |
+| Binary File Editing | Used `hexedit` to restore magic bytes |
+| EXIF Analysis | Recovered the original timestamp and GPS position |
+| Geolocation | Converted GPS coordinates and identified London |
+| String Analysis | Found a hidden password clue and filename |
+| Embedded File Detection | Used `binwalk` to identify an encrypted ZIP archive |
+| Archive Extraction | Recovered `orders.txt` using a password |
+| Evidence Analysis | Identified an IP address and incident instruction |
+| Digital Forensics | Correlated multiple evidence sources in one investigation |
 
 ---
 
 ## 🏆 13. Day 17 Completion Summary
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />   \<img src="[https://img.shields.io/badge/Day-17-blue?style=for-the-badge](https://img.shields.io/badge/Day-17-blue?style=for-the-badge)" alt="Day 17" />   \<img src="[https://img.shields.io/badge/Investigation-Evidence%20Recovered-success?style=for-the-badge](https://img.shields.io/badge/Investigation-Evidence%20Recovered-success?style=for-the-badge)" alt="Evidence recovered" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Day-17-blue?style=for-the-badge" alt="Day 17" />
+  <img src="https://img.shields.io/badge/Investigation-Evidence%20Recovered-success?style=for-the-badge" alt="Evidence recovered" />
+</p>
 
-| Achievement                   | Result                |
-| ----------------------------- | --------------------- |
-| Room                          | Unwrap the Evidence   |
-| Evidence File                 | `grid_dump`           |
-| Recovered File Format         | JPEG                  |
-| Original Timestamp            | `2026:12:15 03:47:22` |
-| Identified City               | London                |
-| Hidden Archive                | ZIP                   |
-| Recovered File                | `orders.txt`          |
-| Hidden Password               | `bl4ck0ut`            |
-| C2 Address in Recovered Note  | `10.10.13.37`         |
-| Power Restoration Instruction | `grid lockout`        |
+| Achievement | Result |
+|---|---|
+| Room | Unwrap the Evidence |
+| Evidence File | `grid_dump` |
+| Recovered File Format | JPEG |
+| Original Timestamp | `2026:12:15 03:47:22` |
+| Identified City | London |
+| Hidden Archive | ZIP |
+| Recovered File | `orders.txt` |
+| Hidden Password | `bl4ck0ut` |
+| C2 Address in Recovered Note | `10.10.13.37` |
+| Power Restoration Instruction | `grid lockout` |
 
 ### What I Gained From This Room
 
@@ -1017,14 +1016,14 @@ All techniques should be used only on systems and files for which appropriate au
 
 ---
 
-\<p align="center">
-&#x20; \<b>🎄 TryHackMe Advent of Cyber 2026 — Day 17: Unwrap the Evidence\</b>
-&#x20; \<br />
-&#x20; Digital Forensics · File Signatures · EXIF Metadata · Hidden Archives
-&#x20; \<br />
-&#x20; Keep Learning. Keep Investigating. Keep Securing. 🔐
-\</p>
+<p align="center">
+  <b>🎄 TryHackMe Advent of Cyber 2026 — Day 17: Unwrap the Evidence</b>
+  <br />
+  Digital Forensics · File Signatures · EXIF Metadata · Hidden Archives
+  <br />
+  Keep Learning. Keep Investigating. Keep Securing. 🔐
+</p>
 
-\<p align="center">
-&#x20; \#TryHackMe #AdventOfCyber2026 #DigitalForensics #CyberSecurity #DFIR #SOCAnalyst #BlueTeam #Linux #ExifTool #Binwalk #InfoSec
-\</p>
+<p align="center">
+  #TryHackMe #AdventOfCyber2026 #DigitalForensics #CyberSecurity #DFIR #SOCAnalyst #BlueTeam #Linux #ExifTool #Binwalk #InfoSec
+</p>
