@@ -43,26 +43,26 @@ This repository is more than an answer collection. It documents:
 ## 📊 Progress Dashboard
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Daily%20Challenges-16%2F24-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Completion-66.7%25-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Daily%20Challenges-17%2F24-blue?style=for-the-badge" alt="17 of 24 daily challenges" />
+  <img src="https://img.shields.io/badge/Completion-70.8%25-success?style=for-the-badge" alt="70.8 percent completion" />
+  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="7 of 7 SideQuests" />
+  <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" alt="480 SideQuest points" />
 </p>
 
 ### Overall statistics
 
 | Metric | Progress |
 |---|---:|
-| Daily challenges completed | 16 / 24 |
-| Daily challenges remaining | 8 |
-| Daily completion | 66.7% |
+| Daily challenges completed | 17 / 24 |
+| Daily challenges remaining | 7 |
+| Daily completion | 70.8% |
 | SideQuests completed | 7 / 7 |
 | SideQuest completion | 100% |
 | SideQuest points earned | 480 |
 
 **Daily challenges**
 
-`████████████████░░░░░░░░` **16/24 — 66.7%**
+`█████████████████░░░░░░░` **17/24 — 70.8%**
 
 **SideQuests**
 
@@ -70,7 +70,7 @@ This repository is more than an answer collection. It documents:
 
 > Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 16 — Footprints in the Snow
+**Latest daily challenge:** Day 17 — Unwrap the Evidence
 
 **Latest SideQuest:** SQ7 — Peak 404: Summit Not Found
 
@@ -98,7 +98,7 @@ The main Advent of Cyber challenge tracker.
 | 14 | The Pickpocket | Malware Awareness, Info Stealers | ✅ Complete | [Read](./day-14/index.md) |
 | 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/index.md) |
 | 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
-| 17 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/index.md) |
 | 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -124,9 +124,9 @@ Seven additional challenges completed, covering advanced enumeration, exploitati
 | SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Total%20Points-480-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="SideQuests 7 of 7" />
+  <img src="https://img.shields.io/badge/Total%20Points-480-purple?style=for-the-badge" alt="480 points" />
+  <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
 </p>
 
 ### SideQuest highlights
@@ -137,6 +137,7 @@ Seven additional challenges completed, covering advanced enumeration, exploitati
 **Objective:** Recover town files, investigate a ransom portal, and identify the relay operator.
 
 **Key findings**
+
 - Client-side score validation.
 - File recovery functionality and OS command interaction.
 - Application files, comments, and notes revealing useful information.
@@ -165,6 +166,7 @@ THM{the_yeti_trusted_too_soon}
 **Objective:** Recover hidden code from a Bandit Yeti video.
 
 **Key findings**
+
 - Inspected MP4 metadata and recovered a hexadecimal message.
 - Identified the ELF magic bytes: `7f 45 4c 46`.
 - Reconstructed a 64-byte ELF header.
@@ -189,6 +191,7 @@ BCA-BGHCD
 **Objective:** Investigate a clinic through OSINT, retrace an attack path into its medical imaging environment, and complete an authorised boot-to-root exercise.
 
 **Key findings**
+
 - Built an attacker profile using OSINT.
 - Correlated information across Cypher Creek services.
 - Identified a DICOM configuration detail: Called AE Title.
@@ -230,6 +233,7 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 | Final privilege | SYSTEM |
 
 **Investigation areas**
+
 - Application files and service configuration.
 - Crash dump analysis and licence-key recovery.
 - LocalSystem service behaviour.
@@ -258,10 +262,12 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 **Objective:** Investigate a compromised Windows laptop belonging to Clara Frost, analyse a suspicious depot utility, and recover protected information.
 
 **Evidence**
+
 - `memory.mem`
 - `capture.pcapng`
 
 **Key findings**
+
 - Identified suspicious process `DepotView.exe` (PID 8844) using Volatility 3.
 - Investigated suspicious `VERSION.dll` and DLL side-loading.
 - Used Ghidra for reverse engineering.
@@ -301,28 +307,28 @@ THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 
 ```text
 External Recon
-      |
-      v
+     |
+     v
 Operator Portal
 (Jinja2 SSTI)
-      |
-      v
+     |
+     v
 Anonymous FTP / Collector
 (Path Traversal and File Placement)
-      |
-      v
+     |
+     v
 Builder
 (Unsafe YAML Deserialization)
-      |
-      v
+     |
+     v
 Gate
 (Restricted rbash and SUID Helper)
-      |
-      v
+     |
+     v
 Internal Deployment Runner
 (Host Filesystem Mounted at /host)
-      |
-      v
+     |
+     v
 Host Docker Socket
 (Container and Protected Vault Investigation)
 ```
@@ -330,6 +336,7 @@ Host Docker Socket
 **Independent branch:** Unauthenticated Redis access and key enumeration.
 
 **Key concepts**
+
 - TCP enumeration and internal service discovery.
 - Server-Side Template Injection.
 - Anonymous FTP and path traversal.
@@ -352,6 +359,7 @@ THM{nothing_in_this_town_is_where_it_should_be}
 ```
 
 **SOC detection opportunities**
+
 - Template injection indicators and unexpected child processes.
 - FTP uploads, path traversal, and suspicious file placement.
 - Unsafe YAML tags and unexpected parser execution.
@@ -390,37 +398,44 @@ THM{nothing_in_this_town_is_where_it_should_be}
 **Key technical findings**
 
 **RED — Base Camp**
+
 - Inconsistent Unicode handling and visually similar characters.
 - Account identity collision.
 - Authentication and input-validation weaknesses.
 
 **BLUE — Base Camp**
+
 - Secret-prefix MD5 construction.
 - Length-extension attack.
 - Signed-message extension without knowledge of the secret.
 
 **RED — Camp**
+
 - Blind SQL injection through route-planning behaviour.
 - Database enumeration.
 - Station enrolment and administrative workflow weaknesses.
 
 **BLUE — Camp**
+
 - Custom MST1 sensor protocol.
 - Integer truncation and input-length validation issues.
 - Heap disclosure and recovery of signing material.
 - Signed file references.
 
 **RED — High Camp**
+
 - Signed configuration include directives.
 - Privileged file operations.
 - Symlink handling weaknesses affecting engineer-red files.
 
 **BLUE — High Camp**
+
 - Maintenance service process verification.
 - PID reuse and race-condition weakness.
 - Exposed signing material in Git history.
 
 **Summit**
+
 - Separate RED and BLUE key-lock services.
 - Two-key coordination.
 - Use-after-free vulnerability in the release mechanism.
@@ -453,6 +468,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 ```
 
 **SOC relevance**
+
 - Detect inconsistent identity normalisation and authentication anomalies.
 - Prefer HMAC-SHA256 over vulnerable secret-prefix hash constructions.
 - Use parameterised SQL queries.
@@ -466,6 +482,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 **Completion:** Room completed · 100% · 7/7 flags.
 
 **Suggested screenshots** (add only captures from your own completed lab)
+
 - `screenshots/room-completed.png`
 - `screenshots/initial-enumeration.png`
 - `screenshots/red-base-camp.png`
@@ -482,13 +499,14 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-## 🔍 Section 03 — Featured Investigations: Days 15–16
+## 🔍 Section 03 — Featured Investigations: Days 15–17
 
 ### Day 15 — Who Turned Out the Lights?
 
 **Focus:** Wireshark · PCAP analysis · HTTP · Network forensics
 
 **Evidence files**
+
 - `training.pcapng`
 - `blackout.pcapng`
 
@@ -505,6 +523,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 | Accepted flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
 
 **What I learned**
+
 - Base64 is encoding, not encryption.
 - HTTP Basic Authentication can expose credentials when transmitted over unencrypted HTTP.
 - User-Agent values can help correlate suspicious requests.
@@ -533,6 +552,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 | Room completion | 100% |
 
 **Key concepts practised**
+
 - SSH password and public-key authentication.
 - Linux user identification using `id`.
 - Authentication-log analysis.
@@ -572,6 +592,116 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 
 ---
 
+### Day 17 — Unwrap the Evidence
+
+**Focus:** Digital Forensics · File Signature Analysis · EXIF Metadata · Embedded Archives
+
+**Evidence file:** `grid_dump`
+
+**Recovered file:** `orders.txt`
+
+**Investigation findings**
+
+| Investigation | Finding |
+|---|---|
+| Initial file identification | `data` |
+| Recovered file format | JPEG |
+| Repaired magic bytes | `FF D8 FF` |
+| Operation name | `OPERATION-BLACKOUT` |
+| Original image timestamp | `2026:12:15 03:47:22` |
+| GPS location | London, United Kingdom |
+| Embedded archive | Encrypted ZIP |
+| Embedded filename | `orders.txt` |
+| Hidden archive password | `bl4ck0ut` |
+| C2 address recorded in the note | `10.10.13.37` |
+| Power restoration instruction | `disable grid lockout` |
+
+**Forensic investigation workflow**
+
+1. Identified the corrupted file using `file`.
+2. Inspected the file header using `xxd`.
+3. Recognised the JFIF marker and repaired the JPEG signature using `hexedit`.
+4. Extracted the original capture timestamp using ExifTool.
+5. Recovered GPS coordinates and identified London.
+6. Used `strings` to discover a hidden filename and password clue.
+7. Used `binwalk` to identify the encrypted ZIP archive embedded inside the JPEG.
+8. Extracted the archive using the recovered password.
+9. Read `orders.txt` and recovered the remaining incident clues.
+
+**Important commands**
+
+```bash
+file grid_dump
+```
+
+```bash
+xxd grid_dump | head -10
+```
+
+```bash
+hexedit grid_dump
+```
+
+```bash
+exiftool grid_dump
+```
+
+```bash
+exiftool -DateTimeOriginal grid_dump
+```
+
+```bash
+exiftool -GPSPosition grid_dump
+```
+
+```bash
+exiftool -c "%.6f" -GPSPosition grid_dump
+```
+
+```bash
+strings grid_dump
+```
+
+```bash
+binwalk grid_dump
+```
+
+```bash
+unzip -P 'bl4ck0ut' grid_dump
+```
+
+```bash
+cat orders.txt
+```
+
+**Key concepts practised**
+
+- File signatures and magic bytes.
+- JPEG/JFIF structure.
+- Hexadecimal inspection and binary file recovery.
+- EXIF metadata extraction.
+- GPS coordinate conversion and geolocation.
+- String analysis.
+- Embedded file detection.
+- Password-protected archive extraction.
+- Evidence correlation and incident documentation.
+
+**SOC relevance:** Investigate suspicious file formats, detect disguised or corrupted files, inspect image metadata, discover embedded files, extract hidden information safely, and correlate recovered evidence during incident investigations.
+
+**Defensive lessons:** Preserve original evidence, calculate file hashes, work on forensic copies, examine suspicious file structures, treat metadata as a clue rather than conclusive proof, and document all investigative actions.
+
+**Recovered note**
+
+```text
+GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
+```
+
+The IP address is recorded as written in the TryHackMe training evidence; it has not been independently verified as a live server.
+
+[Read the Day 17 writeup](./day-17/index.md)
+
+---
+
 ## 🧠 Section 04 — Technical Skills Developed
 
 | Domain | Skills and concepts |
@@ -581,12 +711,12 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 | Network Security | TCP/IP, HTTP, DNS, network enumeration, packet analysis |
 | Web Security | HTML, JavaScript, directory enumeration, IDOR, SQL injection, SSTI |
 | Authentication | Password security, MFA, SSH authentication, session handling, access control |
-| Digital Forensics | PCAP analysis, memory analysis, file recovery, metadata |
+| Digital Forensics | PCAP analysis, memory analysis, file recovery, EXIF metadata, file signatures, embedded archive detection |
 | Malware Analysis | Info stealers, suspicious processes, DLL side-loading |
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
 | Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
-| Defensive Security | SIEM fundamentals, Linux log analysis, authentication monitoring, alert triage |
+| Defensive Security | SIEM fundamentals, log analysis, alert triage, authentication monitoring, incident investigation |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
 
 ---
@@ -602,7 +732,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 | Windows Internals | Windows APIs, process handles, crash dumps |
 | Linux | Linux Terminal, Bash, rbash, SSH, grep |
 | Web Testing | curl, Gobuster, wordlists, browser developer tools |
-| File Forensics | ExifTool, `file`, `ffprobe`, `readelf` |
+| File Forensics | ExifTool, `file`, `xxd`, `hexedit`, `strings`, `binwalk`, `unzip`, `sha256sum`, `ffprobe`, `readelf` |
 | Network Forensics | Wireshark, TShark |
 | Memory Forensics | Volatility 3 |
 | Reverse Engineering | Ghidra |
@@ -631,6 +761,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 | Day 13 | SIEM fundamentals, log analysis, alert triage |
 | Day 14 | Malware awareness and information stealers |
 | Day 16 | SSH brute-force detection, Linux authentication logs, account compromise investigation |
+| Day 17 | Digital forensics, file signature analysis, EXIF metadata, embedded archive investigation |
 | SQ1, SQ3 | Linux enumeration and privilege escalation |
 | SQ2 | File and binary forensics |
 | SQ4 | Windows endpoint and process security |
@@ -647,6 +778,8 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 - Analysing network traffic and PCAP files.
 - Understanding common web and infrastructure attacks.
 - Correlating endpoint and network evidence.
+- Investigating suspicious file formats and hidden content.
+- Extracting metadata and correlating forensic artefacts.
 - Turning investigation findings into detection opportunities.
 - Writing clear investigation reports.
 - Practising alert triage and escalation.
@@ -659,8 +792,8 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–16
-- [ ] Day 17–20
+- [x] Day 11–17
+- [ ] Day 18–20
 - [ ] Day 21–24
 - [ ] Complete all 24 writeups
 
@@ -682,6 +815,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 - [x] Track tools and technical skills.
 - [x] Document defensive security lessons.
 - [x] Document Day 16 SSH brute-force investigation.
+- [x] Document Day 17 digital forensics investigation.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Publish all 24 daily writeups.
@@ -821,14 +955,14 @@ All testing and security exercises are performed within the intended lab environ
 
 | Achievement | Result |
 |---|---:|
-| Daily Advent challenges | 16 / 24 |
-| Daily challenges remaining | 8 |
+| Daily Advent challenges | 17 / 24 |
+| Daily challenges remaining | 7 |
+| Daily completion | 70.8% |
 | SideQuests | 7 / 7 |
 | SideQuest points | 480 |
-| Current daily completion | 66.7% |
 | SideQuest completion | 100% |
 
-**16 daily challenges completed. 8 to go.**
+**17 daily challenges completed. 7 to go.**
 
 **7 SideQuests completed. 480 points earned.**
 
