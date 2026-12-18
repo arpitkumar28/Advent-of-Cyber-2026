@@ -1,3 +1,4 @@
+
 # 🎄 TryHackMe Advent of Cyber 2026
 
 <p align="center">
@@ -43,8 +44,8 @@ This repository is more than an answer collection. It documents:
 ## 📊 Progress Dashboard
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Daily%20Challenges-17%2F24-blue?style=for-the-badge" alt="17 of 24 daily challenges" />
-  <img src="https://img.shields.io/badge/Completion-70.8%25-success?style=for-the-badge" alt="70.8 percent completion" />
+  <img src="https://img.shields.io/badge/Daily%20Challenges-18%2F24-blue?style=for-the-badge" alt="18 of 24 daily challenges" />
+  <img src="https://img.shields.io/badge/Completion-75%25-success?style=for-the-badge" alt="75 percent completion" />
   <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="7 of 7 SideQuests" />
   <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" alt="480 SideQuest points" />
 </p>
@@ -53,16 +54,16 @@ This repository is more than an answer collection. It documents:
 
 | Metric | Progress |
 |---|---:|
-| Daily challenges completed | 17 / 24 |
-| Daily challenges remaining | 7 |
-| Daily completion | 70.8% |
+| Daily challenges completed | 18 / 24 |
+| Daily challenges remaining | 6 |
+| Daily completion | 75% |
 | SideQuests completed | 7 / 7 |
 | SideQuest completion | 100% |
 | SideQuest points earned | 480 |
 
 **Daily challenges**
 
-`█████████████████░░░░░░░` **17/24 — 70.8%**
+`██████████████████░░░░░░` **18/24 — 75%**
 
 **SideQuests**
 
@@ -70,7 +71,7 @@ This repository is more than an answer collection. It documents:
 
 > Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 17 — Unwrap the Evidence
+**Latest daily challenge:** Day 18 — Homemade
 
 **Latest SideQuest:** SQ7 — Peak 404: Summit Not Found
 
@@ -99,7 +100,7 @@ The main Advent of Cyber challenge tracker.
 | 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/index.md) |
 | 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
 | 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/index.md) |
-| 18 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 18 | Homemade | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence | ✅ Complete | [Read](./day-18/index.md) |
 | 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 21 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -499,7 +500,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-## 🔍 Section 03 — Featured Investigations: Days 15–17
+## 🔍 Section 03 — Featured Investigations: Days 15–18
 
 ### Day 15 — Who Turned Out the Lights?
 
@@ -702,21 +703,95 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 
 ---
 
+### Day 18 — Homemade
+
+**Focus:** Living Off the Land · ClickFix · LOLBins · PowerShell · Sysmon · Windows Persistence
+
+**Evidence files**
+
+- `task3-logs.evtx`
+- `task4-logs.evtx`
+- `task5-logs.evtx`
+
+**Investigation findings**
+
+| Investigation | Finding |
+|---|---|
+| Workstation | `WAREVILLE-DSKTP-007` |
+| Initial execution chain | `explorer.exe` → `powershell.exe` |
+| First-stage script | `update.ps1` |
+| PowerShell execution | `IEX` + `DownloadString()` |
+| Defanged first-stage URL | `hxxp://179[.]197[.]236[.]7/update.ps1` |
+| Second-stage download utility | `certutil.exe` |
+| certutil arguments | `-urlcache -split -f` |
+| Downloaded executable | `C:\Windows\stage2.exe` |
+| Persistence utility | `schtasks.exe` |
+| Scheduled-task context | `SYSTEM` |
+| Sysmon events | Event IDs 1, 3 and 11 |
+| Room completion | 100% |
+
+**Investigation workflow**
+
+1. Analysed the ClickFix fake-CAPTCHA flow and the victim's paste-and-run execution.
+2. Examined Sysmon Event ID 1 to identify `explorer.exe` as the parent of `powershell.exe`.
+3. Decoded the Base64 PowerShell command using CyberChef with UTF-16LE (1200).
+4. Identified `IEX` and `DownloadString()` retrieving `update.ps1`.
+5. Correlated the PowerShell process with Sysmon Event ID 3 network activity.
+6. Investigated `certutil.exe` execution and the `-urlcache -split -f` arguments.
+7. Used Event ID 11 to confirm the downloaded file path: `C:\Windows\stage2.exe`.
+8. Examined Sysmon Event ID 1 in `task5-logs.evtx` to identify scheduled-task creation through `schtasks.exe`.
+9. Confirmed the scheduled task's execution context as `SYSTEM`.
+
+**Key concepts practised**
+
+- ClickFix social engineering and fake CAPTCHA lures.
+- LOLBins and trusted Windows utility abuse.
+- Base64 decoding and UTF-16LE PowerShell analysis.
+- Sysmon process and network event correlation.
+- certutil download behaviour.
+- File creation monitoring.
+- Scheduled-task persistence.
+
+**SOC relevance:** Detect suspicious PowerShell command lines, correlate process creation with outbound connections, investigate certutil download behaviour, verify files created on disk, and audit new scheduled tasks and their execution identities.
+
+**Defensive lessons:** Monitor behaviour rather than trusting executable names, enable PowerShell and Sysmon telemetry, correlate process/network/file events, enforce least privilege, educate users about ClickFix lures, and audit scheduled-task creation.
+
+**Accepted answers**
+
+```text
+LOLBAS
+explorer.exe
+http://179.197.236.7/update.ps1
+IEX
+-urlcache -split -f
+C:\Windows\stage2.exe
+schtasks.exe
+SYSTEM
+```
+
+**Room completion:** 100% · 5 tasks completed.
+
+**Video walkthrough:** [Watch Day 18 — Homemade](https://youtu.be/iGvqbWFS1eE)
+
+[Read the Day 18 writeup](./day-18/index.md)
+
+---
+
 ## 🧠 Section 04 — Technical Skills Developed
 
 | Domain | Skills and concepts |
 |---|---|
-| Windows Security | Event logs, user enumeration, Windows services, process security |
+| Windows Security | Event logs, Sysmon, PowerShell, LOLBins, scheduled tasks, user enumeration, Windows services, process security |
 | Linux Security | Bash, Linux enumeration, restricted shells, privilege escalation, authentication logs |
 | Network Security | TCP/IP, HTTP, DNS, network enumeration, packet analysis |
 | Web Security | HTML, JavaScript, directory enumeration, IDOR, SQL injection, SSTI |
 | Authentication | Password security, MFA, SSH authentication, session handling, access control |
 | Digital Forensics | PCAP analysis, memory analysis, file recovery, EXIF metadata, file signatures, embedded archive detection |
-| Malware Analysis | Info stealers, suspicious processes, DLL side-loading |
+| Malware Analysis | Info stealers, suspicious processes, DLL side-loading, LOTL and LOLBin abuse |
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
 | Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
-| Defensive Security | SIEM fundamentals, log analysis, alert triage, authentication monitoring, incident investigation |
+| Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
 
 ---
@@ -728,7 +803,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 | Lab Platform | TryHackMe |
 | Network Enumeration | Nmap |
 | Password Auditing | Hydra |
-| Windows Investigation | Event Viewer, PowerShell, WinDbg, Sysinternals, Process Explorer, System Informer |
+| Windows Investigation | Event Viewer, Sysmon, PowerShell, CyberChef, WinDbg, Sysinternals, Process Explorer, System Informer |
 | Windows Internals | Windows APIs, process handles, crash dumps |
 | Linux | Linux Terminal, Bash, rbash, SSH, grep |
 | Web Testing | curl, Gobuster, wordlists, browser developer tools |
@@ -762,6 +837,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 | Day 14 | Malware awareness and information stealers |
 | Day 16 | SSH brute-force detection, Linux authentication logs, account compromise investigation |
 | Day 17 | Digital forensics, file signature analysis, EXIF metadata, embedded archive investigation |
+| Day 18 | ClickFix, PowerShell analysis, LOLBins, Sysmon event correlation, certutil download abuse, scheduled-task persistence |
 | SQ1, SQ3 | Linux enumeration and privilege escalation |
 | SQ2 | File and binary forensics |
 | SQ4 | Windows endpoint and process security |
@@ -792,8 +868,8 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–17
-- [ ] Day 18–20
+- [x] Day 11–18
+- [ ] Day 19–20
 - [ ] Day 21–24
 - [ ] Complete all 24 writeups
 
@@ -816,6 +892,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 - [x] Document defensive security lessons.
 - [x] Document Day 16 SSH brute-force investigation.
 - [x] Document Day 17 digital forensics investigation.
+- [x] Document Day 18 LOTL and Windows Sysmon investigation.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Publish all 24 daily writeups.
@@ -867,6 +944,8 @@ Advent-of-Cyber-2026/
 ├── day-16/
 │   └── index.md
 ├── day-17/
+│   └── index.md
+├── day-18/
 │   └── index.md
 ├── ...
 ├── day-24/
@@ -955,14 +1034,14 @@ All testing and security exercises are performed within the intended lab environ
 
 | Achievement | Result |
 |---|---:|
-| Daily Advent challenges | 17 / 24 |
-| Daily challenges remaining | 7 |
-| Daily completion | 70.8% |
+| Daily Advent challenges | 18 / 24 |
+| Daily challenges remaining | 6 |
+| Daily completion | 75% |
 | SideQuests | 7 / 7 |
 | SideQuest points | 480 |
 | SideQuest completion | 100% |
 
-**17 daily challenges completed. 7 to go.**
+**18 daily challenges completed. 6 to go.**
 
 **7 SideQuests completed. 480 points earned.**
 
