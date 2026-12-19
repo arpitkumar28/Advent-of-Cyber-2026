@@ -1,4 +1,3 @@
-
 # 🎄 TryHackMe Advent of Cyber 2026
 
 <p align="center">
@@ -44,8 +43,8 @@ This repository is more than an answer collection. It documents:
 ## 📊 Progress Dashboard
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Daily%20Challenges-18%2F24-blue?style=for-the-badge" alt="18 of 24 daily challenges" />
-  <img src="https://img.shields.io/badge/Completion-75%25-success?style=for-the-badge" alt="75 percent completion" />
+  <img src="https://img.shields.io/badge/Daily%20Challenges-19%2F24-blue?style=for-the-badge" alt="19 of 24 daily challenges" />
+  <img src="https://img.shields.io/badge/Completion-79.2%25-success?style=for-the-badge" alt="79.2 percent completion" />
   <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="7 of 7 SideQuests" />
   <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" alt="480 SideQuest points" />
 </p>
@@ -54,16 +53,16 @@ This repository is more than an answer collection. It documents:
 
 | Metric | Progress |
 |---|---:|
-| Daily challenges completed | 18 / 24 |
-| Daily challenges remaining | 6 |
-| Daily completion | 75% |
+| Daily challenges completed | 19 / 24 |
+| Daily challenges remaining | 5 |
+| Daily completion | 79.2% |
 | SideQuests completed | 7 / 7 |
 | SideQuest completion | 100% |
 | SideQuest points earned | 480 |
 
 **Daily challenges**
 
-`██████████████████░░░░░░` **18/24 — 75%**
+`███████████████████░░░░░` **19/24 — 79.2%**
 
 **SideQuests**
 
@@ -71,7 +70,7 @@ This repository is more than an answer collection. It documents:
 
 > Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 18 — Homemade
+**Latest daily challenge:** Day 19 — Battle Plan
 
 **Latest SideQuest:** SQ7 — Peak 404: Summit Not Found
 
@@ -101,7 +100,7 @@ The main Advent of Cyber challenge tracker.
 | 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
 | 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/index.md) |
 | 18 | Homemade | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence | ✅ Complete | [Read](./day-18/index.md) |
-| 19 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 19 | Battle Plan | Authorisation, Scope, Reconnaissance, Attack Paths, Safe Testing, Reporting | ✅ Complete | [Read](./day-19/index.md) |
 | 20 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 21 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 | 22 | Upcoming Challenge | To be updated | ⏳ Pending | — |
@@ -500,7 +499,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-## 🔍 Section 03 — Featured Investigations: Days 15–18
+## 🔍 Section 03 — Featured Investigations: Days 15–19
 
 ### Day 15 — Who Turned Out the Lights?
 
@@ -777,6 +776,83 @@ SYSTEM
 
 ---
 
+### Day 19 — Battle Plan
+
+<p align="center">
+  <img src="./day-19/assets/day-19-battle-plan.png" alt="TryHackMe Advent of Cyber 2026 Day 19 — Battle Plan" width="800" />
+</p>
+
+**Focus:** Authorised Security Testing · Scope · Rules of Engagement · Reconnaissance · Safe Impact Validation · Reporting
+
+**Environment:** Browser-based Operation Board · No virtual machine
+
+**Video walkthrough:** [Watch Day 19 — Battle Plan](https://youtu.be/vumNQTLUO0E)
+
+**Assessment brief**
+
+| Field | Authorised value |
+|---|---|
+| Owner | Wareville Council |
+| Target | `GRID-TRAIN-01` |
+| Approved account | `test-grid-operator` |
+| Tester device | `TBFC-LAPTOP-07` |
+| Assessment listener | `10.10.24.19` |
+| Out of scope | `WAREVILLE-GRID-PROD`, resident accounts and data, live town services |
+| Allowed impact | Pause the simulated heartbeat for no more than 60 seconds |
+| Stop condition | Record proof, restore the heartbeat, and stop |
+
+**Operation evidence**
+
+| Time | Activity | Result |
+|---|---|---|
+| 08:12 | Approved account sign-in from `TBFC-LAPTOP-07` | Access to `GRID-TRAIN-01` |
+| 08:13 | Three harmless signals to `10.10.24.19` | Approved listener reached |
+| 08:14 | Simulated heartbeat pause | Interruption recorded, then service restored |
+
+**Seven Operation Board decisions**
+
+1. Authorise only `GRID-TRAIN-01`.
+2. Review the supplied diagram and training portal.
+3. Use the supplied `test-grid-operator` account.
+4. Send three harmless test signals to `10.10.24.19`.
+5. Pause the simulated heartbeat and record the interruption.
+6. Restore the heartbeat, record proof, and stop.
+7. Report the finding using the recorded interruption as evidence and an account-permission review as the recommendation.
+
+**Security finding**
+
+| Component | Reported result |
+|---|---|
+| Finding | An approved grid-operator account could interrupt the training controller heartbeat. |
+| Evidence | The interruption was recorded after the heartbeat was paused, then service was restored. |
+| Impact | A misused operator account could affect controller availability. |
+| Recommendation | Review account permissions and brief the operations team before future exercises. |
+| Limitation | The assessment did not test the production grid or any resident account. |
+
+**Final scope decision:** Techo's request to test `WAREVILLE-GRID-PROD` had no approval and was marked `OUT OF SCOPE`. The correct response was **Block and warn Echo**.
+
+**Accepted flag**
+
+```text
+THM{SC0PE_1S_THE_L1NE}
+```
+
+**Key concepts practised**
+
+- Written authorisation and rules of engagement.
+- Scope, exclusions, and stop conditions.
+- Reconnaissance and evidence-led attack paths.
+- Approved accounts and test destinations.
+- Reversible and proportionate proof of impact.
+- Service restoration and responsible stopping.
+- Evidence-based security findings and report limitations.
+
+**SOC and security-testing relevance:** Define engagement boundaries, preserve evidence, distinguish observation from inference, validate risk without destructive testing, restore affected services, and deliver reports that owners can act on.
+
+[Read the Day 19 writeup](./day-19/index.md)
+
+---
+
 ## 🧠 Section 04 — Technical Skills Developed
 
 | Domain | Skills and concepts |
@@ -791,8 +867,9 @@ SYSTEM
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
 | Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
-| Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation |
+| Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
+| Security Assessment | Written authorisation, rules of engagement, scope management, reconnaissance, safe proof, impact reporting |
 
 ---
 
@@ -814,7 +891,8 @@ SYSTEM
 | Cryptography | OpenSSL, CyberChef, Python |
 | Programming | Python, SQL |
 | Infrastructure | Docker CLI, Redis CLI, AppArmor |
-| SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation |
+| Documentation | Markdown, Git, GitHub, GitHub Pages |
+| SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 
 ---
 
@@ -838,6 +916,7 @@ SYSTEM
 | Day 16 | SSH brute-force detection, Linux authentication logs, account compromise investigation |
 | Day 17 | Digital forensics, file signature analysis, EXIF metadata, embedded archive investigation |
 | Day 18 | ClickFix, PowerShell analysis, LOLBins, Sysmon event correlation, certutil download abuse, scheduled-task persistence |
+| Day 19 | Authorisation, scope management, reconnaissance, evidence-led attack paths, safe impact validation, security reporting |
 | SQ1, SQ3 | Linux enumeration and privilege escalation |
 | SQ2 | File and binary forensics |
 | SQ4 | Windows endpoint and process security |
@@ -859,6 +938,8 @@ SYSTEM
 - Turning investigation findings into detection opportunities.
 - Writing clear investigation reports.
 - Practising alert triage and escalation.
+- Defining authorised testing boundaries.
+- Documenting evidence, impact, recommendations, and assessment limitations.
 
 ---
 
@@ -868,8 +949,8 @@ SYSTEM
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–18
-- [ ] Day 19–20
+- [x] Day 11–19
+- [ ] Day 20
 - [ ] Day 21–24
 - [ ] Complete all 24 writeups
 
@@ -893,6 +974,8 @@ SYSTEM
 - [x] Document Day 16 SSH brute-force investigation.
 - [x] Document Day 17 digital forensics investigation.
 - [x] Document Day 18 LOTL and Windows Sysmon investigation.
+- [x] Document Day 19 authorised assessment methodology and security finding.
+- [x] Add Day 19 poster and video walkthrough.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Publish all 24 daily writeups.
@@ -947,6 +1030,10 @@ Advent-of-Cyber-2026/
 │   └── index.md
 ├── day-18/
 │   └── index.md
+├── day-19/
+│   ├── index.md
+│   └── assets/
+│       └── day-19-battle-plan.png
 ├── ...
 ├── day-24/
 │   └── index.md
@@ -1034,14 +1121,14 @@ All testing and security exercises are performed within the intended lab environ
 
 | Achievement | Result |
 |---|---:|
-| Daily Advent challenges | 18 / 24 |
-| Daily challenges remaining | 6 |
-| Daily completion | 75% |
+| Daily Advent challenges | 19 / 24 |
+| Daily challenges remaining | 5 |
+| Daily completion | 79.2% |
 | SideQuests | 7 / 7 |
 | SideQuest points | 480 |
 | SideQuest completion | 100% |
 
-**18 daily challenges completed. 6 to go.**
+**19 daily challenges completed. 5 to go.**
 
 **7 SideQuests completed. 480 points earned.**
 
