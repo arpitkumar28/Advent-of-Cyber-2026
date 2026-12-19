@@ -9,7 +9,7 @@
 <p align="center">
   <b>A hands-on cybersecurity learning journey through Advent of Cyber 2026 and Cypher Creek SideQuests.</b>
   <br />
-  Practical labs • Digital forensics • Network analysis • Windows security • Linux privilege escalation • Blue Team operations
+  Practical labs • Digital forensics • Network analysis • Windows security • Linux privilege escalation • Cloud security • Blue Team operations
 </p>
 
 <p align="center">
@@ -35,6 +35,7 @@ This repository is more than an answer collection. It documents:
 - Vulnerabilities, attack paths, and security concepts.
 - Defensive lessons and SOC Analyst use cases.
 - Practical skills developed through hands-on exercises.
+- Cloud security, identity investigation and CI/CD security concepts.
 
 **Career focus:** SOC Analyst L1 | Blue Team | Security Operations
 
@@ -45,8 +46,8 @@ This repository is more than an answer collection. It documents:
 <p align="center">
   <img src="https://img.shields.io/badge/Daily%20Challenges-19%2F24-blue?style=for-the-badge" alt="19 of 24 daily challenges" />
   <img src="https://img.shields.io/badge/Completion-79.2%25-success?style=for-the-badge" alt="79.2 percent completion" />
-  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="7 of 7 SideQuests" />
-  <img src="https://img.shields.io/badge/SideQuest%20Points-480-purple?style=for-the-badge" alt="480 SideQuest points" />
+  <img src="https://img.shields.io/badge/SideQuests-8%2F8-brightgreen?style=for-the-badge" alt="8 of 8 SideQuests" />
+  <img src="https://img.shields.io/badge/SideQuest%20Points-570-purple?style=for-the-badge" alt="570 SideQuest points" />
 </p>
 
 ### Overall statistics
@@ -56,9 +57,9 @@ This repository is more than an answer collection. It documents:
 | Daily challenges completed | 19 / 24 |
 | Daily challenges remaining | 5 |
 | Daily completion | 79.2% |
-| SideQuests completed | 7 / 7 |
+| SideQuests completed | 8 / 8 |
 | SideQuest completion | 100% |
-| SideQuest points earned | 480 |
+| SideQuest points earned | 570 |
 
 **Daily challenges**
 
@@ -66,13 +67,13 @@ This repository is more than an answer collection. It documents:
 
 **SideQuests**
 
-`████████████████████` **7/7 — 100%**
+`████████████████████` **8/8 — 100%**
 
 > Daily Advent challenges and SideQuests are tracked separately.
 
 **Latest daily challenge:** Day 19 — Battle Plan
 
-**Latest SideQuest:** SQ7 — Peak 404: Summit Not Found
+**Latest SideQuest:** SQ8 — The Stream
 
 ---
 
@@ -111,7 +112,7 @@ The main Advent of Cyber challenge tracker.
 
 ## 🏔️ Section 02 — Cypher Creek SideQuests
 
-Seven additional challenges completed, covering advanced enumeration, exploitation, reverse engineering, forensics, cryptography, and privilege escalation.
+Eight additional challenges completed, covering advanced enumeration, exploitation, reverse engineering, digital forensics, cryptography, cloud security, identity security, and privilege escalation.
 
 | SideQuest | Challenge | Difficulty | Points | Status | Writeup |
 |---|---|---:|---:|---|---|
@@ -122,10 +123,11 @@ Seven additional challenges completed, covering advanced enumeration, exploitati
 | SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md) |
 | SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md) |
 | SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
+| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Completion Record](./side-quests/sq8-the-stream/index.md) |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SideQuests-7%2F7-brightgreen?style=for-the-badge" alt="SideQuests 7 of 7" />
-  <img src="https://img.shields.io/badge/Total%20Points-480-purple?style=for-the-badge" alt="480 points" />
+  <img src="https://img.shields.io/badge/SideQuests-8%2F8-brightgreen?style=for-the-badge" alt="SideQuests 8 of 8" />
+  <img src="https://img.shields.io/badge/Total%20Points-570-purple?style=for-the-badge" alt="570 points" />
   <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
 </p>
 
@@ -494,6 +496,78 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 - `screenshots/summit.png`
 
 [Full writeup](./side-quests/sq7-peak-404/index.md)
+
+</details>
+
+<details>
+<summary><b>SQ8 — The Stream</b> | Cloud security, OIDC, Azure and CI/CD security</summary>
+
+**Room:** [TryHackMe — SQ8: The Stream](https://tryhackme.com/room/sq8-the-stream)
+
+**Difficulty:** Hard · **Category:** AI & Cloud · **Points:** 90
+
+**Achievement:** Successfully completed all five objectives and captured all five required challenge flags.
+
+**Completion:** 5/5 objectives · 5/5 flags accepted · 100%.
+
+**Learning areas**
+
+- Cloud infrastructure security.
+- OpenID Connect (OIDC) and federated identity.
+- Microsoft Azure resource and access management.
+- Managed identity security.
+- CI/CD and deployment pipeline security.
+- Identity and permission investigation.
+- Cloud infrastructure and threat analysis.
+
+**Skills developed**
+
+| Domain | Skills and concepts |
+|---|---|
+| Cloud Security | Cloud infrastructure investigation |
+| Identity Security | OIDC and federated identity |
+| Microsoft Azure | Subscriptions, resources and managed identities |
+| DevSecOps | CI/CD and deployment security |
+| Access Control | Identity and permission boundaries |
+| Security Investigation | Evidence-based cloud investigation |
+
+**Defensive takeaways**
+
+- Apply least-privilege permissions to cloud identities.
+- Review federated identity trust configurations.
+- Protect CI/CD pipelines and deployment credentials.
+- Audit managed identities and resource permissions.
+- Monitor cloud identity activity and resource changes.
+- Secure infrastructure and deployment configurations.
+- Verify trust relationships between connected services.
+
+**Public documentation policy**
+
+This is a completion-only achievement record. Actual flags, credentials, tokens, answer screenshots, terminal commands and step-by-step solving methodology are intentionally not published.
+
+[View SQ8 completion record](./side-quests/sq8-the-stream/index.md)
+
+### 💼 Paid SQ8 Lab Assistance
+
+Need help with SQ8 — The Stream?
+
+I offer paid individual lab assistance for learners who want guidance understanding the challenge objectives, cloud security concepts and investigation fundamentals.
+
+| Detail | Information |
+|---|---|
+| Lab | SQ8 — The Stream |
+| Assistance | Individual learning guidance |
+| Starting price | ₹99 |
+| Availability | Contact for details |
+| Payment | Contact for details |
+
+**Interested in lab assistance?**
+
+[Contact me on LinkedIn](https://www.linkedin.com/in/arpitkumar0211/)
+
+Send a message mentioning **SQ8 — The Stream Lab Assistance** to discuss availability and details.
+
+*Assistance is intended for educational learning and authorised TryHackMe lab practice.*
 
 </details>
 
@@ -867,6 +941,8 @@ THM{SC0PE_1S_THE_L1NE}
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
 | Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
+| Cloud Security | Azure resources, managed identities, cloud access management, OIDC and federated identity |
+| DevSecOps | CI/CD security, deployment pipelines, build configuration and credential protection |
 | Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
 | Security Assessment | Written authorisation, rules of engagement, scope management, reconnaissance, safe proof, impact reporting |
@@ -891,6 +967,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Cryptography | OpenSSL, CyberChef, Python |
 | Programming | Python, SQL |
 | Infrastructure | Docker CLI, Redis CLI, AppArmor |
+| Cloud and Identity | Microsoft Azure, OIDC, federated identity concepts |
 | Documentation | Markdown, Git, GitHub, GitHub Pages |
 | SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 
@@ -923,6 +1000,7 @@ THM{SC0PE_1S_THE_L1NE}
 | SQ5 | Windows memory forensics and DLL side-loading |
 | SQ6 | SSTI, YAML deserialization, Docker, Redis |
 | SQ7 | Unicode identity handling, SQL injection, cryptography, binary protocols, Linux security, memory safety |
+| SQ8 | Cloud security, OIDC identity federation, Azure resources, managed identities, CI/CD security and cloud investigation |
 
 ### Practical SOC skills I'm building
 
@@ -940,6 +1018,7 @@ THM{SC0PE_1S_THE_L1NE}
 - Practising alert triage and escalation.
 - Defining authorised testing boundaries.
 - Documenting evidence, impact, recommendations, and assessment limitations.
+- Understanding cloud identity, access and deployment security.
 
 ---
 
@@ -963,6 +1042,7 @@ THM{SC0PE_1S_THE_L1NE}
 - [x] SQ5 — Silent Night
 - [x] SQ6 — The Matryoshka
 - [x] SQ7 — Peak 404: Summit Not Found
+- [x] SQ8 — The Stream
 
 ### Documentation and Portfolio
 
@@ -976,6 +1056,8 @@ THM{SC0PE_1S_THE_L1NE}
 - [x] Document Day 18 LOTL and Windows Sysmon investigation.
 - [x] Document Day 19 authorised assessment methodology and security finding.
 - [x] Add Day 19 poster and video walkthrough.
+- [x] Add SQ8 completion record.
+- [x] Update SideQuest progress and points.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Publish all 24 daily writeups.
@@ -1051,18 +1133,20 @@ Advent-of-Cyber-2026/
     │   └── index.md
     ├── sq6-the-matryoshka/
     │   └── index.md
-    └── sq7-peak-404/
-        ├── index.md
-        └── screenshots/
-            ├── room-completed.png
-            ├── initial-enumeration.png
-            ├── red-base-camp.png
-            ├── blue-base-camp.png
-            ├── camp-red.png
-            ├── camp-blue.png
-            ├── high-camp-red.png
-            ├── high-camp-blue.png
-            └── summit.png
+    ├── sq7-peak-404/
+    │   ├── index.md
+    │   └── screenshots/
+    │       ├── room-completed.png
+    │       ├── initial-enumeration.png
+    │       ├── red-base-camp.png
+    │       ├── blue-base-camp.png
+    │       ├── camp-red.png
+    │       ├── camp-blue.png
+    │       ├── high-camp-red.png
+    │       ├── high-camp-blue.png
+    │       └── summit.png
+    └── sq8-the-stream/
+        └── index.md
 ```
 
 ---
@@ -1073,15 +1157,17 @@ Every challenge follows a consistent documentation process.
 
 1. Complete the TryHackMe room.
 2. Verify answers and accepted flags.
-3. Record the investigation methodology.
-4. Document important commands and findings.
+3. Record the investigation methodology where intended for publication.
+4. Document important commands and findings where appropriate.
 5. Explain the security concepts involved.
 6. Add defensive lessons and SOC relevance.
 7. Update the progress dashboard.
 8. Update the skills and tools sections.
 9. Update the relevant portfolio and LinkedIn links.
 
-For SideQuests, I also maintain separate technical writeups, challenge metadata, attack-path notes, and screenshots where available.
+For SideQuests, I maintain individual challenge records, technical writeups, learning outcomes, and screenshots where appropriate.
+
+SQ8 is published as a completion-focused record. Its actual flags, credentials, commands, answer screenshots, and step-by-step solving methodology are intentionally not disclosed publicly.
 
 ---
 
@@ -1124,13 +1210,13 @@ All testing and security exercises are performed within the intended lab environ
 | Daily Advent challenges | 19 / 24 |
 | Daily challenges remaining | 5 |
 | Daily completion | 79.2% |
-| SideQuests | 7 / 7 |
-| SideQuest points | 480 |
+| SideQuests | 8 / 8 |
+| SideQuest points | 570 |
 | SideQuest completion | 100% |
 
 **19 daily challenges completed. 5 to go.**
 
-**7 SideQuests completed. 480 points earned.**
+**8 SideQuests completed. 570 points earned.**
 
 *Learning cybersecurity one challenge at a time.*
 
@@ -1141,5 +1227,5 @@ All testing and security exercises are performed within the intended lab environ
 </p>
 
 <p align="center">
-  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #LearningJourney
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #CloudSecurity #AzureSecurity #OIDC #DevSecOps #LearningJourney
 </p>
