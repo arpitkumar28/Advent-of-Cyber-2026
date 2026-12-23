@@ -44,8 +44,8 @@ This repository is more than an answer collection. It documents:
 ## 📊 Progress Dashboard
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Daily%20Challenges-22%2F24-blue?style=for-the-badge" alt="22 of 24 daily challenges" />
-  <img src="https://img.shields.io/badge/Completion-91.7%25-success?style=for-the-badge" alt="91.7 percent completion" />
+  <img src="https://img.shields.io/badge/Daily%20Challenges-23%2F24-blue?style=for-the-badge" alt="23 of 24 daily challenges" />
+  <img src="https://img.shields.io/badge/Completion-95.8%25-success?style=for-the-badge" alt="95.8 percent completion" />
   <img src="https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge" alt="9 of 9 SideQuests" />
   <img src="https://img.shields.io/badge/SideQuest%20Points-690-purple?style=for-the-badge" alt="690 SideQuest points" />
 </p>
@@ -54,16 +54,16 @@ This repository is more than an answer collection. It documents:
 
 | Metric | Progress |
 |---|---:|
-| Daily challenges completed | 22 / 24 |
-| Daily challenges remaining | 2 |
-| Daily completion | 91.7% |
+| Daily challenges completed | 23 / 24 |
+| Daily challenges remaining | 1 |
+| Daily completion | 95.8% |
 | SideQuests completed | 9 / 9 |
 | SideQuest completion | 100% |
 | SideQuest points earned | 690 |
 
 **Daily challenges**
 
-`██████████████████████░░` **22/24 — 91.7%**
+`███████████████████████░` **23/24 — 95.8%**
 
 **SideQuests**
 
@@ -71,7 +71,7 @@ This repository is more than an answer collection. It documents:
 
 Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 22 — Booby-Trapped Invite  
+**Latest daily challenge:** Day 23 — IAM Home Alone  
 **Latest SideQuest:** SQ9 — Dashing Through the CAN-mas
 
 ---
@@ -104,7 +104,7 @@ The main Advent of Cyber challenge tracker.
 | 20 | Casing the Joint | Nmap, TCP/UDP Reconnaissance, Service Detection, Port Knocking | ✅ Complete | [Read](./day-20/index.md) |
 | 21 | Top of the Stairs | Linux Privilege Escalation, SUID, sudo, CVE-2025-32463 | ✅ Complete | [Read](./day-21/index.md) |
 | 22 | Booby-Trapped Invite | AI Security, LLMs, Direct and Indirect Prompt Injection, Agent Security | ✅ Complete | [Read](./day-22/index.md) |
-| 23 | Upcoming Challenge | To be updated | ⏳ Pending | — |
+| 23 | IAM Home Alone | AWS IAM, STS AssumeRole, S3, Lambda, Cloud Privilege Escalation | ✅ Complete | [Read](./day-23/index.md) |
 | 24 | Upcoming Challenge | To be updated | ⏳ Pending | — |
 
 ---
@@ -558,7 +558,7 @@ Suggested screenshots (add only captures from your own completed lab):
 
 ---
 
-## 🔍 Section 03 — Featured Investigations: Days 15–22
+## 🔍 Section 03 — Featured Investigations: Days 15–23
 
 ### Day 15 — Who Turned Out the Lights?
 
@@ -693,6 +693,7 @@ cat orders.txt
 ```text
 GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
 ```
+
 The IP address is recorded as written in the TryHackMe training evidence; it has not been independently verified as a live server.
 
 [Read the Day 17 writeup](./day-17/index.md)
@@ -934,6 +935,144 @@ THM{SC0PE_1S_THE_L1NE}
 
 [Read the Day 22 writeup](./day-22/index.md)
 
+### Day 23 — IAM Home Alone
+
+**Focus:** AWS IAM · Cloud Security · STS AssumeRole · S3 · AWS Lambda · Privilege Escalation  
+**Environment:** AWS Management Console · CloudShell · us-east-1  
+**Room completion:** 100%
+
+Day 23 focused on investigating an AWS environment where Techo had taken control of the Power Plant systems.
+
+Using an overlooked temporary IAM account, I enumerated identities and policies, identified an authorised role-assumption path, accessed an S3 vault, discovered an operations role, and successfully invoked a Lambda function to unlock the Power Plant.
+
+#### Investigation results
+
+| Investigation | Result |
+|---|---|
+| IAM users enumerated | 6 |
+| Starting IAM policy | TempUserPolicy |
+| Permissions boundary | Room9923-LearnerBoundary |
+| Important permission | `sts:AssumeRole` |
+| First IAM role | `PowerPlantAuditRole` |
+| S3 objects discovered | `password.txt`, `ops-access.txt` |
+| Access code | Recovered from the S3 vault |
+| Second IAM role | `PowerPlantOpsRole` |
+| Lambda function | `PowerPlantUnlock` |
+| Lambda runtime | Python 3.14 |
+| First Lambda test | ACCESS DENIED |
+| Second Lambda test | ACCESS GRANTED |
+| Power Plant components | 5 / 5 UNLOCKED |
+| Final flag | `THM{th3_f1n4l_sh0wd0wn}` |
+
+#### Practical workflow
+
+1. Generated the AWS lab environment through TryHackMe Cloud Details.
+2. Logged in to AWS Console and selected the `us-east-1` region.
+3. Opened IAM and enumerated all six IAM users.
+4. Inspected the temporary user's attached `TempUserPolicy`.
+5. Identified the `sts:AssumeRole` permission and the first role, `PowerPlantAuditRole`.
+6. Investigated the role's permissions and trust relationships.
+7. Used Switch Role to assume `PowerPlantAuditRole`.
+8. Enumerated the S3 bucket and identified `password.txt` and `ops-access.txt`.
+9. Retrieved the Power Plant access code and discovered `PowerPlantOpsRole`.
+10. Switched to `PowerPlantOpsRole`.
+11. Located the `PowerPlantUnlock` Lambda function.
+12. Created the `unlock-test` event and invoked the function with an empty JSON object.
+13. Observed the expected `ACCESS DENIED` response.
+14. Updated the event with the recovered access code.
+15. Successfully invoked Lambda and verified that all five Power Plant components were unlocked.
+
+#### Important AWS CLI commands
+
+Check the active AWS identity:
+
+```bash
+aws sts get-caller-identity
+```
+
+Enumerate IAM users:
+
+```bash
+aws iam list-users \
+  --query "length(Users)" \
+  --output text
+```
+
+Inspect attached user policies:
+
+```bash
+aws iam list-attached-user-policies \
+  --user-name <TEMP_USER>
+```
+
+Enumerate roles:
+
+```bash
+aws iam list-roles
+```
+
+List S3 buckets:
+
+```bash
+aws s3 ls --region us-east-1
+```
+
+List bucket objects:
+
+```bash
+aws s3 ls s3://BUCKET_NAME/ \
+  --region us-east-1
+```
+
+Retrieve the vault objects:
+
+```bash
+aws s3 cp s3://BUCKET_NAME/password.txt -
+aws s3 cp s3://BUCKET_NAME/ops-access.txt -
+```
+
+#### Technical concepts practised
+
+- AWS IAM user and policy enumeration.
+- Customer-managed IAM policies.
+- IAM permissions boundaries.
+- STS AssumeRole.
+- IAM trust relationships.
+- Temporary role credentials.
+- AWS Console Switch Role functionality.
+- S3 bucket and object enumeration.
+- CloudShell and AWS CLI.
+- Lambda function invocation and test events.
+- Cloud identity and privilege management.
+
+#### Defensive lessons
+
+- Follow least privilege when assigning IAM permissions.
+- Restrict role assumption to explicitly trusted identities.
+- Audit IAM policies and trust relationships.
+- Avoid storing reusable secrets in plaintext S3 objects.
+- Monitor unusual S3 object access.
+- Restrict Lambda invocation permissions.
+- Validate Lambda event input.
+- Monitor role assumptions and cloud API activity through CloudTrail.
+- Keep audit and operational roles separate.
+
+#### SOC Analyst relevance
+
+Investigate unusual IAM enumeration, suspicious role assumptions, changes to trust policies, unexpected S3 object reads, Lambda invocation activity, and permission-boundary changes.
+
+Correlate CloudTrail records with the effective role session rather than relying only on the original IAM username.
+
+#### Final flag
+
+```text
+THM{th3_f1n4l_sh0wd0wn}
+```
+
+**Video walkthrough:** [Watch Day 23 — IAM Home Alone](https://youtu.be/vOn7yOr_7hQ)
+
+[Read the Day 23 writeup](./day-23/index.md)
+
 ---
 
 ## 🧠 Section 04 — Technical Skills Developed
@@ -953,7 +1092,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
 | Automotive Security | CAN communication, UDS diagnostics, ECU access control and vehicle-network segmentation |
 | Embedded Security | ECU diagnostics, diagnostic authentication and access restrictions |
-| Cloud Security | Azure resources, managed identities, cloud access management, OIDC and federated identity |
+| Cloud Security | AWS IAM, IAM users and roles, STS AssumeRole, trust policies, permission boundaries, S3, Lambda, CloudTrail concepts, Azure resources, managed identities, OIDC and federated identity |
 | DevSecOps | CI/CD security, deployment pipelines, build configuration and credential protection |
 | Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
@@ -980,7 +1119,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Cryptography | OpenSSL, CyberChef, Python |
 | Programming | Python, SQL |
 | Infrastructure | Docker CLI, Redis CLI, AppArmor |
-| Cloud and Identity | Microsoft Azure, OIDC, federated identity concepts |
+| Cloud and Identity | AWS Management Console, AWS IAM, AWS STS, Amazon S3, AWS Lambda, AWS CloudShell, AWS CLI, Microsoft Azure, OIDC, federated identity concepts |
 | Documentation | Markdown, Git, GitHub, GitHub Pages |
 | SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 
@@ -1010,6 +1149,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Day 20 | Network reconnaissance, TCP/UDP service exposure, port knocking and banner analysis |
 | Day 21 | Linux privilege escalation, sudo vulnerability monitoring, SUID auditing and root-level execution |
 | Day 22 | Indirect prompt injection, AI agent activity monitoring, tool misuse and information disclosure |
+| Day 23 | AWS IAM enumeration, role assumption, trust policies, permission boundaries, S3 access, Lambda execution, CloudTrail investigation and cloud privilege escalation |
 | SQ1, SQ3 | Linux enumeration and privilege escalation |
 | SQ2 | File and binary forensics |
 | SQ4 | Windows endpoint and process security |
@@ -1046,8 +1186,8 @@ THM{SC0PE_1S_THE_L1NE}
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–22
-- [ ] Day 23–24
+- [x] Day 11–23
+- [ ] Day 24
 - [ ] Complete all 24 writeups
 
 ### SideQuests
@@ -1077,6 +1217,9 @@ THM{SC0PE_1S_THE_L1NE}
 - [x] Add Day 20 network reconnaissance and port-knocking writeup.
 - [x] Add Day 21 Linux privilege-escalation writeup.
 - [x] Add Day 22 indirect prompt-injection writeup and video walkthrough.
+- [x] Add Day 23 AWS IAM and cloud privilege-escalation writeup.
+- [x] Document Day 23 IAM enumeration, STS role assumption, S3 vault access and Lambda execution.
+- [x] Add Day 23 YouTube video walkthrough and thumbnail.
 - [x] Add SQ8 completion record.
 - [x] Add SQ9 completion record after TryHackMe showed 100% completion.
 - [x] Add SQ9 paid lab assistance information.
@@ -1147,7 +1290,9 @@ Advent-of-Cyber-2026/
 ├── day-22/
 │   └── index.md
 ├── day-23/
-│   └── index.md
+│   ├── index.md
+│   └── assets/
+│       └── day-23-iam-home-alone-thumbnail.png
 ├── day-24/
 │   └── index.md
 │
@@ -1240,14 +1385,14 @@ All testing and security exercises are performed within the intended lab environ
 
 | Achievement | Result |
 |---|---:|
-| Daily Advent challenges | 22 / 24 |
-| Daily challenges remaining | 2 |
-| Daily completion | 91.7% |
+| Daily Advent challenges | 23 / 24 |
+| Daily challenges remaining | 1 |
+| Daily completion | 95.8% |
 | SideQuests | 9 / 9 |
 | SideQuest points | 690 |
 | SideQuest completion | 100% |
 
-**22 daily challenges completed. Just 2 to go.**
+**23 daily challenges completed. Just 1 to go.**
 
 **9 SideQuests completed. 690 points earned.**
 
