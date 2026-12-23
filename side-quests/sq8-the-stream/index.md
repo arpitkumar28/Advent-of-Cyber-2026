@@ -1,171 +1,205 @@
-# 🌊 SQ8 — The Stream | TryHackMe Advent of Cyber 2026
+# 🎄 SQ9 — Dashing Through the CAN-mas | TryHackMe Advent of Cyber 2026
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-SideQuest%208-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-SideQuest%208-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe SQ8" />
-&#x20; \<img src="[https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge](https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge)" alt="Hard difficulty" />
-&#x20; \<img src="[https://img.shields.io/badge/Category-AI%20%26%20Cloud-blue?style=for-the-badge](https://img.shields.io/badge/Category-AI%20%26%20Cloud-blue?style=for-the-badge)" alt="AI and Cloud" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" alt="Completed" />
-&#x20; \<img src="[https://img.shields.io/badge/Flags-5%2F5-brightgreen?style=for-the-badge](https://img.shields.io/badge/Flags-5%2F5-brightgreen?style=for-the-badge)" alt="Five flags completed" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-SideQuest%209-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ9" />
+  <img src="https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge" alt="Insane difficulty" />
+  <img src="https://img.shields.io/badge/Category-Boot2Root-blue?style=for-the-badge" alt="Boot2Root" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed" />
+  <img src="https://img.shields.io/badge/Flags-3%2F3-brightgreen?style=for-the-badge" alt="Three flags completed" />
+</p>
 
-\<p align="center">
-&#x20; \<b>Five objectives. One cloud investigation. A successful climb to the summit.\</b>
-&#x20; \<br />
-&#x20; TryHackMe Advent of Cyber 2026 — Cypher Creek SideQuests
-\</p>
+<p align="center">
+  <b>Three stages. Three flags. One successful journey from a web dashboard to an automotive diagnostic network.</b>
+  <br />
+  TryHackMe Advent of Cyber 2026 — Cypher Creek SideQuests
+</p>
+
+<p align="center">
+  <a href="https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw">TryHackMe Room</a> ·
+  <a href="https://github.com/arpitkumar28">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
+  <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
+</p>
 
 ---
 
 ## 📌 1. Room Information
 
-| Field      | Details                 |
-| ---------- | ----------------------- |
-| Platform   | TryHackMe               |
-| Event      | Advent of Cyber 2026    |
-| Series     | Cypher Creek SideQuests |
-| Room       | SQ8 — The Stream        |
-| Category   | AI & Cloud              |
-| Difficulty | Hard                    |
-| Points     | 90                      |
-| Objectives | 5/5 completed           |
-| Flags      | 5/5 accepted            |
-| Completion | 100%                    |
-| Status     | ✅ Completed             |
+| Field | Details |
+|---|---|
+| Platform | TryHackMe |
+| Event | Advent of Cyber 2026 |
+| Series | Cypher Creek SideQuests |
+| Room | SQ9 — Dashing Through the CAN-mas |
+| Category | Boot2Root |
+| Difficulty | Insane |
+| Points | 120 |
+| Estimated duration | 120 minutes |
+| Tasks | 1/1 completed |
+| Required flags | 3/3 |
+| Room completion | 100% |
+| Final status | ✅ Completed |
 
-**TryHackMe Room:** [SQ8 — The Stream](https://tryhackme.com/room/sq8-the-stream)
+**TryHackMe Room:** [SQ9 — Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
 
 ---
 
 ## 🎯 2. Challenge Overview
 
-The Stream is a cloud-focused cybersecurity challenge set around Cypher Creek and the infrastructure operated by The Stream Works.
+Dashing Through the CAN-mas is an advanced cybersecurity challenge set in the fictional Cypher Creek Mountain Operations environment.
 
-The scenario follows an investigation through connected development, cloud and deployment environments.
+The fleet has gone rogue. Snowcats are veering off-trail, GPS logs have disappeared, and an unfamiliar maintenance gateway has appeared in the environment.
 
-The challenge focuses on understanding how identity, access permissions, cloud resources and development pipelines can affect the security of an interconnected environment.
+The investigation starts with a web-facing operations dashboard and progresses through the fleet registry to an automotive diagnostic gateway.
 
-The objective was to complete all five challenge objectives, investigate the infrastructure and recover the required challenge flags.
+The challenge combines three major security areas:
 
-**Final result: Successfully completed all five objectives.**
+1. **PeakBoard** — web application security.
+2. **Creek Fleet Registry** — HTTP, WAF and backend security.
+3. **CAN Diagnostic Gateway** — automotive and embedded-device security.
+
+The challenge demonstrates how weaknesses across separate systems and trust boundaries can combine into a larger compromise.
+
+**Final result: Successfully completed SQ9 and reached 100% room completion.**
 
 ---
 
 ## 🏆 3. Completion Achievement
 
-I successfully completed SQ8 — The Stream and submitted all five required flags.
+I successfully completed SQ9 — Dashing Through the CAN-mas and reached 100% room completion.
 
-| Achievement          | Result       |
-| -------------------- | ------------ |
-| Challenge objectives | 5/5          |
-| Required flags       | 5/5 accepted |
-| Room completion      | 100%         |
-| Points earned        | 90           |
-| Final status         | ✅ Completed  |
+| Achievement | Result |
+|---|---|
+| Challenge tasks | 1/1 completed |
+| Required flags | 3/3 accepted |
+| Room completion | 100% |
+| Points available | 120 |
+| Final status | ✅ Completed |
 
-This challenge provided practical exposure to cloud security investigation and identity-related security concepts.
+The TryHackMe room dashboard displayed:
+
+**Room completed: 100%**
+
+This challenge provided practical exposure to web application security, HTTP request handling, Linux security boundaries and automotive diagnostic concepts.
 
 ---
 
-## ☁️ 4. Technical Learning Areas
+## 🌐 4. Technical Learning Areas
 
-The challenge strengthened my understanding of the following areas:
+The challenge strengthened my understanding of security across three connected environments.
 
-### Cloud Security
+### PeakBoard — Web Application Security
 
-- Cloud infrastructure investigation.
-- Resource configuration and access management.
-- Understanding cloud deployment environments.
-- Identifying security weaknesses across connected services.
+- PHP application security.
+- Cookie integrity and request handling.
+- HMAC-based message authentication.
+- PHP object serialization and deserialization risks.
+- Application privilege boundaries.
+- Linux service and file-permission security.
+- Web application trust boundaries.
 
-### OIDC and Identity Security
+### Creek Fleet Registry — HTTP and WAF Security
 
-- OpenID Connect fundamentals.
-- Federated identity concepts.
-- Identity trust relationships.
-- Authentication and authorisation boundaries.
+- HTTP request parsing.
+- Content-Type handling.
+- Reverse-proxy security.
+- Backend application request interpretation.
+- Web Application Firewall limitations.
+- Flask and Nginx security boundaries.
+- Database access protection.
 
-### Microsoft Azure Security
+### CAN Diagnostic Gateway — Automotive Security
 
-- Azure resource and subscription concepts.
-- Managed identities.
-- Cloud access management.
-- Understanding permissions and trust relationships.
-
-### CI/CD Security
-
-- Build and deployment pipeline security.
-- Pipeline configuration and security boundaries.
-- Deployment history and configuration review.
-- Risks associated with automated infrastructure workflows.
-
-### Security Investigation
-
-- Evidence-based investigation.
-- Cloud identity analysis.
-- Infrastructure security review.
-- Understanding relationships between connected services.
+- Controller Area Network (CAN).
+- Electronic Control Units (ECUs).
+- Unified Diagnostic Services (UDS).
+- ISO-TP communication.
+- Diagnostic security access.
+- Seed-and-key authentication concepts.
+- ECU memory-access restrictions.
+- Vehicle network segmentation.
 
 ---
 
 ## 🧠 5. Skills Developed
 
-| Domain            | Skills                             |
-| ----------------- | ---------------------------------- |
-| Cloud Security    | Cloud infrastructure investigation |
-| Identity Security | OIDC and federated identity        |
-| Azure             | Resource and access management     |
-| DevSecOps         | CI/CD security concepts            |
-| Security Analysis | Evidence-based investigation       |
-| Access Control    | Identity and permission boundaries |
-| Threat Analysis   | Identifying cloud security risks   |
+| Domain | Skills and concepts |
+|---|---|
+| Web Security | Application investigation, cookie handling and trust boundaries |
+| PHP Security | Serialized objects and deserialization risks |
+| Cryptography | HMAC integrity and cryptographic key management |
+| HTTP Security | Request parsing and Content-Type validation |
+| WAF Security | Reverse-proxy and backend parsing boundaries |
+| Linux Security | Service permissions and privilege separation |
+| Database Security | Access controls and sensitive data protection |
+| Network Security | Routing, segmentation and internal service boundaries |
+| Automotive Security | CAN communication and ECU diagnostics |
+| Embedded Security | UDS diagnostics and diagnostic access control |
+| Security Analysis | Identifying weaknesses across interconnected systems |
+| Reporting | Evidence collection and technical documentation |
 
 ---
 
 ## 🛡️ 6. Defensive Security Takeaways
 
-This challenge reinforced several important cloud security principles.
+This challenge reinforced several important security principles.
 
-1. Apply least-privilege permissions to cloud identities.
-2. Review federated identity trust configurations.
-3. Protect CI/CD pipelines and deployment credentials.
-4. Monitor cloud resource and identity activity.
-5. Audit managed identities and their permissions.
-6. Maintain secure configuration and deployment practices.
-7. Investigate unexpected access relationships across cloud services.
+1. **Avoid unsafe deserialization.** Never deserialize untrusted input into application objects without strict controls. Prefer constrained data formats and validation.
 
-These concepts are valuable for understanding cloud security operations, DevSecOps and SOC investigations.
+2. **Protect cryptographic secrets.** Use high-entropy keys, secure key storage and robust message authentication.
+
+3. **Apply least privilege.** Web-service accounts should only access the files and services required for their work.
+
+4. **Keep request parsing consistent.** WAFs, reverse proxies and backend applications should interpret requests consistently. Reject ambiguous input.
+
+5. **Protect operational databases.** Restrict file access, separate service identities and monitor unexpected database reads.
+
+6. **Segment vehicle networks.** A compromised web application should not automatically provide unrestricted access to safety-relevant vehicle networks.
+
+7. **Secure diagnostic authentication.** Diagnostic authentication mechanisms should resist prediction and replay.
+
+8. **Restrict ECU memory access.** Authorise only the diagnostic services and memory regions required for a maintenance role.
+
+9. **Monitor diagnostic activity.** Review unusual ECU requests, repeated authentication failures and unexpected traffic crossing network zones.
+
+These lessons are valuable for application security, infrastructure defence, embedded security and SOC investigations.
 
 ---
 
 ## 📊 7. Final Completion Summary
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/SQ8-The%20Stream-red?style=for-the-badge](https://img.shields.io/badge/SQ8-The%20Stream-red?style=for-the-badge)" alt="SQ8 The Stream" />   \<img src="[https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge](https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge)" alt="100 percent completion" />   \<img src="[https://img.shields.io/badge/Flags-5%2F5-success?style=for-the-badge](https://img.shields.io/badge/Flags-5%2F5-success?style=for-the-badge)" alt="Five of five flags" />   \<img src="[https://img.shields.io/badge/Points-90-purple?style=for-the-badge](https://img.shields.io/badge/Points-90-purple?style=for-the-badge)" alt="90 points" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQ9-Dashing%20Through%20the%20CAN--mas-red?style=for-the-badge" alt="SQ9 Dashing Through the CAN-mas" />
+  <img src="https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge" alt="100 percent completion" />
+  <img src="https://img.shields.io/badge/Flags-3%2F3-success?style=for-the-badge" alt="Three of three flags" />
+  <img src="https://img.shields.io/badge/Points-120-purple?style=for-the-badge" alt="120 points" />
+</p>
 
-| Objective   | Status      |
-| ----------- | ----------- |
-| Objective 1 | ✅ Completed |
-| Objective 2 | ✅ Completed |
-| Objective 3 | ✅ Completed |
-| Objective 4 | ✅ Completed |
-| Objective 5 | ✅ Completed |
+| Milestone | Status |
+|---|---|
+| PeakBoard stage | ✅ Completed |
+| Creek Fleet Registry stage | ✅ Completed |
+| CAN Diagnostic Gateway stage | ✅ Completed |
+| Required flags | ✅ 3/3 |
+| Room completion | ✅ 100% |
 
-**Final Result: 5/5 Flags · 100% Completion · 90 Points**
+**Final Result: 3/3 Flags · 100% Completion · 120 Points**
 
 ---
 
-## 💼 8. Paid SQ8 Lab Assistance
+## 💼 8. Paid SQ9 Lab Assistance
 
-### Need help with SQ8 — The Stream?
+### Need help with SQ9 — Dashing Through the CAN-mas?
 
-I offer paid individual lab assistance for learners who want guidance understanding the challenge, cloud security concepts and investigation fundamentals.
+I offer paid individual lab assistance for learners who want guidance understanding the challenge, web application security, PHP concepts, WAF behaviour and automotive diagnostic security.
 
-| Detail          | Information                  |
-| --------------- | ---------------------------- |
-| Lab             | SQ8 — The Stream             |
+| **Detail** | **Information** |
+|---|---|
+| Lab | SQ9 — Dashing Through the CAN-mas |
 | Assistance type | Individual learning guidance |
-| Starting price  | ₹99                          |
-| Payment         | Contact for details          |
-| Availability    | Contact me                   |
+| Starting price | ₹99 |
+| Payment | Contact for details |
+| Availability | Contact me |
 
 **Interested in learning support?**
 
@@ -177,30 +211,62 @@ You can contact me to discuss availability and assistance details.
 
 ---
 
-## 🔒 9. Publication and Disclosure Notice
+## 📷 9. Completion Evidence
 
-This public writeup is intended to showcase challenge completion and the skills developed during the investigation.
+The following screenshots can be added to document the completed challenge.
+
+**Suggested repository structure:**
+
+```text
+screenshots/
+├── room-completed.png
+├── peakboard-admin.png
+├── fleet-registry.png
+├── can-diagnostic-gateway.png
+└── accepted-answers.png
+```
+
+Recommended evidence:
+
+- PeakBoard administrative interface.
+- Relevant application investigation results.
+- Fleet registry investigation.
+- CAN gateway diagnostic evidence.
+- TryHackMe accepted-answer confirmation.
+- Final room completion screen.
+
+Use genuine screenshots from your actual TryHackMe lab session.
+
+Avoid publishing passwords, session cookies, tokens, private keys or other sensitive lab information.
+
+---
+
+## 🔒 10. Publication and Disclosure Notice
+
+This public write-up showcases the completed challenge and the technical areas explored.
 
 The following information is intentionally not published:
 
 - Actual challenge flag values.
-- Credentials, tokens or secrets.
-- Terminal commands and sensitive outputs.
-- Answer screenshots.
-- Step-by-step solving methodology.
-- Detailed exploitation instructions.
+- Credentials and passwords.
+- Session cookies and private tokens.
+- Private signing material.
+- Sensitive terminal output.
+- Detailed exploitation commands.
+- Answer screenshots containing sensitive information.
+- Step-by-step exploitation instructions.
 
-This keeps the public documentation focused on learning outcomes and achievement rather than disclosing challenge answers.
+The purpose of this documentation is to demonstrate technical learning, challenge completion and defensive security knowledge.
 
 ---
 
-## 🔗 10. References
+## 🔗 11. References
 
-- [TryHackMe — SQ8: The Stream](https://tryhackme.com/room/sq8-the-stream)
-- [TryHackMe](https://tryhackme.com/)
-- [Microsoft Learn — Azure Security](https://learn.microsoft.com/en-us/azure/security/)
-- [OpenID Foundation](https://openid.net/)
+- [TryHackMe — SQ9: Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
+- [TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
+- [External SQ9 Technical Reference](https://rewantth.dev/blog/aoc-2026-side-quest-9/)
 - [OWASP](https://owasp.org/)
+- [Linux Documentation](https://www.kernel.org/doc/)
 
 ---
 
@@ -208,10 +274,18 @@ This keeps the public documentation focused on learning outcomes and achievement
 
 This documentation describes an educational cybersecurity challenge completed in the authorised TryHackMe lab environment.
 
-All practice and security testing are intended for authorised environments and educational purposes.
+All practice and security testing are intended for authorised environments and educational purposes. Automotive diagnostic concepts should be explored only in simulations or systems for which explicit permission has been granted.
 
 ---
 
-\<p align="center">   \<b>🌊 SQ8 — THE STREAM: SUCCESSFULLY COMPLETED!\</b>   \<br />   5/5 Objectives · 100% Completion · 90 Points   \<br />\<br />   Learn by building. Understand by investigating. Improve by securing. 🔐 \</p>
+<p align="center">
+  <b>🎄 SQ9 — DASHING THROUGH THE CAN-MAS: SUCCESSFULLY COMPLETED!</b>
+  <br />
+  3/3 Flags · 100% Completion · 120 Points
+  <br /><br />
+  Investigate carefully. Understand every boundary. Improve by securing. 🔐
+</p>
 
-\<p align="center">   #TryHackMe #AdventOfCyber2026 #TheStream #CloudSecurity #AzureSecurity #OIDC #CICDSecurity #CyberSecurity #EthicalHacking \</p>
+<p align="center">
+  #TryHackMe #AdventOfCyber2026 #DashingThroughTheCANmas #AutomotiveSecurity #CANBus #UDS #CyberSecurity #EthicalHacking #BlueTeam #SOCAnalyst
+</p>
