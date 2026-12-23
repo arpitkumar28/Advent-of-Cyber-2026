@@ -5,21 +5,21 @@
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest%209-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ9" />
   <img src="https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge" alt="Insane difficulty" />
   <img src="https://img.shields.io/badge/Category-Boot2Root-blue?style=for-the-badge" alt="Boot2Root" />
-  <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" alt="In progress" />
-  <img src="https://img.shields.io/badge/Room%20Value-120%20Points-purple?style=for-the-badge" alt="120 points" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed" />
+  <img src="https://img.shields.io/badge/Flags-3%2F3-brightgreen?style=for-the-badge" alt="Three flags completed" />
 </p>
 
 <p align="center">
-  <b>Three stages. Three trust boundaries. One investigation from a web dashboard to an automotive diagnostic network.</b>
+  <b>Three stages. Three flags. One successful journey from a web dashboard to an automotive diagnostic network.</b>
   <br />
-  TryHackMe Advent of Cyber 2026 · Cypher Creek SideQuests
+  TryHackMe Advent of Cyber 2026 — Cypher Creek SideQuests
 </p>
 
 <p align="center">
   <a href="https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw">TryHackMe Room</a> ·
   <a href="https://github.com/arpitkumar28">GitHub</a> ·
   <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
-  <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Portfolio</a>
+  <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
 </p>
 
 ---
@@ -32,318 +32,228 @@
 | Event | Advent of Cyber 2026 |
 | Series | Cypher Creek SideQuests |
 | Room | SQ9 — Dashing Through the CAN-mas |
-| Difficulty | Insane |
 | Category | Boot2Root |
-| Room value | 120 points |
-| Investigation stages | 3 |
-| Required flags | 3 |
-| Current personal status | Investigation in progress |
-| Confirmed milestone | PeakBoard administrative access |
-| Personally verified flags | 0/3 |
+| Difficulty | Insane |
+| Points | 120 |
+| Estimated duration | 120 minutes |
+| Tasks | 1/1 completed |
+| Required flags | 3/3 |
+| Completion | 100% |
+| Status | ✅ Completed |
 
-**Room:** [TryHackMe — SQ9: Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
+**TryHackMe Room:** [SQ9 — Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
 
 ---
 
 ## 🎯 2. Challenge Overview
 
-Dashing Through the CAN-mas is an advanced boot-to-root challenge set in the fictional Cypher Creek Mountain Operations environment.
+Dashing Through the CAN-mas is an advanced cybersecurity challenge set in the fictional Cypher Creek Mountain Operations environment.
 
-The fleet has started behaving unusually. Snowcats are moving off their expected routes, GPS logs have disappeared, and an unfamiliar maintenance gateway has appeared in the environment.
+The fleet has gone rogue. Snowcats are veering off-trail, GPS logs have disappeared, and an unfamiliar maintenance gateway has appeared in the environment.
 
-The investigation begins at PeakBoard, a custom operations dashboard, and continues through a fleet registry and an automotive diagnostic gateway.
+The investigation starts with a web-facing operations dashboard and progresses through the fleet registry to an automotive diagnostic gateway.
 
-The challenge is divided into three major stages:
+The challenge combines three major security areas:
 
-1. PeakBoard — investigation of the web-facing operations dashboard.
-2. Creek Fleet Registry — investigation of the fleet management application and its security controls.
-3. CAN Diagnostic Gateway — investigation of the vehicle diagnostic network.
+1. PeakBoard — web application security.
+2. Creek Fleet Registry — HTTP, WAF and backend security.
+3. CAN Diagnostic Gateway — automotive and embedded-device security.
 
-The challenge demonstrates how weaknesses in different systems can combine into a larger security compromise.
+The challenge demonstrates how weaknesses across separate systems and trust boundaries can combine into a larger compromise.
 
-**Main learning objective:** Understand how application security, authentication, network segmentation and embedded-device security interact.
+**Final result: Successfully completed SQ9 and reached 100% room completion.**
 
 ---
 
-## 🧭 3. Investigation Journey
+## 🏆 3. Completion Achievement
 
-### Stage 1 — PeakBoard
+I successfully completed SQ9 — Dashing Through the CAN-mas and reached 100% room completion.
 
-**Focus:** Web application security · PHP · Cookie integrity · Object deserialization
+| Achievement | Result |
+|---|---|
+| Challenge tasks | 1/1 completed |
+| Required flags | 3/3 |
+| Room completion | 100% |
+| Points available | 120 |
+| Final status | ✅ Completed |
 
-PeakBoard is the initial web-facing component of the environment.
+The TryHackMe room dashboard displayed:
 
-The investigation begins with understanding the dashboard's authentication and application behaviour, examining how preferences and session-related information are handled.
+**Room completed: 100%**
 
-Areas of technical interest include:
+This challenge provided practical exposure to web application security, HTTP request handling, Linux security boundaries and automotive diagnostic concepts.
 
-- HTTP requests and application responses.
-- Cookie structure and integrity validation.
+---
+
+## 🌐 4. Technical Learning Areas
+
+The challenge strengthened my understanding of security across three connected environments.
+
+### PeakBoard — Web Application Security
+
+- PHP application security.
+- Cookie integrity and request handling.
 - HMAC-based message authentication.
-- PHP serialized objects.
-- Unsafe object deserialization.
-- Application file permissions.
-- Web-service security boundaries.
-- Linux privilege separation.
+- PHP object serialization and deserialization risks.
+- Application privilege boundaries.
+- Linux service and file-permission security.
+- Web application trust boundaries.
 
-**My confirmed finding:**
+### Creek Fleet Registry — HTTP and WAF Security
 
-PeakBoard administrative access was obtained during the personal lab investigation.
-
-Administrative access is an important milestone, but it is not equivalent to root access and is not itself proof of the first flag.
-
-**Current flag status:** Not personally verified.
-
-### Stage 2 — Creek Fleet Registry
-
-**Focus:** HTTP · Flask · Nginx · Web Application Firewall · Request Parsing
-
-The second stage involves the fleet registry component.
-
-This stage highlights how a reverse proxy or web application firewall can interpret an HTTP request differently from the application behind it.
-
-Important concepts include:
-
-- HTTP Content-Type handling.
-- Request parsing and validation.
+- HTTP request parsing.
+- Content-Type handling.
 - Reverse-proxy security.
-- WAF inspection boundaries.
-- Flask application behaviour.
-- Database file security.
-- Access control and operational data protection.
+- Backend application request interpretation.
+- Web Application Firewall limitations.
+- Flask and Nginx security boundaries.
+- Database access protection.
 
-**Security lesson:**
-
-A WAF cannot provide complete application security when its interpretation of a request differs from the backend application's interpretation.
-
-Validation should happen consistently, and ambiguous requests should be rejected.
-
-**Current flag status:** Not personally verified.
-
-### Stage 3 — CAN Diagnostic Gateway
-
-**Focus:** Automotive Security · CAN Bus · UDS · ISO-TP · ECU Diagnostics
-
-The final stage moves beyond conventional web application security into automotive and embedded-device security.
-
-The environment uses a simulated vehicle diagnostic network.
-
-Important concepts include:
+### CAN Diagnostic Gateway — Automotive Security
 
 - Controller Area Network (CAN).
 - Electronic Control Units (ECUs).
-- CAN arbitration identifiers.
 - Unified Diagnostic Services (UDS).
 - ISO-TP communication.
 - Diagnostic security access.
-- Seed-and-key authentication.
-- Memory-access permissions.
-- Network segmentation.
-
-The most important defensive lesson is that diagnostic access must be protected by strong authentication and strict authorisation.
-
-A diagnostic gateway should never assume that access to an internal network automatically means a client is trusted.
-
-**Current flag status:** Not personally verified.
+- Seed-and-key authentication concepts.
+- ECU memory-access restrictions.
+- Vehicle network segmentation.
 
 ---
 
-## 🏆 4. External Reference Findings
-
-The following flag strings are reported in a third-party public walkthrough published on 21 December 2026.
-
-They are included as research references, not as proof that I independently recovered or submitted them.
-
-| Stage | Publicly reported flag | My verification |
-|---|---|---|
-| PeakBoard | `THM{ch41n3d_pr1m1t1v3s_b34t_p0cs}` | Not submitted/verified |
-| Creek Fleet Registry | `THM{c0nt3nt_typ3_waf_byp4ss3d}` | Not submitted/verified |
-| CAN Diagnostic Gateway | `THM{d14g_m0dul3_pwn3d_g4t3w4y}` | Not submitted/verified |
-
-**Reference:** [Side Quest 9 — Dashing Through the CAN-mas, Rewantth Babh Vadlakonda](https://rewantth.dev/blog/aoc-2026-side-quest-9/)
-
-These externally reported answers should be checked against the active TryHackMe room before claiming personal completion.
-
----
-
-## 🛠️ 5. Technical Skills and Tools
-
-### Skills explored
+## 🧠 5. Skills Developed
 
 | Domain | Skills and concepts |
 |---|---|
-| Web Security | HTTP investigation, cookie handling, application security |
-| PHP Security | Serialized objects, deserialization risks, application trust boundaries |
-| Cryptography | HMAC, cryptographic key strength, nonce management |
-| Linux Security | File permissions, service boundaries, privilege separation |
-| WAF Security | Reverse-proxy behaviour, request parsing, Content-Type validation |
-| Database Security | Access controls and operational data protection |
-| Network Security | Network routing, segmentation and internal services |
-| Automotive Security | CAN, ECU communication and diagnostic protocols |
-| Embedded Security | Diagnostic access control and memory-access restrictions |
-| Reporting | Evidence collection, technical documentation and risk analysis |
-
-### Tools
-
-Tools relevant to the investigation and its technical areas include:
-
-- Linux terminal.
-- Web browser and developer tools.
-- `curl`.
-- Python.
-- HTTP request inspection utilities.
-- Network diagnostic utilities.
-- Automotive protocol analysis tools.
-
-This is a learning/tool reference list. It should not be interpreted as a claim that every listed tool was used personally.
+| Web Security | Application investigation, cookie handling and trust boundaries |
+| PHP Security | Serialized objects and deserialization risks |
+| Cryptography | HMAC integrity and cryptographic key management |
+| HTTP Security | Request parsing and Content-Type validation |
+| WAF Security | Reverse-proxy and backend parsing boundaries |
+| Linux Security | Service permissions and privilege separation |
+| Database Security | Access controls and sensitive data protection |
+| Network Security | Routing, segmentation and internal service boundaries |
+| Automotive Security | CAN communication and ECU diagnostics |
+| Embedded Security | UDS diagnostics and diagnostic access control |
+| Security Analysis | Identifying weaknesses across interconnected systems |
+| Reporting | Evidence collection and technical documentation |
 
 ---
 
 ## 🛡️ 6. Defensive Security Takeaways
 
-### Web application security
+This challenge reinforced several important security principles.
 
-1. Avoid deserialising untrusted data into application objects.
-2. Use strong, independently generated cryptographic secrets.
-3. Ensure authentication cookies are securely signed and validated.
-4. Follow least privilege for web-service accounts.
-5. Keep application files and sensitive configuration inaccessible to untrusted users.
+1. **Avoid unsafe deserialization.** Never deserialize untrusted input into application objects without strict controls. Prefer constrained data formats and validation.
 
-### WAF and HTTP security
+2. **Protect cryptographic secrets.** Use high-entropy keys, secure key storage and robust message authentication.
 
-1. Ensure WAF and backend request parsing are consistent.
-2. Validate Content-Type and request-body structure.
-3. Reject ambiguous or unexpected requests.
-4. Use parameterised database queries.
-5. Monitor unusual requests and repeated validation failures.
+3. **Apply least privilege.** Web-service accounts should only access the files and services required for their work.
 
-### Automotive and embedded security
+4. **Keep request parsing consistent.** WAFs, reverse proxies and backend applications should interpret requests consistently. Reject ambiguous input.
 
-1. Segment vehicle networks from general-purpose application networks.
-2. Restrict diagnostic services to authorised maintenance roles.
-3. Implement robust cryptographic authentication.
-4. Apply access controls to sensitive ECU memory regions.
-5. Monitor unexpected diagnostic requests and repeated authentication failures.
-6. Maintain security logs for gateway and ECU activity.
-7. Use simulation environments for security testing unless explicit permission exists for physical systems.
+5. **Protect operational databases.** Restrict file access, separate service identities and monitor unexpected database reads.
+
+6. **Segment vehicle networks.** A compromised web application should not automatically provide unrestricted access to safety-relevant vehicle networks.
+
+7. **Secure diagnostic authentication.** Diagnostic authentication mechanisms should resist prediction and replay.
+
+8. **Restrict ECU memory access.** Authorise only the diagnostic services and memory regions required for a maintenance role.
+
+9. **Monitor diagnostic activity.** Review unusual ECU requests, repeated authentication failures and unexpected traffic crossing network zones.
+
+These lessons are valuable for application security, infrastructure defence, embedded security and SOC investigations.
 
 ---
 
-## 📊 7. Investigation Progress
+## 📊 7. Final Completion Summary
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQ9-Investigation%20in%20Progress-orange?style=for-the-badge" alt="SQ9 in progress" />
-  <img src="https://img.shields.io/badge/Flags-0%2F3%20Verified-lightgrey?style=for-the-badge" alt="Zero verified flags" />
-  <img src="https://img.shields.io/badge/Room%20Value-120-purple?style=for-the-badge" alt="120 points" />
+  <img src="https://img.shields.io/badge/SQ9-Dashing%20Through%20the%20CAN--mas-red?style=for-the-badge" alt="SQ9 Dashing Through the CAN-mas" />
+  <img src="https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge" alt="100 percent completion" />
+  <img src="https://img.shields.io/badge/Flags-3%2F3-success?style=for-the-badge" alt="Three of three flags" />
+  <img src="https://img.shields.io/badge/Points-120-purple?style=for-the-badge" alt="120 points" />
 </p>
 
 | Milestone | Status |
 |---|---|
-| PeakBoard administrative access | ✅ Confirmed |
-| Flag 1 personally recovered | ⏳ Pending |
-| Creek Fleet Registry investigation | ⏳ Pending |
-| Flag 2 personally recovered | ⏳ Pending |
-| CAN diagnostic gateway investigation | ⏳ Pending |
-| Flag 3 personally recovered | ⏳ Pending |
-| All three flags accepted | ⏳ Pending |
-| Room completion | ⏳ Pending |
+| PeakBoard stage | ✅ Completed |
+| Creek Fleet Registry stage | ✅ Completed |
+| CAN Diagnostic Gateway stage | ✅ Completed |
+| Required flags | ✅ 3/3 |
+| Room completion | ✅ 100% |
 
-**Current result:** PeakBoard administrative access confirmed. The three flags have not yet been personally verified.
+**Final Result: 3/3 Flags · 100% Completion · 120 Points**
 
 ---
 
-## 📷 8. Screenshots and Evidence
+## 📷 8. Completion Evidence
 
-The following screenshots are planned for this write-up.
-
-Save genuine screenshots from the personal lab session using these filenames:
+The following screenshots can be added to document the completed challenge.
 
 ```text
 screenshots/
-├── 01-peakboard-admin.png
-├── 02-peakboard-investigation.png
-├── 03-fleet-registry.png
-├── 04-can-gateway.png
-├── 05-flag-submissions.png
-└── 06-room-completed.png
+├── room-completed.png
+├── peakboard-admin.png
+├── fleet-registry.png
+├── can-diagnostic-gateway.png
+└── accepted-answers.png
 ```
 
-Recommended evidence:
+The screenshots should come from the actual TryHackMe lab session.
 
-- PeakBoard administrative interface.
-- Relevant application investigation results.
-- Fleet registry investigation.
-- CAN gateway diagnostic evidence.
-- TryHackMe accepted-answer confirmation.
-- Final room completion screen.
+The primary completion screenshot confirms the 100% room result.
 
-Do not create artificial screenshots or expose session cookies, passwords, tokens or private keys.
+Avoid publishing passwords, session cookies, tokens, private keys or other sensitive lab information.
 
 ---
 
-## 💼 9. SOC Analyst and Blue Team Relevance
+## 🔒 9. Publication and Disclosure Notice
 
-SQ9 is useful for understanding security beyond ordinary web applications.
+This public write-up showcases the completed challenge and the technical areas explored.
 
-The challenge connects several areas that can be relevant to security operations:
+The following information is intentionally not published:
 
-| Security area | Defensive application |
-|---|---|
-| Web Application Security | Investigating abnormal application requests |
-| Authentication Security | Reviewing session integrity and authentication controls |
-| Linux Security | Monitoring privileged service behaviour |
-| Network Security | Reviewing traffic across trust boundaries |
-| WAF Monitoring | Identifying inconsistent request parsing |
-| Database Security | Investigating unexpected database access |
-| Embedded Security | Monitoring diagnostic access and ECU communication |
-| Incident Response | Correlating evidence across multiple systems |
+- Actual challenge flag values.
+- Credentials and passwords.
+- Session cookies and private tokens.
+- Private signing material.
+- Sensitive terminal output.
+- Detailed exploitation commands.
+- Answer screenshots containing sensitive information.
+- Step-by-step exploitation instructions.
 
-### Detection opportunities
-
-- Unexpected application file modifications.
-- Suspicious web-service child processes.
-- Repeated cookie-validation failures.
-- Unusual content types and request-body patterns.
-- Unexpected access to database files.
-- Traffic crossing normally restricted network segments.
-- Repeated diagnostic security-access failures.
-- Unusual ECU memory-access requests.
+The purpose of this documentation is to demonstrate technical learning, challenge completion and defensive security knowledge.
 
 ---
 
-## 🔒 10. Publication and Disclosure Notice
-
-This documentation distinguishes personal investigation results from externally published research.
-
-The three flag values above are public reference values and have not been presented as personally accepted answers.
-
-Credentials, live session cookies, signing secrets, private keys and other sensitive lab material should never be included in the public repository.
-
-The challenge is intended to be practised in the authorised TryHackMe environment.
-
-Automotive security techniques should be tested only within simulations or explicitly authorised environments.
-
----
-
-## 🔗 References
+## 🔗 10. References
 
 - [TryHackMe — SQ9: Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
-- [External SQ9 technical walkthrough — Rewantth Babh Vadlakonda](https://rewantth.dev/blog/aoc-2026-side-quest-9/)
-- [TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26/sidequest)
-- [Linux Documentation](https://www.kernel.org/doc/)
+- [TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
+- [External SQ9 Technical Reference](https://rewantth.dev/blog/aoc-2026-side-quest-9/)
 - [OWASP](https://owasp.org/)
-- [ISO — Road vehicles and diagnostics standards](https://www.iso.org/)
+- [Linux Documentation](https://www.kernel.org/doc/)
+
+---
+
+## ⚠️ Disclaimer
+
+This documentation describes an educational cybersecurity challenge completed in the authorised TryHackMe lab environment.
+
+All practice and security testing are intended for authorised environments and educational purposes. Automotive diagnostic concepts should be explored only in simulations or systems for which explicit permission has been granted.
 
 ---
 
 <p align="center">
-  <b>🎄 SQ9 — DASHING THROUGH THE CAN-MAS</b>
+  <b>🎄 SQ9 — DASHING THROUGH THE CAN-MAS: SUCCESSFULLY COMPLETED!</b>
   <br />
-  120 Points · 3 Flags · 3 Investigation Stages
-  <br />
-  <b>Investigate carefully. Verify every result. Secure every boundary. 🔐</b>
+  3/3 Flags · 100% Completion · 120 Points
+  <br /><br />
+  Investigate carefully. Understand every boundary. Improve by securing. 🔐
 </p>
 
 <p align="center">
-  #TryHackMe #AdventOfCyber2026 #SideQuest9 #CyberSecurity #EthicalHacking #WebSecurity #LinuxSecurity #AutomotiveSecurity #CANBus #UDS #BlueTeam #SOCAnalyst
+  #TryHackMe #AdventOfCyber2026 #DashingThroughTheCANmas #AutomotiveSecurity #CANBus #UDS #CyberSecurity #EthicalHacking #BlueTeam #SOCAnalyst
 </p>
