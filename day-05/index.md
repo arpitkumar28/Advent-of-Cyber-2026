@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 05: Open House"
-description: "OSINT walkthrough covering website enumeration, PDF metadata, username investigation and phishing awareness."
+title: "TryHackMe Day 05: Open House | OSINT and PDF Investigation"
+description: "Use website enumeration, OSINT and PDF metadata analysis to trace an identity and understand how exposed information supports phishing investigations."
 permalink: /day-05/
 tags:
   - "TryHackMe"
@@ -281,13 +281,13 @@ An attacker could use this information to create a convincing phishing email tar
 ### Important Commands
 
 ```bash
-# Inspect the website's robots.txt file
+## Inspect the website's robots.txt file
 curl http://10.146.133.198/robots.txt
 
-# Extract PDF metadata
+## Extract PDF metadata
 exiftool ~/Downloads/WarevilleGazetteAnnualReport2025.pdf
 
-# Search a downloaded text file for a username
+## Search a downloaded text file for a username
 grep -in "jfrostwood" filename
 ```
 
@@ -319,3 +319,9 @@ grep -in "jfrostwood" filename
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Open House.*
 
 #TryHackMe #AdventOfCyber2026 #OSINT #CyberSecurity #Phishing #InformationSecurity
+
+---
+
+## Related write-ups
+
+[Day 04 write-up](../day-04/) · [Advent of Cyber homepage](../) · [Day 06 write-up](../day-06/)

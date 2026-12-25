@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 18: Homemade | Living Off the Land Attacks"
-description: "Complete Day 18 walkthrough covering ClickFix phishing, encoded PowerShell, Sysmon investigation, certutil download abuse, and scheduled-task persistence."
+title: "TryHackMe Day 18: Detecting Living-Off-the-Land Attacks"
+description: "Investigate ClickFix phishing, encoded PowerShell, certutil downloads and Sysmon events to identify living-off-the-land persistence and detect it."
 permalink: /day-18/
 tags:
   - TryHackMe
@@ -780,3 +780,9 @@ All techniques are documented for cybersecurity education, defensive analysis, a
 <p align="center">
   #TryHackMe #AdventOfCyber2026 #Homemade #LivingOffTheLand #LOTL #LOLBAS #ClickFix #PowerShell #Sysmon #WindowsSecurity #SOCAnalyst #BlueTeam #IncidentResponse #CyberSecurity
 </p>
+
+---
+
+## Related write-ups
+
+[Day 17 write-up](../day-17/) · [Advent of Cyber homepage](../) · [Day 19 write-up](../day-19/)

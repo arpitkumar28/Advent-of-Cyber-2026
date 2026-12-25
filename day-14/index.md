@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 14: The Pickpocket"
-description: "Info-stealer awareness covering browser credential theft, password managers, MFA and safe software downloads."
+title: "TryHackMe Day 14: Info-Stealer and Password-Security Awareness"
+description: "Understand how info-stealer malware targets browser credentials and compare browser storage with password managers and multi-factor authentication."
 permalink: /day-14/
 tags:
   - "TryHackMe"
@@ -210,3 +210,9 @@ My takeaway: The easiest password for an attacker to steal may be the one a user
 Personal learning notes from TryHackMe Advent of Cyber 2026 — The Pickpocket.
 
 #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #MalwareAwareness #InfoStealer #PasswordSecurity #MFA #BlueTeam
+
+---
+
+## Related write-ups
+
+[Day 13 write-up](../day-13/) · [Advent of Cyber homepage](../) · [Day 15 write-up](../day-15/)

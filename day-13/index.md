@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 13: Neighbourhood Watch"
-description: "SOC fundamentals covering SIEM, log collection, alert triage, incident investigation and analyst hand-offs."
+title: "TryHackMe Day 13: SOC Triage and SIEM Log Investigation"
+description: "Follow a SOC investigation using SIEM searches, log correlation and alert triage to turn security events into defensible incident findings effectively."
 permalink: /day-13/
 tags:
   - "TryHackMe"
@@ -452,3 +452,8 @@ THM{EV1DENCE_B4_CL41MS}
 
 #TryHackMe #AdventOfCyber2026 #SOCAnalyst #SIEM #BlueTeam #CyberSecurity #InfoSec #SecurityOperations
 
+---
+
+## Related write-ups
+
+[Day 12 write-up](../day-12/) · [Advent of Cyber homepage](../) · [Day 14 write-up](../day-14/)

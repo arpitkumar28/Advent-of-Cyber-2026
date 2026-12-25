@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 21: Top of the Stairs | Linux Privilege Escalation"
-description: "Day 21 walkthrough covering Linux privilege escalation, SUID, sudo enumeration, CVE-2025-32463, chroot, root verification, and defensive mitigations."
+title: "TryHackMe Day 21: Linux Privilege Escalation and CVE-2025-32463"
+description: "Enumerate SUID and sudo configurations, then study a chroot-based privilege-escalation vulnerability in an authorised TryHackMe lab and its defences."
 permalink: /day-21/
 tags:
 - TryHackMe
@@ -411,32 +411,32 @@ THM{Priv_escing_to_the_grid}
 ## 🧰 8. Commands Used
 
 ```bash
-# Connect to the target machine
+### Connect to the target machine
 ssh bandit-hunter@MACHINE_IP
 
-# Confirm the current account and groups
+### Confirm the current account and groups
 id
 
-# Check the installed sudo version
+### Check the installed sudo version
 sudo --version
 
-# Check the account's sudo permissions
+### Check the account's sudo permissions
 sudo -l
 
-# Inspect the supplied lab files
+### Inspect the supplied lab files
 cd ~
 ls -la
 nano library.c
 nano exploit.sh
 
-# Run the supplied exploit in the authorised lab
+### Run the supplied exploit in the authorised lab
 ./exploit.sh
 
-# Verify root identity
+### Verify root identity
 id
 whoami
 
-# Read the final flag
+### Read the final flag
 cat /root/flag.txt
 ```
 
@@ -552,3 +552,9 @@ This writeup documents an educational exercise performed in the authorised TryHa
 <p align="center">
   <b>Keep learning. Keep investigating. Keep securing. 🔐</b>
 </p>
+
+---
+
+## Related write-ups
+
+[Day 20 write-up](../day-20/) · [Advent of Cyber homepage](../) · [Day 22 write-up](../day-22/)

@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 06: hLLM Alone"
-description: "Large language model fundamentals, AI hallucinations and AI-assisted phishing analysis in a cybersecurity lab."
+title: "TryHackMe Day 06: hLLM Alone | LLM Security Fundamentals"
+description: "Explore language-model behaviour, token prediction and prompt manipulation while learning how practical LLM security weaknesses can be identified."
 permalink: /day-06/
 tags:
   - "TryHackMe"
@@ -455,3 +455,9 @@ In cybersecurity, blindly trusting AI-generated information can result in incorr
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — hLLM Alone.*
 
 #TryHackMe #AdventOfCyber2026 #LLM #ArtificialIntelligence #CyberSecurity #PhishingAnalysis #AISecurity #InfoSec
+
+---
+
+## Related write-ups
+
+[Day 05 write-up](../day-05/) · [Advent of Cyber homepage](../) · [Day 07 write-up](../day-07/)

@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 04: /home Alone"
-description: "Linux command-line walkthrough covering filesystem navigation, system information, services and Bash scripts."
+title: "TryHackMe Day 04: Linux CLI Security and File System Investigation"
+description: "Practise Linux command-line investigation, filesystem navigation and Bash techniques to locate evidence and answer the Advent of Cyber challenge."
 permalink: /day-04/
 tags:
   - "TryHackMe"
@@ -313,3 +313,9 @@ THM{m3rry_chr1stm4s_mcsk1dy}
 *These are my personal learning notes from the TryHackMe Advent of Cyber 2026 room.*
 
 #TryHackMe #AdventOfCyber2026 #Linux #CyberSecurity #LinuxCLI
+
+---
+
+## Related write-ups
+
+[Day 03 write-up](../day-03/) · [Advent of Cyber homepage](../) · [Day 05 write-up](../day-05/)

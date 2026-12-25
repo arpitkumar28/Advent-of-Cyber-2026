@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ7: Peak 404: Summit Not Found | Advent of Cyber 2026"
-description: "Seven-flag walkthrough covering web security, cryptography, Linux, binary exploitation and privilege escalation."
+title: "TryHackMe SQ7: Peak 404 | Multi-Path Boot-to-Root Challenge"
+description: "Follow red and blue attack paths through web, cryptographic and Linux challenges to capture seven flags and understand the complete summit beacon compromise."
 permalink: /side-quests/sq7-peak-404/
 tags:
   - "TryHackMe"
@@ -97,7 +97,7 @@ Replace `MACHINE_IP` with the dynamically assigned address from your active lab 
 
 ---
 
-# 🔍 3. Initial Reconnaissance
+## 🔍 3. Initial Reconnaissance
 
 The first stage was identifying the available services and understanding the application's structure.
 
@@ -143,7 +143,7 @@ It required investigation of separate but interconnected RED and BLUE components
 
 ---
 
-# 🗺️ 4. Challenge Architecture
+## 🗺️ 4. Challenge Architecture
 
 The challenge was divided into four major phases.
 
@@ -158,7 +158,7 @@ The progression involved multiple vulnerabilities across application logic, cryp
 
 ---
 
-# 🔴 5. RED Path — Base Permit
+## 🔴 5. RED Path — Base Permit
 
 **Vulnerability: Unicode Homoglyph and Inconsistent Identity Canonicalisation**
 
@@ -209,7 +209,7 @@ THM{peak404_base_red_9de94c726419}
 
 ---
 
-# 🔵 6. BLUE Path — Base Permit
+## 🔵 6. BLUE Path — Base Permit
 
 **Vulnerability: MD5 Length Extension Attack**
 
@@ -270,7 +270,7 @@ THM{peak404_base_blue_c1d196d682ce}
 
 ---
 
-# 🔴 7. RED Path — Camp Red
+## 🔴 7. RED Path — Camp Red
 
 **Vulnerability: Blind SQL Injection**
 
@@ -320,7 +320,7 @@ THM{peak404_camp_red_6cdb09b25060}
 
 ---
 
-# 🔵 8. BLUE Path — Camp Blue
+## 🔵 8. BLUE Path — Camp Blue
 
 **Vulnerability: Integer Truncation and Heap Memory Disclosure**
 
@@ -380,7 +380,7 @@ THM{peak404_camp_blue_3485b9722120}
 
 ---
 
-# 🔴 9. RED Path — High Camp
+## 🔴 9. RED Path — High Camp
 
 **Vulnerability: Signed Configuration Include and Symlink Abuse**
 
@@ -434,7 +434,7 @@ THM{peak404_red_rope_engineer_cb5df9b32072}
 
 ---
 
-# 🔵 10. BLUE Path — High Camp
+## 🔵 10. BLUE Path — High Camp
 
 **Vulnerability: PID Reuse and Race Condition**
 
@@ -495,7 +495,7 @@ THM{peak404_blue_rope_engineer_e30359c97d46}
 
 ---
 
-# 🏔️ 11. Summit — Aurora Beacon Release
+## 🏔️ 11. Summit — Aurora Beacon Release
 
 **Vulnerability: Use-After-Free (UAF)**
 
@@ -558,7 +558,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-# 🚩 12. All Seven Accepted Flags
+## 🚩 12. All Seven Accepted Flags
 
 All seven flags were successfully submitted and accepted by TryHackMe.
 
@@ -591,7 +591,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-# 🔗 13. Complete Attack-Path Overview
+## 🔗 13. Complete Attack-Path Overview
 
 ```text
                        PEAK 404
@@ -628,7 +628,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 
 ---
 
-# 🛡️ 14. SOC Analyst / Blue Team Perspective
+## 🛡️ 14. SOC Analyst / Blue Team Perspective
 
 Peak 404 demonstrates how multiple weaknesses across different services can be chained into a larger compromise.
 
@@ -682,7 +682,7 @@ When investigating an incident involving these weakness categories:
 
 ---
 
-# 🧠 15. Technical Skills Practised
+## 🧠 15. Technical Skills Practised
 
 | Domain                  | Concepts Learned                                  |
 | ----------------------- | ------------------------------------------------- |
@@ -699,7 +699,7 @@ When investigating an incident involving these weakness categories:
 
 ---
 
-# 📚 16. Key Takeaways
+## 📚 16. Key Takeaways
 
 The biggest lesson from Peak 404 was understanding how several independent weaknesses can combine into a complete compromise.
 
@@ -720,7 +720,7 @@ This challenge strengthened my understanding of practical penetration testing, v
 
 ---
 
-# ✅ 17. Completion Summary
+## ✅ 17. Completion Summary
 
 <p align="center">   <img src="https://img.shields.io/badge/SQ7-Peak%20404-red?style=for-the-badge" alt="SQ7 Peak 404" />   <img src="https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge" alt="100 percent" />   <img src="https://img.shields.io/badge/Flags-7%2F7-success?style=for-the-badge" alt="7 of 7 flags" />   <img src="https://img.shields.io/badge/Points-90-purple?style=for-the-badge" alt="90 points" /> </p>
 
@@ -741,7 +741,7 @@ This challenge strengthened my understanding of practical penetration testing, v
 
 ---
 
-# 📸 18. Screenshots and Lab Evidence
+## 📸 18. Screenshots and Lab Evidence
 
 Screenshots should be added from the actual completed lab session.
 
@@ -769,7 +769,7 @@ Do not publish VPN configuration files, private keys, passwords, session cookies
 
 ---
 
-# 🔗 19. References
+## 🔗 19. References
 
 - [TryHackMe — SQ7: Peak 404](https://tryhackme.com/room/sq7-peak404-hb8ahdfo)
 - [TryHackMe](https://tryhackme.com/)
@@ -793,3 +793,9 @@ Do not test these techniques against systems without explicit permission.
 <p align="center">   <b>🏔️ Peak 404 — All Seven Flags Recovered!</b>   <br />   Learn by building. Understand by breaking. Improve by securing. 🔐 </p>
 
 <p align="center">   #TryHackMe #AdventOfCyber2026 #Peak404 #CyberSecurity #EthicalHacking #WebSecurity #LinuxSecurity #Cryptography #BinaryExploitation #SOCAnalyst #BlueTeam </p>
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ6](../sq6-the-matryoshka/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ8](../sq8-the-stream/)

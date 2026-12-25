@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ10: The Scaling of Mt. Ransummit | Advent of Cyber 2026"
-description: "Network-security walkthrough covering message brokers, Linux privilege escalation, LDAP, Active Directory trusts and AD CS."
+title: "TryHackMe SQ10: The Scaling of Mt. Ransummit | Network Security"
+description: "Investigate message brokers, Linux privilege escalation, LDAP, Active Directory trusts and certificate services across the Cypher Creek enterprise network."
 permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
 tags:
   - "TryHackMe"
@@ -794,3 +794,9 @@ Do not apply these techniques to systems, identities, networks or infrastructure
 <p align="center">
 &#x20; #TryHackMe #AdventOfCyber2026 #SQ10 #ActiveDirectory #Kerberos #ADCS #LinuxPrivilegeEscalation #NetworkSecurity #SOCAnalyst #BlueTeam
 </p>
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ9](../sq9-dashing-through-the-canmas/) · [Day 24 final showdown](../../day-24/)

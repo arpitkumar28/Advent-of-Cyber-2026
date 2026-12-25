@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 01: Who's Home?"
-description: "Windows account investigation covering user enumeration, administrator membership and Security Event IDs 4720 and 4624."
+title: "TryHackMe Day 01: Who's Home? | Windows Account Investigation"
+description: "Investigate a Windows workstation by enumerating accounts, reviewing administrator membership and analysing Security log events for account creation and remote logons."
 permalink: /day-01/
 tags:
   - "TryHackMe"
@@ -133,3 +133,9 @@ User account enumeration and Windows Security Event Logs can help identify suspi
 
 **Advent of Cyber 2026 progress: 2/24 completed.**  
 [Back to the project homepage](../)
+
+---
+
+## Related write-ups
+
+[Advent of Cyber homepage](../) · [Day 02 write-up](../day-02/)

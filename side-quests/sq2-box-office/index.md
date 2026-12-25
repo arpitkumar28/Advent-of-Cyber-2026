@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ2: Box Office — Hidden ELF Recovery and File Forensics"
-description: "A technical walkthrough of the Cypher Creek SideQuest covering MP4 file analysis, hidden ELF header recovery, executable reconstruction and puzzle solving."
+title: "TryHackMe SQ2: Box Office | MP4 and ELF Forensics"
+description: "Recover hidden ELF data from an MP4 file, reconstruct an executable and analyse its structure to solve this Cypher Creek SideQuest accurately."
 permalink: /side-quests/sq2-box-office/
 tags:
   - TryHackMe
@@ -327,3 +327,9 @@ More importantly, it reinforced an essential defensive-security habit: inspect t
 ---
 
 *Part of my hands-on cybersecurity learning journey, documenting practical labs and developing skills toward a SOC Analyst L1 / Blue Team career.*
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ1](../sq1-the-unwinnable-game/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ3](../sq3-doctors-orders/)

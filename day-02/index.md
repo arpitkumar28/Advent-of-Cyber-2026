@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 02: Key Under the Mat"
-description: "Password security walkthrough covering credential attacks, account protection and multi-factor authentication."
+title: "TryHackMe Day 02: Credential Security and Password Attacks"
+description: "Learn password-security fundamentals through credential testing, MFA analysis and defensive steps that protect accounts from phishing and repeated login attempts."
 permalink: /day-02/
 tags:
   - "TryHackMe"
@@ -149,3 +149,9 @@ THM{MFA_St0ps_Br34ch3s}
 
 **Advent of Cyber 2026 progress: 2/24 completed.**  
 [Back to the project homepage](../)
+
+---
+
+## Related write-ups
+
+[Day 01 write-up](../day-01/) · [Advent of Cyber homepage](../) · [Day 03 write-up](../day-03/)

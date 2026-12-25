@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 07: Home (Page) Alone"
-description: "Web fundamentals walkthrough covering HTML, CSS, JavaScript, DNS, HTTP requests and headers."
+title: "TryHackMe Day 07: Home Page Alone | Web and DNS Investigation"
+description: "Investigate HTML, CSS, JavaScript, DNS and HTTP behaviour to identify application details and understand how a web request chain is traced in the lab."
 permalink: /day-07/
 tags:
   - "TryHackMe"
@@ -385,3 +385,9 @@ Before submitting information to a website, always verify its domain, purpose an
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Home (Page) Alone.* 
 
 #TryHackMe #AdventOfCyber2026 #WebSecurity #HTML #CSS #JavaScript #HTTP #DNS #CyberSecurity #InfoSec
+
+---
+
+## Related write-ups
+
+[Day 06 write-up](../day-06/) · [Advent of Cyber homepage](../) · [Day 08 write-up](../day-08/)

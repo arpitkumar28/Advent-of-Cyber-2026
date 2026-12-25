@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 03: Gone Phishing"
-description: "Phishing investigation covering social engineering, suspicious email identification and email security."
+title: "TryHackMe Day 03: Gone Phishing | Email Threat Investigation"
+description: "Investigate suspicious email activity, inspect message indicators and identify phishing techniques that can lead to credential theft or account compromise."
 permalink: /day-03/
 tags:
   - "TryHackMe"
@@ -134,3 +134,9 @@ THM{wareville_mcskidy_last_line_of_defense}
 ---
 
 *These are my personal learning notes from the TryHackMe Advent of Cyber 2026 room.*
+
+---
+
+## Related write-ups
+
+[Day 02 write-up](../day-02/) · [Advent of Cyber homepage](../) · [Day 04 write-up](../day-04/)

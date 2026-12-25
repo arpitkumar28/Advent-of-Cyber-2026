@@ -1,7 +1,7 @@
 ---
 
-title: "TryHackMe Advent of Cyber 2026 Day 19: Battle Plan | Authorised Security Testing"
-description: "Day 19 walkthrough covering written authorisation, scope, reconnaissance, evidence-led attack paths, reversible impact validation, stop conditions, and security reporting."
+title: "TryHackMe Day 19: Battle Plan | Authorised Security Testing"
+description: "Learn how written authorisation, scope boundaries, reconnaissance, reversible testing and evidence-led reporting govern professional security assessments."
 permalink: /day-19/
 tags:
 
@@ -575,3 +575,9 @@ Any real security testing must have explicit permission from the system owner an
   <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
   <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
 </p>
+
+---
+
+## Related write-ups
+
+[Day 18 write-up](../day-18/) · [Advent of Cyber homepage](../) · [Day 20 write-up](../day-20/)

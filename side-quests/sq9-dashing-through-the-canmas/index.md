@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ9: Dashing Through the CAN-mas | Advent of Cyber 2026"
-description: "Walkthrough covering PHP security, SQL injection, WAF request parsing, CAN-over-TCP, ISO-TP and UDS diagnostics."
+title: "TryHackMe SQ9: Dashing Through the CAN-mas | Automotive Security"
+description: "Analyse PHP and SQL weaknesses, WAF request handling and CAN-over-TCP diagnostics to investigate this automotive security challenge workflow."
 permalink: /side-quests/sq9-dashing-through-the-canmas/
 tags:
   - "TryHackMe"
@@ -651,3 +651,8 @@ THM{d14g_m0dul3_pwn3d_g4t3w4y}
   <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a>
 </p>
 
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ8](../sq8-the-stream/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ10](../sq10-the-scaling-of-mt-ransummit/)

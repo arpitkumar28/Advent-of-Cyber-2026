@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ5: Silent Night | Advent of Cyber 2026"
-description: "Digital-forensics walkthrough covering memory analysis, DLL side-loading, reverse engineering, TLS investigation and RC4."
+title: "TryHackMe SQ5: Silent Night | Memory and Network Forensics"
+description: "Analyse memory, DLL side-loading, reverse engineering and TLS evidence to investigate a Silent Night Cypher Creek SideQuest compromise in detail."
 permalink: /side-quests/sq5-silent-night/
 tags:
   - "TryHackMe"
@@ -748,3 +748,9 @@ The TryHackMe completion screenshot confirms the room reached 100%. Add other ev
 **Learning Focus:** Digital Forensics | Windows Security | Network Forensics | Blue Team | SOC Analyst L1
 
 *Learning by doing. Investigating evidence. Building practical cybersecurity skills.*
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ4](../sq4-hand-me-down/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ6](../sq6-the-matryoshka/)

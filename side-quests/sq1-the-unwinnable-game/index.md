@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ1: The Unwinnable Game — Boot-to-Root Walkthrough"
-description: "Complete TryHackMe Cypher Creek SideQuest 1 walkthrough covering client-side HMAC bypass, command injection, Linux enumeration, deterministic password generation, and privilege escalation."
+title: "TryHackMe SQ1: The Unwinnable Game | Boot-to-Root"
+description: "Explore a Cypher Creek boot-to-root challenge involving client-side HMAC validation, command injection, Linux enumeration and privilege escalation."
 permalink: /side-quests/sq1-the-unwinnable-game/
 tags:
   - TryHackMe
@@ -790,3 +790,9 @@ A web application should not trust its client, a shell should not execute unvali
 ---
 
 *Part of my hands-on cybersecurity learning journey, documenting practical labs and developing skills toward a SOC Analyst L1 / Blue Team career.*
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ2](../sq2-box-office/)

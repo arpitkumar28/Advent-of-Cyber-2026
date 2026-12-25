@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 11: Say the Magic Words"
-description: "Prompt-injection walkthrough covering LLM security, direct and indirect prompt injection and system prompts."
+title: "TryHackMe Day 11: Prompt Injection and LLM Security"
+description: "Learn direct and indirect prompt-injection concepts, system prompts and practical controls for protecting large-language-model applications."
 permalink: /day-11/
 tags:
   - "TryHackMe"
@@ -326,3 +326,9 @@ Security-sensitive decisions should be enforced through application logic, acces
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Say the Magic Words.*
 
 #TryHackMe #AdventOfCyber2026 #PromptInjection #AISecurity #LLM #CyberSecurity #InfoSec #ArtificialIntelligence
+
+---
+
+## Related write-ups
+
+[Day 10 write-up](../day-10/) · [Advent of Cyber homepage](../) · [Day 12 write-up](../day-12/)

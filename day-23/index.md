@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 23: IAM Home Alone | AWS IAM Privilege Escalation"
-description: "Complete Day 23 walkthrough covering AWS IAM enumeration, STS AssumeRole, IAM trust relationships, S3 bucket enumeration, role switching, Lambda execution, and cloud privilege escalation."
+title: "TryHackMe Day 23: AWS IAM and Cloud Privilege Escalation"
+description: "Investigate AWS IAM identities, STS role assumption and trust relationships, then trace S3 and Lambda permissions to a cloud escalation path."
 permalink: /day-23/
 tags:
   - TryHackMe
@@ -844,3 +844,9 @@ Never attempt role assumption, bucket access, or Lambda invocation against an AW
 <p align="center">
   #TryHackMe #AdventOfCyber2026 #CyberSecurity #AWS #CloudSecurity #IAM #AWSIAM #PrivilegeEscalation #S3 #Lambda #SOC #BlueTeam #EthicalHacking #LearningJourney
 </p>
+
+---
+
+## Related write-ups
+
+[Day 22 write-up](../day-22/) · [Advent of Cyber homepage](../) · [Day 24 write-up](../day-24/)

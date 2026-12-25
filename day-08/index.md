@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 08: Behind Every Door"
-description: "Web enumeration walkthrough covering Gobuster, hidden directories, exposed configuration files and CMS authentication."
+title: "TryHackMe Day 08: Behind Every Door | Directory Enumeration"
+description: "Use Gobuster directory discovery to enumerate exposed web paths, interpret findings and assess the security of hidden application resources."
 permalink: /day-08/
 tags:
   - "TryHackMe"
@@ -388,3 +388,9 @@ Developers should remove leftover configuration, backup and temporary files from
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Behind Every Door.*
 
 #TryHackMe #AdventOfCyber2026 #Gobuster #DirectoryBruteForcing #WebEnumeration #CyberSecurity #EthicalHacking #InfoSec
+
+---
+
+## Related write-ups
+
+[Day 07 write-up](../day-07/) · [Advent of Cyber homepage](../) · [Day 09 write-up](../day-09/)

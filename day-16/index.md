@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 16: Footprints in the Snow | SSH Brute-Force Detection"
-description: "Complete Day 16 walkthrough covering SSH authentication, Hydra, Linux authentication logs, brute-force detection, and SOC investigation."
+title: "TryHackMe Day 16: Detecting SSH Brute-Force Attacks"
+description: "Investigate SSH authentication failures and Linux authentication logs to identify brute-force activity and support a SOC-level incident assessment."
 permalink: /day-16/
 tags:
   - TryHackMe
@@ -690,3 +690,9 @@ All testing should be performed only on systems for which explicit permission ha
 <p align="center">
   #TryHackMe #AdventOfCyber2026 #CyberSecurity #LinuxSecurity #SSH #BruteForce #SOCAnalyst #BlueTeam #AuthenticationLogs #CyberSecurityLearning
 </p>
+
+---
+
+## Related write-ups
+
+[Day 15 write-up](../day-15/) · [Advent of Cyber homepage](../) · [Day 17 write-up](../day-17/)

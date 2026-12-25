@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 10: Let Myself In"
-description: "SQL injection and authentication-bypass walkthrough, including SQL comments and parameterised-query defenses."
+title: "TryHackMe Day 10: SQL Injection and Authentication Bypass"
+description: "Walk through SQL-injection and authentication-bypass concepts, analyse SQL comments and learn why parameterised queries protect applications."
 permalink: /day-10/
 tags:
   - "TryHackMe"
@@ -265,3 +265,9 @@ In the challenge payload, the comment prevented the remaining password condition
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Let Myself In.*
 
 #TryHackMe #AdventOfCyber2026 #SQLInjection #SQLi #WebSecurity #AuthenticationBypass #CyberSecurity #InfoSec
+
+---
+
+## Related write-ups
+
+[Day 09 write-up](../day-09/) · [Advent of Cyber homepage](../) · [Day 11 write-up](../day-11/)

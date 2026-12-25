@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ8: The Stream | Advent of Cyber 2026"
-description: "Cloud and AI security walkthrough covering prompt injection, OIDC federation, Azure, CI/CD, AWS trust and snapshot recovery."
+title: "TryHackMe SQ8: The Stream | AI and Cross-Cloud Security"
+description: "Trace a cloud attack chain through prompt injection, OIDC federation, Azure DevOps and AWS trust relationships to recover deleted snapshot evidence."
 permalink: /side-quests/sq8-the-stream/
 tags:
   - "TryHackMe"
@@ -630,3 +630,8 @@ THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}
   <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a>
 </p>
 
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ7](../sq7-peak-404/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ9](../sq9-dashing-through-the-canmas/)

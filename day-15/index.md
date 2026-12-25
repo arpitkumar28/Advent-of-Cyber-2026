@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 15: Who Turned Out the Lights? | Wireshark PCAP Analysis"
-description: "TryHackMe Advent of Cyber 2026 Day 15 walkthrough covering Wireshark, PCAP analysis, HTTP traffic filtering, Basic Authentication, User-Agent investigation, and network forensics."
+title: "TryHackMe Day 15: Wireshark Network Forensics and PCAP Analysis"
+description: "Analyse packet captures with Wireshark, filter HTTP traffic and reconstruct network evidence to investigate authentication and host activity."
 permalink: /day-15/
 tags:
   - TryHackMe
@@ -545,3 +545,9 @@ The most important lessons from this challenge:
 *Part of my ongoing hands-on cybersecurity learning journey through TryHackMe, Hack The Box, CTFs, and practical security projects.*
 
 **15/24 Advent of Cyber 2026 challenges completed. 9 more to go. 🚀**
+
+---
+
+## Related write-ups
+
+[Day 14 write-up](../day-14/) · [Advent of Cyber homepage](../) · [Day 16 write-up](../day-16/)

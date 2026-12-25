@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 20: Casing the Joint | Nmap and Port Knocking"
-description: "Day 20 walkthrough covering TCP and UDP reconnaissance, Nmap service detection, banner grabbing, a UDP relay beacon, and port knocking to expose a gated control channel."
+title: "TryHackMe Day 20: Nmap and Port-Knocking Reconnaissance"
+description: "Discover TCP and UDP services with Nmap, analyse banners and relay traffic, then follow a port-knocking sequence to expose a gated control channel."
 permalink: /day-20/
 tags:
 - TryHackMe
@@ -305,31 +305,31 @@ Task 1 requires no answer. Task 2 contains the six questions above.
 ## 🧰 11. Commands Used
 
 ```bash
-# Default TCP scan
+### Default TCP scan
 nmap MACHINE_IP
 
-# Scan the full TCP port range
+### Scan the full TCP port range
 nmap -p- MACHINE_IP
 
-# Inspect the web dashboard
+### Inspect the web dashboard
 curl http://MACHINE_IP
 
-# Detect the service and version on port 8080
+### Detect the service and version on port 8080
 nmap -sV -p 8080 MACHINE_IP
 
-# Grab the service banner on port 3000
+### Grab the service banner on port 3000
 nc MACHINE_IP 3000
 
-# Scan the UDP relay beacon
+### Scan the UDP relay beacon
 sudo nmap -sUVC -p 40311 MACHINE_IP
 
-# Send the port knocks in the required order
+### Send the port knocks in the required order
 nmap -Pn -n -p 24 MACHINE_IP && nmap -Pn -n -p 12 MACHINE_IP && nmap -Pn -n -p 2026 MACHINE_IP
 
-# Verify the gated port
+### Verify the gated port
 nmap -p 1225 MACHINE_IP
 
-# Connect to the unlocked service
+### Connect to the unlocked service
 nc MACHINE_IP 1225
 ```
 
@@ -431,3 +431,9 @@ This writeup documents an educational exercise performed in the authorised TryHa
 <p align="center">
   <b>Keep learning. Keep investigating. Keep securing. 🔐</b>
 </p>
+
+---
+
+## Related write-ups
+
+[Day 19 write-up](../day-19/) · [Advent of Cyber homepage](../) · [Day 21 write-up](../day-21/)

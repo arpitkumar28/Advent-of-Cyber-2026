@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 12: Last Cookie Standing"
-description: "Race-condition walkthrough covering concurrent requests, backend validation, atomic operations and database transactions."
+title: "TryHackMe Day 12: Race Conditions in Web Applications"
+description: "Investigate concurrent request handling, backend state validation and database transactions to understand how race conditions compromise logic."
 permalink: /day-12/
 tags:
   - "TryHackMe"
@@ -120,7 +120,7 @@ Run the code in the AttackBox terminal using a Python heredoc:
 
 ```bash
 python3 - <<'PY'
-# Paste the Python script here
+### Paste the Python script here
 PY
 ```
 
@@ -239,3 +239,8 @@ Design repeated requests for the same logical operation so they do not create ad
 
 #TryHackMe #AdventOfCyber2026 #RaceCondition #WebSecurity #CyberSecurity #InfoSec #Python #EthicalHacking
 
+---
+
+## Related write-ups
+
+[Day 11 write-up](../day-11/) · [Advent of Cyber homepage](../) · [Day 13 write-up](../day-13/)

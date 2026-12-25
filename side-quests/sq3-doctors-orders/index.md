@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ3: Doctors Orders — OSINT & Privilege Escalation"
-description: "Complete TryHackMe Cypher Creek SideQuest 3 walkthrough covering OSINT, DICOM configuration, command injection, Linux enumeration, and privilege escalation."
+title: "TryHackMe SQ3: Doctors Orders | OSINT and DICOM Security"
+description: "Follow OSINT findings into a DICOM environment, investigate command injection and use Linux enumeration to complete an authorised boot-to-root lab."
 permalink: /side-quests/sq3-doctors-orders/
 tags:
   - TryHackMe
@@ -630,3 +630,9 @@ The most important lesson is that security must be enforced across every trust b
 - [Orthanc Documentation](https://orthanc.uclouvain.be/book/)
 
 Part of my hands-on cybersecurity learning journey, documenting practical labs and developing skills toward a **SOC Analyst L1 / Blue Team** career.
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ2](../sq2-box-office/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ4](../sq4-hand-me-down/)

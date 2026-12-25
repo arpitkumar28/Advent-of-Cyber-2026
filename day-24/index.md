@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 24: Merry Christmas, Ya Filthy Animal | The Final Showdown"
-description: "Day 24 final-showdown write-up covering the four revision levels, captured questions, cybersecurity concepts, final score, and completion flag."
+title: "TryHackMe Day 24: The Final Cybersecurity Showdown"
+description: "Review phishing, web exploitation, SQL injection, IDOR and cloud concepts in the Advent of Cyber 2026 final challenge and document the results."
 permalink: /day-24/
 tags:
   - TryHackMe
@@ -472,3 +472,9 @@ This write-up documents an educational TryHackMe challenge. The final showdown w
 <p align="center">
   #TryHackMe #AdventOfCyber2026 #CyberSecurity #EthicalHacking #SOC #BlueTeam #DigitalForensics #Wireshark #Nmap #AWS #CloudSecurity #PromptInjection #LearningJourney
 </p>
+
+---
+
+## Related write-ups
+
+[Day 23 write-up](../day-23/) · [Advent of Cyber homepage](../)

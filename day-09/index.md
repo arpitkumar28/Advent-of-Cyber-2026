@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 09: Next Door Neighbour"
-description: "IDOR walkthrough covering insecure direct object references, broken access control and account enumeration."
+title: "TryHackMe Day 09: IDOR and Broken Access Control Investigation"
+description: "Identify insecure direct object references, test authorization boundaries and explain how object-level access controls should prevent data exposure."
 permalink: /day-09/
 tags:
   - "TryHackMe"
@@ -293,3 +293,9 @@ The Gazette portal performed authentication but failed to enforce proper authori
 *Personal learning notes from TryHackMe Advent of Cyber 2026 — Next Door Neighbour.*
 
 #TryHackMe #AdventOfCyber2026 #IDOR #BrokenAccessControl #WebSecurity #CyberSecurity #EthicalHacking #InfoSec
+
+---
+
+## Related write-ups
+
+[Day 08 write-up](../day-08/) · [Advent of Cyber homepage](../) · [Day 10 write-up](../day-10/)

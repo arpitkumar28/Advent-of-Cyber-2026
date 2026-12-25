@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Advent of Cyber 2026 Day 17: Unwrap the Evidence | Digital Forensics"
-description: "Complete Day 17 walkthrough covering JPEG file signature repair, EXIF metadata analysis, GPS investigation, hidden ZIP archive detection, and digital forensics."
+title: "TryHackMe Day 17: Digital Forensics and Evidence Recovery"
+description: "Repair file signatures, examine EXIF metadata and recover embedded evidence to investigate a digital-forensics challenge in a controlled lab."
 permalink: /day-17/
 tags:
   - TryHackMe
@@ -152,7 +152,7 @@ The room's example used the filename `seized_photo.jpg`, but that file was not p
 
 ---
 
-# 🔍 4. Task 1 — Introduction
+## 🔍 4. Task 1 — Introduction
 
 The investigation begins with McSkidy recovering a corrupted evidence file after the GET Bandits blacked out Wareville.
 
@@ -178,7 +178,7 @@ Tools such as `strings` and `binwalk` help investigators discover these hidden s
 
 ---
 
-# 🧩 5. Task 2 — Bringing the Evidence Back to Life
+## 🧩 5. Task 2 — Bringing the Evidence Back to Life
 
 The first technical challenge was to recover the corrupted image.
 
@@ -319,7 +319,7 @@ This was the operation associated with the GET Bandits incident.
 
 ---
 
-# 📍 6. Task 3 — What the File Remembers
+## 📍 6. Task 3 — What the File Remembers
 
 After repairing the image, the next step was to examine its EXIF metadata.
 
@@ -514,7 +514,7 @@ This provided a geographical clue associated with the evidence.
 
 ---
 
-# 🗝️ 7. Task 4 — The Bandits' Hidden Stash
+## 🗝️ 7. Task 4 — The Bandits' Hidden Stash
 
 The final investigation focused on data hidden inside the repaired JPEG.
 
@@ -763,7 +763,7 @@ The following table summarises the answers recovered during the investigation.
 
 ---
 
-# 🛡️ 9. SOC Analyst L1 — Digital Forensics and Incident Response
+## 🛡️ 9. SOC Analyst L1 — Digital Forensics and Incident Response
 
 This room demonstrates techniques relevant to SOC analysts, digital forensic investigators, and incident response teams.
 
@@ -1027,3 +1027,9 @@ All techniques should be used only on systems and files for which appropriate au
 <p align="center">
   #TryHackMe #AdventOfCyber2026 #DigitalForensics #CyberSecurity #DFIR #SOCAnalyst #BlueTeam #Linux #ExifTool #Binwalk #InfoSec
 </p>
+
+---
+
+## Related write-ups
+
+[Day 16 write-up](../day-16/) · [Advent of Cyber homepage](../) · [Day 18 write-up](../day-18/)

@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ4: Hand-Me-Down | Advent of Cyber 2026"
-description: "Windows reverse-engineering walkthrough covering crash dumps, process handles, service investigation and privilege boundaries."
+title: "TryHackMe SQ4: Hand-Me-Down | Windows Process Security"
+description: "Investigate crash dumps and unsafe Windows process handles, examine a privileged service and analyse the resulting local SYSTEM escalation techniques."
 permalink: /side-quests/sq4-hand-me-down/
 tags:
   - "TryHackMe"
@@ -500,3 +500,9 @@ The room-completion screenshot confirms the final 100% completion. Add the other
 **Focus:** Cybersecurity | Windows Security | Blue Team | SOC Analyst L1
 
 *Learning by doing. Investigating evidence. Building practical Blue Team skills.*
+
+---
+
+## Related write-ups
+
+[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ3](../sq3-doctors-orders/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ5](../sq5-silent-night/)

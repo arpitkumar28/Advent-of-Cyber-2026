@@ -1,7 +1,7 @@
 ---
 
-title: "TryHackMe Advent of Cyber 2026 Day 22: Booby-Trapped Invite | Indirect Prompt Injection"
-description: "Day 22 walkthrough covering direct and indirect prompt injection, LLM security, AI agent exploitation through calendar content, and defensive security practices."
+title: "TryHackMe Day 22: Indirect Prompt Injection in AI Agents"
+description: "Understand direct and indirect prompt injection, then see how malicious calendar content can influence an AI agent connected to message tools."
 permalink: /day-22/
 tags:
 
@@ -381,3 +381,9 @@ No terminal commands were required for this room.
 This writeup documents an educational TryHackMe lab. All testing was performed in the platform's intentionally vulnerable, simulated environment.
 
 Do not attempt to manipulate real users' AI agents, calendars, inboxes, or personal data. Use these techniques only in systems you own or are explicitly authorised to assess.
+
+---
+
+## Related write-ups
+
+[Day 21 write-up](../day-21/) · [Advent of Cyber homepage](../) · [Day 23 write-up](../day-23/)

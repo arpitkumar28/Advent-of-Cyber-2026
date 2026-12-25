@@ -42,6 +42,17 @@ This repository is more than an answer collection. It documents:
 
 ---
 
+## 🔎 How to Explore This Repository
+
+The write-ups are organised into two learning tracks:
+
+- **Daily Advent of Cyber challenges** cover Windows and Linux security, phishing, OSINT, web exploitation, SIEM operations, malware, network forensics, LLM security, cloud identity and the final revision challenge.
+- **Cypher Creek SideQuests** provide longer, multi-stage investigations across application security, reverse engineering, digital forensics, cryptography, cloud trust, automotive security and enterprise network security.
+
+Start with the daily challenge tracker for the main learning path, or browse the SideQuest table for advanced, boot-to-root and enterprise investigations. Each write-up preserves its original flags, commands and first-person methodology while explaining the relevant defensive lessons.
+
+---
+
 ## 📊 Progress Dashboard
 
 <p align="center">
