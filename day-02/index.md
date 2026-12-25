@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Day 02: Credential Security and Password Attacks"
-description: "Learn password-security fundamentals through credential testing, MFA analysis and defensive steps that protect accounts from phishing and repeated login attempts."
+title: "Day 02: Credential Security and Password Attacks"
+description: "Learn password-security fundamentals through credential testing, MFA analysis and defensive steps that protect accounts from phishing and login attacks."
 permalink: /day-02/
 tags:
   - "TryHackMe"

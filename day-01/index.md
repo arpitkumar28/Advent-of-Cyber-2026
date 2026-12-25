@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe Day 01: Who's Home? | Windows Account Investigation"
-description: "Investigate a Windows workstation by enumerating accounts, reviewing administrator membership and analysing Security log events for account creation and remote logons."
+title: "Day 01: Who's Home? | Windows Account Investigation"
+description: "Investigate a Windows workstation by enumerating accounts, reviewing administrator membership and analysing Security log events for account creation and logons."
 permalink: /day-01/
 tags:
   - "TryHackMe"

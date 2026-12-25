@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 08: Behind Every Door | Directory Enumeration"
+title: "Day 08: Behind Every Door | Directory Enumeration"
 description: "Use Gobuster directory discovery to enumerate exposed web paths, interpret findings and assess the security of hidden application resources."
 permalink: /day-08/
 tags:

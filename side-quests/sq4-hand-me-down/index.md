@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ4: Hand-Me-Down | Windows Process Security"
+title: "SQ4: Hand-Me-Down | Windows Process Security"
 description: "Investigate crash dumps and unsafe Windows process handles, examine a privileged service and analyse the resulting local SYSTEM escalation techniques."
 permalink: /side-quests/sq4-hand-me-down/
 tags:

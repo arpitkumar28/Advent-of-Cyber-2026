@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 10: SQL Injection and Authentication Bypass"
+title: "Day 10: SQL Injection and Authentication Bypass"
 description: "Walk through SQL-injection and authentication-bypass concepts, analyse SQL comments and learn why parameterised queries protect applications."
 permalink: /day-10/
 tags:

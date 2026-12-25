@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 06: hLLM Alone | LLM Security Fundamentals"
+title: "Day 06: hLLM Alone | LLM Security Fundamentals"
 description: "Explore language-model behaviour, token prediction and prompt manipulation while learning how practical LLM security weaknesses can be identified."
 permalink: /day-06/
 tags:

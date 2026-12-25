@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 17: Digital Forensics and Evidence Recovery"
+title: "Day 17: Digital Forensics and Evidence Recovery"
 description: "Repair file signatures, examine EXIF metadata and recover embedded evidence to investigate a digital-forensics challenge in a controlled lab."
 permalink: /day-17/
 tags:
@@ -763,7 +763,7 @@ The following table summarises the answers recovered during the investigation.
 
 ---
 
-## 🛡️ 9. SOC Analyst L1 — Digital Forensics and Incident Response
+### 🛡️ 9. SOC Analyst L1 — Digital Forensics and Incident Response
 
 This room demonstrates techniques relevant to SOC analysts, digital forensic investigators, and incident response teams.
 

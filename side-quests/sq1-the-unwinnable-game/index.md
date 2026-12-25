@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ1: The Unwinnable Game | Boot-to-Root"
+title: "SQ1: The Unwinnable Game | Boot-to-Root"
 description: "Explore a Cypher Creek boot-to-root challenge involving client-side HMAC validation, command injection, Linux enumeration and privilege escalation."
 permalink: /side-quests/sq1-the-unwinnable-game/
 tags:

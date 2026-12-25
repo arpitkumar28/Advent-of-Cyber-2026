@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 21: Linux Privilege Escalation and CVE-2025-32463"
+title: "Day 21: Linux Privilege Escalation and CVE-2025-32463"
 description: "Enumerate SUID and sudo configurations, then study a chroot-based privilege-escalation vulnerability in an authorised TryHackMe lab and its defences."
 permalink: /day-21/
 tags:

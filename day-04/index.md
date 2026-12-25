@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 04: Linux CLI Security and File System Investigation"
+title: "Day 04: Linux CLI Security and File System Investigation"
 description: "Practise Linux command-line investigation, filesystem navigation and Bash techniques to locate evidence and answer the Advent of Cyber challenge."
 permalink: /day-04/
 tags:

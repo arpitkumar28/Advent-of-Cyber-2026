@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ8: The Stream | AI and Cross-Cloud Security"
+title: "SQ8: The Stream | AI and Cross-Cloud Security"
 description: "Trace a cloud attack chain through prompt injection, OIDC federation, Azure DevOps and AWS trust relationships to recover deleted snapshot evidence."
 permalink: /side-quests/sq8-the-stream/
 tags:

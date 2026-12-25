@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 14: Info-Stealer and Password-Security Awareness"
+title: "Day 14: Info-Stealer and Password-Security Awareness"
 description: "Understand how info-stealer malware targets browser credentials and compare browser storage with password managers and multi-factor authentication."
 permalink: /day-14/
 tags:

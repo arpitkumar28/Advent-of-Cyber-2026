@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 12: Race Conditions in Web Applications"
+title: "Day 12: Race Conditions in Web Applications"
 description: "Investigate concurrent request handling, backend state validation and database transactions to understand how race conditions compromise logic."
 permalink: /day-12/
 tags:

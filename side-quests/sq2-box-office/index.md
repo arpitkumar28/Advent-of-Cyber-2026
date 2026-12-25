@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ2: Box Office | MP4 and ELF Forensics"
+title: "SQ2: Box Office | MP4 and ELF Forensics"
 description: "Recover hidden ELF data from an MP4 file, reconstruct an executable and analyse its structure to solve this Cypher Creek SideQuest accurately."
 permalink: /side-quests/sq2-box-office/
 tags:

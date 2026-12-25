@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 13: SOC Triage and SIEM Log Investigation"
+title: "Day 13: SOC Triage and SIEM Log Investigation"
 description: "Follow a SOC investigation using SIEM searches, log correlation and alert triage to turn security events into defensible incident findings effectively."
 permalink: /day-13/
 tags:

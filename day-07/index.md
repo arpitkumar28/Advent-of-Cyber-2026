@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 07: Home Page Alone | Web and DNS Investigation"
+title: "Day 07: Home Page Alone | Web and DNS Investigation"
 description: "Investigate HTML, CSS, JavaScript, DNS and HTTP behaviour to identify application details and understand how a web request chain is traced in the lab."
 permalink: /day-07/
 tags:

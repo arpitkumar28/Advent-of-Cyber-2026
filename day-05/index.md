@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 05: Open House | OSINT and PDF Investigation"
+title: "Day 05: Open House | OSINT and PDF Investigation"
 description: "Use website enumeration, OSINT and PDF metadata analysis to trace an identity and understand how exposed information supports phishing investigations."
 permalink: /day-05/
 tags:

@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 23: AWS IAM and Cloud Privilege Escalation"
+title: "Day 23: AWS IAM and Cloud Privilege Escalation"
 description: "Investigate AWS IAM identities, STS role assumption and trust relationships, then trace S3 and Lambda permissions to a cloud escalation path."
 permalink: /day-23/
 tags:

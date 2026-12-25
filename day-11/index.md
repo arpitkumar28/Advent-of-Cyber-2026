@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 11: Prompt Injection and LLM Security"
+title: "Day 11: Prompt Injection and LLM Security"
 description: "Learn direct and indirect prompt-injection concepts, system prompts and practical controls for protecting large-language-model applications."
 permalink: /day-11/
 tags:

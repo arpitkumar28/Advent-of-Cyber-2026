@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ3: Doctors Orders | OSINT and DICOM Security"
+title: "SQ3: Doctors Orders | OSINT and DICOM Security"
 description: "Follow OSINT findings into a DICOM environment, investigate command injection and use Linux enumeration to complete an authorised boot-to-root lab."
 permalink: /side-quests/sq3-doctors-orders/
 tags:

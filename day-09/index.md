@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 09: IDOR and Broken Access Control Investigation"
+title: "Day 09: IDOR and Broken Access Control Investigation"
 description: "Identify insecure direct object references, test authorization boundaries and explain how object-level access controls should prevent data exposure."
 permalink: /day-09/
 tags:

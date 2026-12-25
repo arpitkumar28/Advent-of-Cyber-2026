@@ -1,6 +1,6 @@
 ---
 
-title: "TryHackMe Day 22: Indirect Prompt Injection in AI Agents"
+title: "Day 22: Indirect Prompt Injection in AI Agents"
 description: "Understand direct and indirect prompt injection, then see how malicious calendar content can influence an AI agent connected to message tools."
 permalink: /day-22/
 tags:

@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ6: The Matryoshka | Container Boot-to-Root"
+title: "SQ6: The Matryoshka | Container Boot-to-Root"
 description: "Walk through server-side template injection, unsafe YAML processing, container boundaries and Linux privilege escalation across a segmented lab."
 permalink: /side-quests/sq6-the-matryoshka/
 tags:
@@ -72,7 +72,7 @@ The main areas of investigation were:
 
 ---
 
-## 🔍 Phase 1 — Initial Reconnaissance
+### 🔍 Phase 1 — Initial Reconnaissance
 
 ## 1.1 Prepare the target
 

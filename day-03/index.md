@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 03: Gone Phishing | Email Threat Investigation"
+title: "Day 03: Gone Phishing | Email Threat Investigation"
 description: "Investigate suspicious email activity, inspect message indicators and identify phishing techniques that can lead to credential theft or account compromise."
 permalink: /day-03/
 tags:

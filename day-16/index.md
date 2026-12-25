@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 16: Detecting SSH Brute-Force Attacks"
+title: "Day 16: Detecting SSH Brute-Force Attacks"
 description: "Investigate SSH authentication failures and Linux authentication logs to identify brute-force activity and support a SOC-level incident assessment."
 permalink: /day-16/
 tags:

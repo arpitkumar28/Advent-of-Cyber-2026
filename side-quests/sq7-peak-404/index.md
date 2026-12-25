@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ7: Peak 404 | Multi-Path Boot-to-Root Challenge"
+title: "SQ7: Peak 404 | Multi-Path Boot-to-Root Challenge"
 description: "Follow red and blue attack paths through web, cryptographic and Linux challenges to capture seven flags and understand the complete summit beacon compromise."
 permalink: /side-quests/sq7-peak-404/
 tags:
@@ -97,7 +97,7 @@ Replace `MACHINE_IP` with the dynamically assigned address from your active lab 
 
 ---
 
-## 🔍 3. Initial Reconnaissance
+### 🔍 3. Initial Reconnaissance
 
 The first stage was identifying the available services and understanding the application's structure.
 

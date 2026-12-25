@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 18: Detecting Living-Off-the-Land Attacks"
+title: "Day 18: Detecting Living-Off-the-Land Attacks"
 description: "Investigate ClickFix phishing, encoded PowerShell, certutil downloads and Sysmon events to identify living-off-the-land persistence and detect it."
 permalink: /day-18/
 tags:
@@ -752,8 +752,8 @@ All answers below were accepted by TryHackMe during the completed room.
 
 ### Related TryHackMe learning
 
-- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16/index.md)
-- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17/index.md)
+- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16//)
+- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17//)
 - [Metasploit: The Basics](https://tryhackme.com/)
 - [Pyramid of Pain](https://tryhackme.com/)
 

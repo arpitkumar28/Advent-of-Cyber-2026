@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 24: The Final Cybersecurity Showdown"
+title: "Day 24: The Final Cybersecurity Showdown"
 description: "Review phishing, web exploitation, SQL injection, IDOR and cloud concepts in the Advent of Cyber 2026 final challenge and document the results."
 permalink: /day-24/
 tags:

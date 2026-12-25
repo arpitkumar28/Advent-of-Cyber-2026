@@ -1,6 +1,6 @@
 ---
 
-title: "TryHackMe Day 19: Battle Plan | Authorised Security Testing"
+title: "Day 19: Battle Plan | Authorised Security Testing"
 description: "Learn how written authorisation, scope boundaries, reconnaissance, reversible testing and evidence-led reporting govern professional security assessments."
 permalink: /day-19/
 tags:

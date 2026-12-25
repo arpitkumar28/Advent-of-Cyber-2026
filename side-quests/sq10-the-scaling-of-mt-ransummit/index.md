@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe SQ10: The Scaling of Mt. Ransummit | Network Security"
+title: "SQ10: The Scaling of Mt. Ransummit | Network Security"
 description: "Investigate message brokers, Linux privilege escalation, LDAP, Active Directory trusts and certificate services across the Cypher Creek enterprise network."
 permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
 tags:

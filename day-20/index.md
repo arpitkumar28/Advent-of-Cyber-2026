@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 20: Nmap and Port-Knocking Reconnaissance"
+title: "Day 20: Nmap and Port-Knocking Reconnaissance"
 description: "Discover TCP and UDP services with Nmap, analyse banners and relay traffic, then follow a port-knocking sequence to expose a gated control channel."
 permalink: /day-20/
 tags:

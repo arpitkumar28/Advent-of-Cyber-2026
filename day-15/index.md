@@ -1,5 +1,5 @@
 ---
-title: "TryHackMe Day 15: Wireshark Network Forensics and PCAP Analysis"
+title: "Day 15: Wireshark Network Forensics and PCAP Analysis"
 description: "Analyse packet captures with Wireshark, filter HTTP traffic and reconstruct network evidence to investigate authentication and host activity."
 permalink: /day-15/
 tags:
