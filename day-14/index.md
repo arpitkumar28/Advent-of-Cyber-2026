@@ -203,7 +203,7 @@ Room Status: Completed — 100%.
 - [x] Day 12 — Last Cookie Standing
 - [x] Day 13 — Neighbourhood Watch
 - [x] Day 14 — The Pickpocket
-- [ ] Day 15–24 — Completed (see the individual write-ups)
+- [x] Days 15–24 — Completed (see the individual write-ups)
 Overall Progress: 24/24 challenges completed (100%).
 My takeaway: The easiest password for an attacker to steal may be the one a user has already saved. A password manager, MFA and careful download habits work together to make an info stealer's job much harder.
 
