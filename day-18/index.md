@@ -752,8 +752,8 @@ All answers below were accepted by TryHackMe during the completed room.
 
 ### Related TryHackMe learning
 
-- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16//)
-- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17//)
+- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16/
+- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17/
 - [Metasploit: The Basics](https://tryhackme.com/)
 - [Pyramid of Pain](https://tryhackme.com/)
 
