@@ -22,6 +22,10 @@ tags:
 
 # Day 22: Indirect Prompt Injection in AI Agents
 
+## Learning focus
+
+This challenge shows how external calendar content can become attacker-controlled instruction for an AI agent. The key control question is not only what the model says, but whether the connected tool is permitted to act.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-22-blue?style=for-the-badge" alt="Day 22" />

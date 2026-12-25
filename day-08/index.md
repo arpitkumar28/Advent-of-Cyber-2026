@@ -12,6 +12,10 @@ tags:
 
 # Day 08: Hidden Directory Enumeration with Gobuster
 
+## Learning focus
+
+This page explains directory enumeration as evidence discovery: a wordlist finds a path, an HTTP status shows how the server responded and credential or configuration exposure must be verified separately.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 08  

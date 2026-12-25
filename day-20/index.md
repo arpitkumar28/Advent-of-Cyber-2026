@@ -22,6 +22,10 @@ tags:
 
 # Day 20: Nmap Port-Knocking and Network Reconnaissance
 
+## Learning focus
+
+This walkthrough distinguishes service discovery, banner validation and network-state discovery. A hidden TCP control channel is investigated only after the UDP beacon and scan evidence establish which services to examine.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-20-blue?style=for-the-badge" alt="Day 20" />
@@ -386,6 +390,10 @@ Port knocking can reduce the visibility of a service, but it should not be treat
 8. A filtered port can become reachable after a firewall rule is triggered.
 9. Port knocking does not replace strong authentication or secure network controls.
 10. Defenders should monitor exposed services, unexpected UDP traffic, dynamic firewall changes, and information leaked through banners.
+
+## References
+
+- [Nmap Reference Guide](https://nmap.org/book/man.html)
 
 ---
 

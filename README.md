@@ -51,6 +51,12 @@ The write-ups are organised into two learning tracks:
 
 Start with the daily challenge tracker for the main learning path, or browse the SideQuest table for advanced, boot-to-root and enterprise investigations. Each write-up preserves its original flags, commands and first-person methodology while explaining the relevant defensive lessons.
 
+### Recommended starting points
+
+- **Network investigation:** [Day 15 — Wireshark PCAP analysis](./day-15/) demonstrates packet filtering and HTTP stream reconstruction.
+- **Container and application security:** [SQ6 — The Matryoshka](./side-quests/sq6-the-matryoshka/) traces SSTI, unsafe YAML, restricted shells and container trust boundaries.
+- **Enterprise security:** [SQ10 — The Scaling of Mt. Ransummit](./side-quests/sq10-the-scaling-of-mt-ransummit/) connects network, Linux, LDAP, Active Directory and certificate investigation.
+
 ---
 
 ## 📊 Progress Dashboard

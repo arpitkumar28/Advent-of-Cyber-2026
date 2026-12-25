@@ -14,6 +14,10 @@ tags:
 
 # Day 15: Wireshark PCAP and Network Forensics
 
+## Learning focus
+
+This investigation teaches packet-filtering, HTTP stream reconstruction and evidence extraction. HTTP traffic is interpreted as network evidence only within the lab environment where it was captured.
+
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026  
 **Day:** 15  

@@ -12,6 +12,10 @@ tags:
 
 # SQ9: CAN-mas PHP, SQL and Automotive Security
 
+## Learning focus
+
+This three-stage challenge links application, network and diagnostic trust boundaries. CAN, ISO-TP and UDS observations are described in the context of an authorized simulator rather than as real-vehicle effects.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SideQuest">
   <img src="https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge" alt="Insane difficulty">

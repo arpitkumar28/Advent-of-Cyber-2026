@@ -12,6 +12,10 @@ tags:
 
 # Day 01: Windows Account and Security Log Investigation
 
+## Learning focus
+
+This page shows how to turn Windows account, group and Security log evidence into a specific investigation conclusion. The important sequence is account discovery, administrator membership, account creation, successful logons and controlled account disablement.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Difficulty:** Easy  

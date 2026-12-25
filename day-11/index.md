@@ -12,6 +12,10 @@ tags:
 
 # Day 11: Direct Prompt Injection and LLM Security
 
+## Learning focus
+
+This challenge separates system instructions, user context and model output. The useful lesson is that a model cannot be relied on to protect secrets when policy enforcement exists only in prompt text.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 11  
@@ -299,6 +303,10 @@ Security-sensitive decisions should be enforced through application logic, acces
 - Stronger system prompts alone are not sufficient security controls.
 - Sensitive information should be kept out of the model's context whenever possible.
 - Output filtering and input classification can provide additional protection.
+
+## References
+
+- [OWASP — LLM Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 
 ---
 

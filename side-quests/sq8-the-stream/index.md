@@ -12,6 +12,10 @@ tags:
 
 # SQ8: The Stream AI and Cross-Cloud Security
 
+## Learning focus
+
+This chain distinguishes AI prompt trust, OIDC federation, Azure DevOps identity and AWS role assumption. Snapshot reconstruction is explained separately from normal live-instance access.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SideQuest">
   <img src="https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge" alt="Hard difficulty">

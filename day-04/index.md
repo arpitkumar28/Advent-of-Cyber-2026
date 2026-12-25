@@ -12,6 +12,10 @@ tags:
 
 # Day 04: Linux CLI and File System Investigation
 
+## Learning focus
+
+This investigation demonstrates which basic Linux commands establish host identity, filesystem context and system state, then uses `grep` to narrow one known script for challenge evidence.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 04  

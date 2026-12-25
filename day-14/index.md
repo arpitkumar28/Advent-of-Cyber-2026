@@ -12,6 +12,10 @@ tags:
 ---
 
 # Day 14: Info-Stealer Malware and Password Security
+
+## Learning focus
+
+This page explains how information-stealing malware targets browser credentials and why a password manager, MFA and disciplined software-installation habits reduce different parts of the risk.
 Platform: TryHackMe
 Event: Advent of Cyber 2026
 Day: 14
@@ -206,6 +210,10 @@ Room Status: Completed — 100%.
 - [x] Days 15–24 — Completed (see the individual write-ups)
 Overall Progress: 24/24 challenges completed (100%).
 My takeaway: The easiest password for an attacker to steal may be the one a user has already saved. A password manager, MFA and careful download habits work together to make an info stealer's job much harder.
+
+## References
+
+- [NIST — Malware glossary definition](https://csrc.nist.gov/glossary/term/malware)
 
 Personal learning notes from TryHackMe Advent of Cyber 2026 — The Pickpocket.
 

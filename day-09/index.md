@@ -12,6 +12,10 @@ tags:
 
 # Day 09: IDOR and Broken Access Control
 
+## Learning focus
+
+This walkthrough identifies object-level authorization failures and distinguishes authentication from server-side authorization. Encoding an object identifier does not itself prevent an IDOR.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 09  
@@ -268,6 +272,11 @@ The Gazette portal performed authentication but failed to enforce proper authori
 - Authentication and authorisation are different security controls.
 - Server-side permission checks must be performed for every protected resource request.
 - Applications should deny access when the authenticated user does not have permission to view a requested record.
+
+## References
+
+- [OWASP — Insecure Direct Object Reference Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html)
+- [OWASP — Broken Access Control](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
 
 ---
 

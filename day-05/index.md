@@ -12,6 +12,10 @@ tags:
 
 # Day 05: OSINT and PDF Metadata Investigation
 
+## Learning focus
+
+This page follows one OSINT chain from public website discovery through hidden-directory exposure and PDF metadata. It shows how public evidence can support an investigation without turning a metadata field into proof of intent.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 05  
@@ -300,6 +304,11 @@ grep -in "jfrostwood" filename
 - Individually harmless information can become valuable when combined.
 - Organisations should review public information and remove unnecessary document metadata before publishing files.
 - Targeted phishing can be made more convincing using information gathered from public sources.
+
+## References
+
+- [ExifTool Documentation](https://exiftool.org/)
+- [DICOM Standard](https://www.dicomstandard.org/)
 
 ## 9. Advent of Cyber 2026 Progress
 

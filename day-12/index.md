@@ -12,6 +12,10 @@ tags:
 
 # Day 12: Race Conditions in Web Applications
 
+## Learning focus
+
+This walkthrough explains how simultaneous HTTP requests can observe the same backend state before it is updated. The result is interpreted as a concurrency defect, not merely as repeated execution.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 12  
@@ -210,6 +214,10 @@ Design repeated requests for the same logical operation so they do not create ad
 - An application should enforce the one-token-per-report rule on the backend.
 - Atomic operations, database locks, transactions, uniqueness constraints and idempotency controls help prevent duplicate side effects.
 - The AI classifier was not the root cause; the vulnerability was in backend token-generation logic.
+
+## References
+
+- [PortSwigger — Race condition vulnerabilities](https://portswigger.net/web-security/race-conditions)
 
 ---
 

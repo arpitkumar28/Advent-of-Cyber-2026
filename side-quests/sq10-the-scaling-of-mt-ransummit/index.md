@@ -12,6 +12,10 @@ tags:
 
 # SQ10: LDAP, Active Directory and Kerberos Investigation
 
+## Learning focus
+
+This enterprise-style investigation follows evidence across web, broker, Linux and Active Directory boundaries. It also records negative findings so that a service or protocol that was not verified is not turned into a confirmed conclusion.
+
 <p align="center">
 &#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ10" />
 &#x20; <img src="https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge" alt="Insane difficulty" />
@@ -773,7 +777,6 @@ Only add screenshots captured from the actual lab. Redact credentials, session c
 
 - [TryHackMe — SQ10: The Scaling of Mt. Ransummit](https://tryhackme.com/room/sq10-the-scaling-of-mt-ransummit-3d4r)
 - [TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
-- [Community technical reference — SQ10](https://dev.to/weerachaiy/-ctf-write-up-phaasaaaithai-sq10-the-scaling-of-mt-ransummit-2cef)
 - [MITRE ATT&CK — Kerberoasting (T1558.003)](https://attack.mitre.org/techniques/T1558/003/)
 - [MITRE ATT&CK — DCSync (T1003.006)](https://attack.mitre.org/techniques/T1003/006/)
 - [Microsoft — Active Directory Certificate Services](https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/active-directory-certificate-services-overview)

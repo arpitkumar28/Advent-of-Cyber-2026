@@ -12,6 +12,10 @@ tags:
 
 # SQ4: Hand-Me-Down Windows Process Privilege Escalation
 
+## Learning focus
+
+This walkthrough separates crash-dump discovery from Windows service behaviour and unsafe process-handle inheritance. The accepted SYSTEM result is tied to the lab's debug and privilege mechanism rather than licence-key recovery alone.
+
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026 — Cypher Creek SideQuests  
 **Category:** Windows Reverse Engineering  

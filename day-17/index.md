@@ -18,6 +18,10 @@ tags:
 
 # Day 17: JPEG Repair and Digital Forensics
 
+## Learning focus
+
+This investigation separates file-signature repair from metadata interpretation and embedded evidence recovery. Readers should preserve the distinction between a repaired file, an EXIF claim and a verified answer.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-17-blue?style=for-the-badge" alt="Day 17" />

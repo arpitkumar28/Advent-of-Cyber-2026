@@ -12,6 +12,10 @@ tags:
 
 # Day 02: Password Security and Credential Attacks
 
+## Learning focus
+
+This walkthrough separates password-strength concepts from credential reuse and MFA. It is useful for understanding why one stolen password can create multiple login risks and which account controls reduce that impact.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Completion:** 100%  

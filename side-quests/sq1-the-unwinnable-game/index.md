@@ -17,6 +17,10 @@ tags:
 
 # SQ1: The Unwinnable Game Boot-to-Root Walkthrough
 
+## Learning focus
+
+This boot-to-root chain demonstrates why client-side enforcement is insufficient, how command execution created the next foothold and how local enumeration and deterministic credentials led to privileged maintenance access.
+
 > The unwinnable game and the start to SideQuests 2026!
 
 | Challenge Detail | Information |

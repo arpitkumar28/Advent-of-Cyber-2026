@@ -16,6 +16,10 @@ tags:
 
 # Day 16: SSH Brute-Force Detection in Linux Logs
 
+## Learning focus
+
+This walkthrough uses Linux authentication logs to distinguish failed SSH attempts, targeted accounts and the first successful login. The evidence is correlated by source, username and time rather than from one log line alone.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-16-blue?style=for-the-badge" alt="Day 16" />
@@ -639,6 +643,11 @@ These are read-only examples for analysing authentication records on authorised 
 8. Source IP addresses, timestamps, and usernames help establish an incident timeline.
 9. Strong authentication and centralised monitoring improve SSH security.
 10. SOC analysts must preserve evidence and investigate activity after suspected compromise.
+
+## References
+
+- [OpenBSD — sshd_config manual](https://man.openbsd.org/sshd_config)
+- [MITRE ATT&CK — Brute Force](https://attack.mitre.org/techniques/T1110/)
 
 ---
 

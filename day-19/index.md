@@ -23,6 +23,10 @@ tags:
 
 # Day 19: Authorized Security Testing and Rules of Engagement
 
+## Learning focus
+
+This page focuses on the governance behind a security assessment: written authority, scope, objectives, permitted techniques and evidence-led reporting. Authorization is treated as a prerequisite, not a feature of the tools.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-19-blue?style=for-the-badge" alt="Day 19" />
@@ -498,6 +502,10 @@ A good finding should be specific, evidence-backed, and honest about limitations
 8. Restore the system and stop once the agreed proof exists.
 9. A security finding needs evidence, impact, a recommendation, and a limitation.
 10. Never add an out-of-scope production target without explicit written approval.
+
+## References
+
+- [NIST — Technical Guide to Information Security Testing and Assessment](https://csrc.nist.gov/pubs/sp/800/115/final)
 
 ---
 

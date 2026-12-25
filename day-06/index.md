@@ -12,6 +12,10 @@ tags:
 
 # Day 06: hLLM Alone — LLM Security Fundamentals
 
+## Learning focus
+
+This challenge explains next-token prediction, model context and hallucinations, then shows how an LLM assistant can be used to analyse a suspicious email and support security research while still requiring verification.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 06  
@@ -435,6 +439,11 @@ In cybersecurity, blindly trusting AI-generated information can result in incorr
 - Multi-stage prompting helps structure security research.
 - LLM output must be verified before being used for security decisions.
 - AI can support security teams, but human judgement remains important.
+
+## References
+
+- [OWASP — LLM Applications Top 10](https://genai.owasp.org/llm-top-10/)
+- [NIST — Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
 ## 9. Advent of Cyber 2026 Progress
 

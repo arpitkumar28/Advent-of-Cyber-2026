@@ -12,6 +12,10 @@ tags:
 
 # SQ5: Silent Night Memory and Network Forensics
 
+## Learning focus
+
+This investigation correlates memory, a DLL, TLS traffic and encrypted application data. The page distinguishes observed process evidence from key recovery and decryption steps reconstructed during the lab.
+
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026 — Cypher Creek SideQuests  
 **Category:** Digital Forensics  

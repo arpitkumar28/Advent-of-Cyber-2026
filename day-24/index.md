@@ -24,6 +24,10 @@ tags:
 
 # Day 24: Final Cybersecurity Showdown Review
 
+## Learning focus
+
+This is a cross-topic revision challenge, not a replacement for the detailed daily investigations. It tests whether phishing, web, SIEM, Linux, network and cloud concepts can be recognized under final-showdown constraints.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-24-blue?style=for-the-badge" alt="Day 24" />
@@ -458,6 +462,10 @@ Thank you to TryHackMe for the hands-on learning experience.
 **24 days. Four weeks. Four escape routes. One final victory.**
 
 Merry Christmas! 🎄
+
+## References
+
+- [OWASP — Top 10 Web Application Security Risks](https://owasp.org/www-project-top-ten/)
 
 ## Related review write-ups
 

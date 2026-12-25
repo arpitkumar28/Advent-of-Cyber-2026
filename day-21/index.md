@@ -21,6 +21,10 @@ tags:
 
 # Day 21: Linux Privilege Escalation with CVE-2025-32463
 
+## Learning focus
+
+This investigation separates ordinary SUID enumeration from the sudo chroot weakness identified as CVE-2025-32463. The supplied lab exploit is used only to verify the privilege boundary and patch implications.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-21-blue?style=for-the-badge" alt="Day 21" />

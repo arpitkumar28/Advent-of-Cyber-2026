@@ -17,6 +17,10 @@ tags:
 
 # SQ3: Doctors Orders OSINT and DICOM Security
 
+## Learning focus
+
+The investigation moves from publicly visible OSINT evidence into an authorized DICOM environment, command execution and Linux privilege escalation. Each stage explains what evidence established the next trust boundary.
+
 > Help Sheriff Hashley investigate what is happening to Dr. Will and the Cypher Creek Clinic.
 
 | Challenge Detail | Information |

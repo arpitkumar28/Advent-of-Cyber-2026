@@ -15,6 +15,10 @@ tags:
 
 # SQ2: Box Office MP4 and ELF Forensics
 
+## Learning focus
+
+This page shows how to preserve container evidence, locate hidden ELF bytes, reconstruct a binary and validate the recovered executable before relying on its embedded result.
+
 > **The Bandit Yeti sent a video message. Look deep within.**
 
 | Challenge Detail | Information |

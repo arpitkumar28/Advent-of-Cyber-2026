@@ -14,6 +14,10 @@ tags:
 
 # Day 07: Web Page, DNS and HTTP Investigation
 
+## Learning focus
+
+This walkthrough connects browser-rendered HTML, CSS and JavaScript with DNS resolution and HTTP request behaviour. It helps readers distinguish what the browser receives from what the web server processes.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 07  
@@ -364,6 +368,11 @@ The malicious holiday website demonstrated several important security warning si
 4. Its form sent information to a server using POST.
 
 Before submitting information to a website, always verify its domain, purpose and legitimacy.
+
+## References
+
+- [MDN — HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
+- [MDN — DNS overview](https://developer.mozilla.org/en-US/docs/Glossary/DNS)
 
 ## 9. Advent of Cyber 2026 Progress
 

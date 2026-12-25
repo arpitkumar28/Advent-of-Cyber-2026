@@ -12,6 +12,10 @@ tags:
 
 # Day 03: Gone Phishing — Email Threat Investigation
 
+## Learning focus
+
+The room teaches a repeatable email-triage method: verify the sender, inspect the real link destination, identify urgency or manipulation and confirm sensitive requests through a separate trusted channel.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 03  
@@ -121,6 +125,11 @@ THM{wareville_mcskidy_last_line_of_defense}
 - Preview links before opening them.
 - Confirm unexpected or sensitive requests through a separate trusted channel.
 - Do not judge an email only by its appearance or writing quality; verify the sender, destination, and request.
+
+## References
+
+- [CISA — Recognize and Report Phishing](https://www.cisa.gov/audiences/individuals-and-families/recognize-and-report-phishing)
+- [Microsoft — Protect yourself from phishing](https://support.microsoft.com/en-us/windows/protect-yourself-from-phishing-0c7ea947-ba98-3bd9-7184-430e1f860a44)
 
 ## Advent of Cyber 2026 Progress
 

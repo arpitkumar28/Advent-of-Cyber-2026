@@ -12,6 +12,10 @@ tags:
 
 # SQ7: Peak 404 Cryptography and Privilege Escalation
 
+## Learning focus
+
+The red and blue paths show how web, cryptographic and Linux weaknesses lead to separate base-permit findings. The final seven accepted flags should be read as verified checkpoints, not as one continuous exploit claim.
+
 <p align="center">
 &#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%207-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ7" />
 &#x20; <img src="https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge" alt="Hard difficulty" />

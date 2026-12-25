@@ -12,6 +12,10 @@ tags:
 
 # Day 10: SQL Injection and Authentication Bypass
 
+## Learning focus
+
+This page explains how user-controlled SQL syntax can change login-query logic and why parameterized queries keep data values separate from SQL structure.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 10  
@@ -239,6 +243,11 @@ In the challenge payload, the comment prevented the remaining password condition
 - Prepared statements help prevent SQL injection.
 - A Query Preview can expose how an application constructs SQL queries.
 - Secure database interaction is essential for protecting login systems.
+
+## References
+
+- [OWASP — SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+- [OWASP — SQL Injection](https://owasp.org/www-community/attacks/SQL_Injection)
 
 ---
 

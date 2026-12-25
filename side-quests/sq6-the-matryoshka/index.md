@@ -12,6 +12,10 @@ tags:
 
 # SQ6: The Matryoshka SSTI, YAML and Container Security
 
+## Learning focus
+
+This nested investigation explains how an SSTI result, unsafe file ingestion, restricted-shell escape and Docker trust can expose separate boundaries. A shell in one stage is not treated as host compromise without later evidence.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest%206-red?style=for-the-badge" alt="TryHackMe SQ6" />
   <img src="https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge" alt="Hard" />

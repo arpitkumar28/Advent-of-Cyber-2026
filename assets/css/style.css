@@ -44,6 +44,47 @@
   height: auto;
 }
 
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  z-index: 1000;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #0969da;
+  border: 1px solid #0969da;
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.site-nav {
+  border-bottom: 1px solid #d8dee4;
+  background: #f6f8fa;
+  font-size: 14px;
+}
+
+.site-nav .container-lg {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+.site-nav a {
+  font-weight: 600;
+}
+
+.markdown-body a:focus-visible,
+.site-nav a:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #0969da;
+  outline-offset: 3px;
+}
+
 @media (max-width: 768px) {
   .markdown-body {
     font-size: 15px;

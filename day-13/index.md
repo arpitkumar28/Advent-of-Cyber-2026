@@ -13,6 +13,10 @@ tags:
 
 # Day 13: SOC Triage and SIEM Investigation
 
+## Learning focus
+
+This challenge shows why an alert is not automatically an incident finding. The learning objective is to correlate events, compare activity with approved destinations and document a hand-off that preserves uncertainty.
+
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
 > **Day:** 13  

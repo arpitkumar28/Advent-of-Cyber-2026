@@ -20,6 +20,10 @@ tags:
 
 # Day 18: ClickFix and Living-Off-the-Land Detection
 
+## Learning focus
+
+This challenge demonstrates how an apparently ordinary interaction can lead to encoded PowerShell and trusted Windows utilities. Sysmon context is used to distinguish the process chain from an unverified conclusion about intent.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-18-blue?style=for-the-badge" alt="Day 18" />

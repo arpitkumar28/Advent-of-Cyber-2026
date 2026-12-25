@@ -22,6 +22,10 @@ tags:
 
 # Day 23: AWS IAM Role Escalation and Cloud Security
 
+## Learning focus
+
+This walkthrough separates identity, trust and application authorization. It explains which IAM permissions allowed role assumption, how S3 supplied the next evidence and why Lambda then enforced a separate access-code check.
+
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
   <img src="https://img.shields.io/badge/Day-23-blue?style=for-the-badge" alt="Day 23" />
@@ -787,6 +791,11 @@ This challenge has practical relevance to cloud security monitoring and SOC inve
 - AWS Lambda's Test feature allows functions to be invoked with custom JSON events.
 - A successful Lambda invocation does not necessarily mean that the function's business logic granted access.
 - Least privilege, restrictive trust relationships, and activity monitoring help reduce cloud compromise risk.
+
+## References
+
+- [AWS — What is IAM?](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
+- [AWS — Temporary security credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html)
 
 ---
 
