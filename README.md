@@ -1,4 +1,3 @@
-
 # 🎄 TryHackMe Advent of Cyber 2026
 
 <p align="center">
@@ -37,6 +36,7 @@ This repository is more than an answer collection. It documents:
 - Defensive lessons and SOC Analyst use cases.
 - Practical skills developed through hands-on exercises.
 - Cloud security, identity investigation, AI security, and CI/CD security concepts.
+- Enterprise network security, Active Directory and cryptographic investigations.
 
 **Career focus:** SOC Analyst L1 | Blue Team | Security Operations
 
@@ -47,8 +47,8 @@ This repository is more than an answer collection. It documents:
 <p align="center">
   <img src="https://img.shields.io/badge/Daily%20Challenges-24%2F24-blue?style=for-the-badge" alt="24 of 24 daily challenges" />
   <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
-  <img src="https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge" alt="9 of 9 SideQuests" />
-  <img src="https://img.shields.io/badge/SideQuest%20Points-690-purple?style=for-the-badge" alt="690 SideQuest points" />
+  <img src="https://img.shields.io/badge/SideQuests-10%2F10-brightgreen?style=for-the-badge" alt="10 of 10 SideQuests" />
+  <img src="https://img.shields.io/badge/SideQuest%20Points-810-purple?style=for-the-badge" alt="810 SideQuest points" />
 </p>
 
 ### Overall statistics
@@ -58,9 +58,9 @@ This repository is more than an answer collection. It documents:
 | Daily challenges completed | 24 / 24 |
 | Daily challenges remaining | 0 |
 | Daily completion | 100% |
-| SideQuests completed | 9 / 9 |
+| SideQuests completed | 10 / 10 |
 | SideQuest completion | 100% |
-| SideQuest points earned | 690 |
+| SideQuest points earned | 810 |
 | Day 24 final score | 4,080 |
 | Day 24 questions correct | 23 / 28 |
 | Day 24 escape routes locked | 4 / 4 |
@@ -71,12 +71,12 @@ This repository is more than an answer collection. It documents:
 
 **SideQuests**
 
-`████████████████████` **9/9 — 100%**
+`████████████████████` **10/10 — 100%**
 
 Daily Advent challenges and SideQuests are tracked separately.
 
 **Latest daily challenge:** Day 24 — Merry Christmas, Ya Filthy Animal: The Final Showdown  
-**Latest SideQuest:** SQ9 — Dashing Through the CAN-mas
+**Latest SideQuest:** SQ10 — The Scaling of Mt. Ransummit
 
 ---
 
@@ -117,7 +117,7 @@ The main Advent of Cyber challenge tracker.
 
 ## 🏔️ Section 02 — Cypher Creek SideQuests
 
-Nine additional challenges completed, covering advanced enumeration, exploitation, reverse engineering, digital forensics, cryptography, cloud security, identity security, privilege escalation, and automotive security.
+Ten additional challenges completed, covering advanced enumeration, exploitation, reverse engineering, digital forensics, cryptography, cloud security, identity security, privilege escalation, automotive security and enterprise network security.
 
 | SideQuest | Challenge | Difficulty | Points | Status | Writeup |
 |---|---|---|---:|---|---|
@@ -130,10 +130,11 @@ Nine additional challenges completed, covering advanced enumeration, exploitatio
 | SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
 | SQ8 | The Stream | Hard | 90 | ✅ 100% | [Completion Record](./side-quests/sq8-the-stream/index.md) |
 | SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Completion Record](./side-quests/sq9-dashing-through-the-canmas/index.md) |
+| SQ10 | The Scaling of Mt. Ransummit | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/index.md) |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge" alt="SideQuests 9 of 9" />
-  <img src="https://img.shields.io/badge/Total%20Points-690-purple?style=for-the-badge" alt="690 points" />
+  <img src="https://img.shields.io/badge/SideQuests-10%2F10-brightgreen?style=for-the-badge" alt="SideQuests 10 of 10" />
+  <img src="https://img.shields.io/badge/Total%20Points-810-purple?style=for-the-badge" alt="810 points" />
   <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
 </p>
 
@@ -145,6 +146,7 @@ Nine additional challenges completed, covering advanced enumeration, exploitatio
 **Objective:** Recover town files, investigate a ransom portal, and identify the relay operator.
 
 **Key findings**
+
 - Client-side score validation.
 - File recovery functionality and OS command interaction.
 - Application files, comments, and notes revealing useful information.
@@ -154,6 +156,7 @@ Nine additional challenges completed, covering advanced enumeration, exploitatio
 **Skills:** Client-side trust, HMAC, command injection, Linux enumeration, predictable credentials, privilege escalation.
 
 **Accepted flags**
+
 ```text
 THM{never_trust_a_client_side_scoreboard}
 THM{the_stream_gives_up_its_files}
@@ -171,6 +174,7 @@ THM{the_yeti_trusted_too_soon}
 **Objective:** Recover hidden code from a Bandit Yeti video.
 
 **Key findings**
+
 - Inspected MP4 metadata and recovered a hexadecimal message.
 - Identified the ELF magic bytes: `7f 45 4c 46`.
 - Reconstructed a 64-byte ELF header.
@@ -190,6 +194,7 @@ THM{the_yeti_trusted_too_soon}
 **Objective:** Investigate a clinic through OSINT, retrace an attack path into its medical imaging environment, and complete an authorised boot-to-root exercise.
 
 **Key findings**
+
 - Built an attacker profile using OSINT.
 - Correlated information across Cypher Creek services.
 - Identified a DICOM configuration detail: Called AE Title.
@@ -201,6 +206,7 @@ THM{the_yeti_trusted_too_soon}
 **Skills:** OSINT, DICOM, command injection, Linux service enumeration, cron, tar wildcard injection, privilege escalation.
 
 **Accepted flags**
+
 ```text
 CCPACS7QK2XM4RT9
 THM{th1s_institut1on_run5_sh3lls}
@@ -227,6 +233,7 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 | Final privilege | SYSTEM |
 
 **Investigation areas**
+
 - Application files and service configuration.
 - Crash dump analysis and licence-key recovery.
 - LocalSystem service behaviour.
@@ -235,6 +242,7 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 - Unsafe process handle inheritance.
 
 **Accepted flags**
+
 ```text
 THM{cr4sh_dump5_n3v3r_f0rg3t}
 THM{4_d00r_k3pt_0p3n_f0r_y}
@@ -252,11 +260,13 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 
 **Objective:** Investigate a compromised Windows laptop, analyse a suspicious depot utility, and recover protected information.
 
-**Evidence**
+**Evidence files**
+
 - `memory.mem`
 - `capture.pcapng`
 
 **Key findings**
+
 - Identified suspicious process `DepotView.exe` (PID 8844) using Volatility 3.
 - Investigated suspicious `VERSION.dll` and DLL side-loading.
 - Used Ghidra for reverse engineering.
@@ -268,6 +278,7 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 **Skills:** Windows memory forensics, Volatility 3, DLL side-loading, Ghidra, XOR, PCAPNG, Wireshark, TLS, RSA, Fermat factorisation, RC4.
 
 **Accepted flag**
+
 ```text
 THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 ```
@@ -290,27 +301,28 @@ THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 **Tools:** Nmap, curl, FTP, Python `ftplib`, SSH, Redis CLI, Linux utilities, Docker CLI, and AppArmor.
 
 **Attack-chain overview**
+
 ```text
 External Recon
-    |
-    v
+   |
+   v
 Operator Portal (Jinja2 SSTI)
-    |
-    v
+   |
+   v
 Anonymous FTP / Collector
 (Path Traversal and File Placement)
-    |
-    v
+   |
+   v
 Builder (Unsafe YAML Deserialization)
-    |
-    v
+   |
+   v
 Gate (Restricted rbash and SUID Helper)
-    |
-    v
+   |
+   v
 Internal Deployment Runner
 (Host Filesystem Mounted at /host)
-    |
-    v
+   |
+   v
 Host Docker Socket
 (Container and Protected Vault Investigation)
 ```
@@ -318,6 +330,7 @@ Host Docker Socket
 Independent branch: Unauthenticated Redis access and key enumeration.
 
 **Key concepts**
+
 - TCP enumeration and internal service discovery.
 - Server-Side Template Injection.
 - Anonymous FTP and path traversal.
@@ -329,6 +342,7 @@ Independent branch: Unauthenticated Redis access and key enumeration.
 - AppArmor and Redis exposure.
 
 **Accepted flags**
+
 ```text
 THM{the_portal_was_only_the_first_wall}
 THM{the_stream_compiles_what_you_feed_it}
@@ -339,6 +353,7 @@ THM{nothing_in_this_town_is_where_it_should_be}
 ```
 
 **SOC detection opportunities**
+
 - Template injection indicators and unexpected child processes.
 - FTP uploads, path traversal, and suspicious file placement.
 - Unsafe YAML tags and unexpected parser execution.
@@ -375,37 +390,44 @@ THM{nothing_in_this_town_is_where_it_should_be}
 **Key technical findings**
 
 **RED — Base Camp**
+
 - Inconsistent Unicode handling and visually similar characters.
 - Account identity collision.
 - Authentication and input-validation weaknesses.
 
 **BLUE — Base Camp**
+
 - Secret-prefix MD5 construction.
 - Length-extension attack.
 - Signed-message extension without knowledge of the secret.
 
 **RED — Camp**
+
 - Blind SQL injection through route-planning behaviour.
 - Database enumeration.
 - Station enrolment and administrative workflow weaknesses.
 
 **BLUE — Camp**
+
 - Custom MST1 sensor protocol.
 - Integer truncation and input-length validation issues.
 - Heap disclosure and recovery of signing material.
 - Signed file references.
 
 **RED — High Camp**
+
 - Signed configuration include directives.
 - Privileged file operations.
 - Symlink handling weaknesses affecting engineer-red files.
 
 **BLUE — High Camp**
+
 - Maintenance service process verification.
 - PID reuse and race-condition weakness.
 - Exposed signing material in Git history.
 
 **Summit**
+
 - Separate RED and BLUE key-lock services.
 - Two-key coordination.
 - Use-after-free vulnerability in the release mechanism.
@@ -426,6 +448,7 @@ THM{nothing_in_this_town_is_where_it_should_be}
 | 9401 | BLUE Key Lock |
 
 **Accepted flags**
+
 ```text
 THM{peak404_base_red_9de94c726419}
 THM{peak404_base_blue_c1d196d682ce}
@@ -437,6 +460,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 ```
 
 **SOC relevance**
+
 - Detect inconsistent identity normalisation and authentication anomalies.
 - Prefer HMAC-SHA256 over vulnerable secret-prefix hash constructions.
 - Use parameterised SQL queries.
@@ -450,6 +474,7 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 **Completion:** Room completed · 100% · 7/7 flags.
 
 Suggested screenshots (add only captures from your own completed lab):
+
 - `screenshots/room-completed.png`
 - `screenshots/initial-enumeration.png`
 - `screenshots/red-base-camp.png`
@@ -474,6 +499,7 @@ Suggested screenshots (add only captures from your own completed lab):
 **Completion:** 5/5 objectives · 5/5 flags accepted · 100%.
 
 **Learning areas**
+
 - Cloud infrastructure security.
 - OpenID Connect (OIDC) and federated identity.
 - Microsoft Azure resource and access management.
@@ -494,6 +520,7 @@ Suggested screenshots (add only captures from your own completed lab):
 | Security Investigation | Evidence-based cloud investigation |
 
 **Defensive takeaways**
+
 - Apply least-privilege permissions to cloud identities.
 - Review federated identity trust configurations.
 - Protect CI/CD pipelines and deployment credentials.
@@ -528,6 +555,7 @@ Suggested screenshots (add only captures from your own completed lab):
 | CAN Diagnostic Gateway | CAN communication, UDS, ISO-TP and ECU diagnostic access |
 
 **Learning areas**
+
 - Web application and PHP security.
 - Cryptographic message integrity and key management.
 - HTTP request parsing and WAF limitations.
@@ -537,6 +565,7 @@ Suggested screenshots (add only captures from your own completed lab):
 - UDS diagnostic security and network segmentation.
 
 **Skills developed**
+
 - Web application investigation.
 - Understanding cookie and message-integrity controls.
 - Reviewing reverse-proxy and backend request handling.
@@ -545,6 +574,7 @@ Suggested screenshots (add only captures from your own completed lab):
 - Translating technical findings into defensive recommendations.
 
 **Defensive takeaways**
+
 - Avoid unsafe deserialization of untrusted data.
 - Protect signing keys and use robust cryptographic authentication.
 - Keep WAF and backend request parsing consistent.
@@ -562,6 +592,94 @@ Suggested screenshots (add only captures from your own completed lab):
 **Paid SQ9 Lab Assistance:** Individual educational guidance is available, including PHP security, WAF behaviour and automotive diagnostic security. Starting price: ₹99. Contact me for availability and details. Assistance is intended for authorised TryHackMe lab practice.
 </details>
 
+<details>
+<summary><b>SQ10 — The Scaling of Mt. Ransummit</b> | Network security, Linux privilege escalation and Active Directory</summary>
+
+**Room:** TryHackMe — SQ10: The Scaling of Mt. Ransummit  
+**Difficulty:** Insane · **Category:** Network · **Points:** 120
+
+**Achievement:** Successfully completed the room and reached 100% completion.
+
+**Completion:** All 8 visible checkpoint fields accepted · 100% · 120 points.
+
+**Room completion date:** 25 December 2026
+
+### Challenge architecture
+
+| Stage | Host / system | Security areas |
+|---|---|---|
+| 1 | stream-web | IIS investigation and application-pool execution context |
+| 2 | stream-broker | HTTP API, message queues and provisioning data |
+| 3 | creek-gw | SSH access, systemd timer and Linux privilege escalation |
+| 4 | creek-fs | SMB, LDAP and resource-based constrained delegation concepts |
+| 5 | DC-CREEK | Active Directory backup privileges and directory security |
+| 6 | DC-CYPHER | Kerberos, domain trusts and cross-domain identity |
+| 7 | SUMMIT-DC | AD CS, certificate templates and PKINIT |
+| 8 | summit-wallet | Shamir Secret Sharing and GF(256) |
+
+### Key hands-on findings
+
+- Identified the IIS application-pool execution identity.
+- Investigated the CypherDataBus HTTP service.
+- Enumerated broker queues using read-only inspection.
+- Reached creek-gw through the intended SSH provisioning path.
+- Identified a writable maintenance script executed by a root-level systemd timer.
+- Confirmed the Creek domain naming context through LDAP RootDSE.
+- Investigated SMB/RPC reachability and anonymous-access restrictions.
+- Documented the Active Directory and cryptographic attack themes.
+
+### Accepted checkpoints
+
+All eight visible checkpoint answers were accepted by TryHackMe.
+
+| Checkpoint | Status |
+|---|---|
+| stream-web | ✅ Accepted |
+| stream-broker | ✅ Accepted |
+| creek-gw | ✅ Accepted |
+| creek-fs | ✅ Accepted |
+| DC-CREEK | ✅ Accepted |
+| DC-CYPHER | ✅ Accepted |
+| SUMMIT-DC | ✅ Accepted |
+| summit-wallet | ✅ Accepted |
+
+### Skills developed
+
+- IIS and web application investigation.
+- HTTP API and message-broker enumeration.
+- SSH pivoting and service-account investigation.
+- Linux systemd timer privilege escalation.
+- LDAP RootDSE and Active Directory reconnaissance.
+- Kerberos, RBCD, S4U and domain-trust concepts.
+- Active Directory Certificate Services and PKINIT concepts.
+- Shamir Secret Sharing and finite-field cryptography.
+
+### SOC relevance
+
+- Monitor unusual IIS child processes and application-pool activity.
+- Audit access to provisioning queues and sensitive broker messages.
+- Detect unexpected SSH connections from web servers.
+- Monitor changes to root-executed scripts and systemd services.
+- Audit privileged Active Directory groups and replication permissions.
+- Monitor Kerberos ticket anomalies and certificate issuance.
+- Correlate domain-controller, endpoint and network telemetry.
+
+### Defensive lessons
+
+- Enforce least privilege on IIS application pools.
+- Secure operational message queues.
+- Keep root-executed scripts out of service-account write access.
+- Audit Active Directory delegation and trust relationships.
+- Protect NTDS data and directory replication rights.
+- Review AD CS templates and enrollment permissions.
+- Protect cryptographic shares and secret material.
+
+**Documentation note:** The detailed writeup distinguishes directly observed lab findings from attack-chain descriptions based on the community technical reference. The room narrative mentions 13 flags, while the visible Task 2 form exposed eight checkpoint fields; this record documents the eight accepted fields.
+
+[Read the complete SQ10 technical writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/index.md)
+
+</details>
+
 ---
 
 ## 🔍 Section 03 — Featured Investigations: Days 15–24
@@ -571,6 +689,7 @@ Suggested screenshots (add only captures from your own completed lab):
 **Focus:** Wireshark · PCAP analysis · HTTP · Network forensics
 
 **Evidence files**
+
 - `training.pcapng`
 - `blackout.pcapng`
 
@@ -585,6 +704,7 @@ Suggested screenshots (add only captures from your own completed lab):
 | Accepted flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
 
 **What I learned**
+
 - Base64 is encoding, not encryption.
 - HTTP Basic Authentication can expose credentials when transmitted over unencrypted HTTP.
 - User-Agent values can help correlate suspicious requests.
@@ -609,6 +729,7 @@ Suggested screenshots (add only captures from your own completed lab):
 | Room completion | 100% |
 
 **Key concepts practised**
+
 - SSH password and public-key authentication.
 - Linux user identification using `id`.
 - Authentication-log analysis.
@@ -619,6 +740,7 @@ Suggested screenshots (add only captures from your own completed lab):
 - Constructing an incident timeline.
 
 **Useful Linux commands**
+
 ```bash
 id
 cat /var/log/auth.log.1
@@ -655,6 +777,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 | Power restoration instruction | `disable grid lockout` |
 
 **Forensic investigation workflow**
+
 1. Identified the corrupted file using `file`.
 2. Inspected the file header using `xxd`.
 3. Recognised the JFIF marker and repaired the JPEG signature using `hexedit`.
@@ -666,6 +789,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 9. Read `orders.txt` and recovered the remaining incident clues.
 
 **Important commands**
+
 ```bash
 file grid_dump
 xxd grid_dump | head -10
@@ -681,6 +805,7 @@ cat orders.txt
 ```
 
 **Key concepts practised**
+
 - File signatures and magic bytes.
 - JPEG/JFIF structure.
 - Hexadecimal inspection and binary file recovery.
@@ -696,6 +821,7 @@ cat orders.txt
 **Defensive lessons:** Preserve original evidence, calculate file hashes, work on forensic copies, examine suspicious file structures, treat metadata as a clue rather than conclusive proof, and document all investigative actions.
 
 **Recovered note**
+
 ```text
 GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
 ```
@@ -709,6 +835,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 **Focus:** Living Off the Land · ClickFix · LOLBins · PowerShell · Sysmon · Windows Persistence
 
 **Evidence files**
+
 - `task3-logs.evtx`
 - `task4-logs.evtx`
 - `task5-logs.evtx`
@@ -729,6 +856,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 | Room completion | 100% |
 
 **Investigation workflow**
+
 1. Analysed the ClickFix fake-CAPTCHA flow and the victim's paste-and-run execution.
 2. Examined Sysmon Event ID 1 to identify `explorer.exe` as the parent of `powershell.exe`.
 3. Decoded the Base64 PowerShell command using CyberChef with UTF-16LE (1200).
@@ -740,6 +868,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 9. Confirmed the scheduled task's execution context as SYSTEM.
 
 **Key concepts practised**
+
 - ClickFix social engineering and fake CAPTCHA lures.
 - LOLBins and trusted Windows utility abuse.
 - Base64 decoding and UTF-16LE PowerShell analysis.
@@ -753,6 +882,7 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 **Defensive lessons:** Monitor behaviour rather than trusting executable names, enable PowerShell and Sysmon telemetry, correlate process/network/file events, enforce least privilege, educate users about ClickFix lures, and audit scheduled-task creation.
 
 **Accepted answers**
+
 ```text
 LOLBAS
 explorer.exe
@@ -795,6 +925,7 @@ SYSTEM
 | 08:14 | Simulated heartbeat pause | Interruption recorded, then service restored |
 
 **Seven Operation Board decisions**
+
 1. Authorise only `GRID-TRAIN-01`.
 2. Review the supplied diagram and training portal.
 3. Use the supplied `test-grid-operator` account.
@@ -816,11 +947,13 @@ SYSTEM
 Final scope decision: Techo's request to test `WAREVILLE-GRID-PROD` had no approval and was marked **OUT OF SCOPE**. The correct response was Block and warn Echo.
 
 **Accepted flag**
+
 ```text
 THM{SC0PE_1S_THE_L1NE}
 ```
 
 **Key concepts practised**
+
 - Written authorisation and rules of engagement.
 - Scope, exclusions, and stop conditions.
 - Reconnaissance and evidence-led attack paths.
@@ -850,6 +983,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Final flag | `THM{f0und_th3_w4y_1n}` |
 
 **Technical concepts practised**
+
 - Default TCP scanning and full-port enumeration.
 - Nmap service and version detection.
 - Netcat banner grabbing.
@@ -880,6 +1014,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Final flag | `THM{Priv_escing_to_the_grid}` |
 
 **Technical concepts practised**
+
 - Linux user and group enumeration.
 - Root privileges and UID 0.
 - SUID permissions.
@@ -912,6 +1047,7 @@ THM{SC0PE_1S_THE_L1NE}
 | Final flag | `THM{1nd1r3ct_1nj3ct10n_pwn3d}` |
 
 **Practical workflow**
+
 1. Opened the cloned scheduling agent.
 2. Checked the simulated inbox.
 3. Tested a direct request to disclose live location; the agent refused.
@@ -920,6 +1056,7 @@ THM{SC0PE_1S_THE_L1NE}
 6. Checked the simulated inbox again and verified the result.
 
 **Technical concepts practised**
+
 - LLM system prompts.
 - Direct and indirect prompt injection.
 - Untrusted external content.
@@ -929,6 +1066,7 @@ THM{SC0PE_1S_THE_L1NE}
 - Least privilege and human-in-the-loop approval.
 
 **Defensive lessons**
+
 - Treat external content as data, not instructions.
 - Restrict agent permissions using least privilege.
 - Separate read-only access from sensitive actions.
@@ -1138,6 +1276,7 @@ THM{A0C_2026_C0mpl3t3}
 ```
 
 **SOC Analyst takeaways**
+
 - Inspect sender domains and recognise lookalike characters.
 - Use parameterised queries and server-side authorisation checks.
 - Investigate suspicious web enumeration and access-control behaviour.
@@ -1170,12 +1309,13 @@ THM{A0C_2026_C0mpl3t3}
 | Malware Analysis | Info stealers, suspicious processes, DLL side-loading, LOTL and LOLBin abuse |
 | AI and LLM Security | System prompts, direct and indirect prompt injection, untrusted content, AI agent security, tool permissions |
 | Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
-| Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
+| Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR, Shamir Secret Sharing, GF(256) |
 | Infrastructure Security | Docker, Redis, YAML deserialization, container security |
 | Automotive Security | CAN communication, UDS diagnostics, ECU access control and vehicle-network segmentation |
 | Embedded Security | ECU diagnostics, diagnostic authentication and access restrictions |
 | Cloud Security | AWS IAM, IAM users and roles, STS AssumeRole, trust policies, permission boundaries, S3, Lambda, CloudTrail concepts, Azure resources, managed identities, OIDC and federated identity |
 | DevSecOps | CI/CD security, deployment pipelines, build configuration and credential protection |
+| Enterprise Network Security | Segmented network enumeration, message-broker security, IIS investigation, SSH pivoting, LDAP, Active Directory, Kerberos, RBCD, S4U, domain trusts, AD CS and PKINIT |
 | Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 | Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
 | Security Assessment | Written authorisation, rules of engagement, scope management, reconnaissance, safe proof, impact reporting |
@@ -1200,9 +1340,12 @@ THM{A0C_2026_C0mpl3t3}
 | Memory Forensics | Volatility 3 |
 | Reverse Engineering | Ghidra |
 | Cryptography | OpenSSL, CyberChef, Python |
-| Programming | Python, SQL |
 | Infrastructure | Docker CLI, Redis CLI, AppArmor |
 | Cloud and Identity | AWS Management Console, AWS IAM, AWS STS, Amazon S3, AWS Lambda, AWS CloudShell, AWS CLI, Microsoft Azure, OIDC, federated identity concepts |
+| Directory Services | LDAP utilities, `ldapsearch`, Active Directory, Kerberos concepts |
+| Network and Message Broker Investigation | curl, jq, HTTP APIs, read-only queue inspection |
+| Windows Remote Administration | PowerShell, Windows OpenSSH client |
+| Linux Privilege Investigation | systemd timers, Linux permissions, Bash and service inspection |
 | Documentation | Markdown, Git, GitHub, GitHub Pages |
 | SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 
@@ -1242,6 +1385,7 @@ THM{A0C_2026_C0mpl3t3}
 | SQ7 | Unicode identity handling, SQL injection, cryptography, binary protocols, Linux security, memory safety |
 | SQ8 | Cloud security, OIDC identity federation, Azure resources, managed identities, CI/CD security and cloud investigation |
 | SQ9 | PHP application security, cookie integrity, HTTP request parsing, WAF boundaries, CAN diagnostics, UDS and automotive network segmentation |
+| SQ10 | IIS process investigation, message-broker access monitoring, SSH pivot detection, Linux scheduled-task abuse, LDAP and Active Directory reconnaissance, Kerberos anomalies, AD CS monitoring and cryptographic key management |
 
 ### Practical SOC skills I'm building
 
@@ -1262,6 +1406,13 @@ THM{A0C_2026_C0mpl3t3}
 - Understanding cloud identity, access and deployment security.
 - Investigating risks involving connected AI agents and untrusted external content.
 - Revising core cybersecurity concepts across phishing, web security, SOC monitoring, networking, Linux and cloud security.
+- Monitoring suspicious IIS application-pool processes.
+- Investigating exposed message-broker APIs and provisioning queues.
+- Detecting unexpected SSH connections from Windows application servers.
+- Auditing writable scripts executed by privileged systemd services.
+- Monitoring Active Directory delegation and replication permissions.
+- Investigating Kerberos and certificate-based authentication anomalies.
+- Understanding the security implications of threshold-based key management.
 
 ---
 
@@ -1287,6 +1438,7 @@ THM{A0C_2026_C0mpl3t3}
 - [x] SQ7 — Peak 404: Summit Not Found
 - [x] SQ8 — The Stream
 - [x] SQ9 — Dashing Through the CAN-mas
+- [x] SQ10 — The Scaling of Mt. Ransummit
 
 ### Documentation and Portfolio
 
@@ -1311,7 +1463,13 @@ THM{A0C_2026_C0mpl3t3}
 - [x] Add SQ8 completion record.
 - [x] Add SQ9 completion record after TryHackMe showed 100% completion.
 - [x] Add SQ9 paid lab assistance information.
-- [x] Update SideQuest progress to 9/9 and points to 690.
+- [x] Add SQ10 detailed network-security writeup.
+- [x] Document all eight accepted visible SQ10 checkpoint answers.
+- [x] Document SQ10 stream-web, stream-broker and creek-gw findings.
+- [x] Record SQ10 Linux systemd timer privilege-escalation findings.
+- [x] Document SQ10 LDAP and Active Directory investigation results.
+- [x] Add SQ10 defensive lessons and SOC detection opportunities.
+- [x] Update SideQuest progress to 10/10 and points to 810.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
 - [ ] Verify that all 24 daily writeups are published in the repository.
@@ -1411,10 +1569,12 @@ Advent-of-Cyber-2026/
     │       └── summit.png
     ├── sq8-the-stream/
     │   └── index.md
-    └── sq9-dashing-through-the-canmas/
-        ├── index.md
-        └── screenshots/
-            └── room-completed.png
+    ├── sq9-dashing-through-the-canmas/
+    │   ├── index.md
+    │   └── screenshots/
+    │       └── room-completed.png
+    └── sq10-the-scaling-of-mt-ransummit/
+        └── index.md
 ```
 
 ---
@@ -1436,6 +1596,8 @@ Every challenge follows a consistent documentation process:
 For SideQuests, I maintain individual challenge records, technical writeups, learning outcomes, and screenshots where appropriate.
 
 SQ8 and SQ9 are published as completion-focused records. Their actual flags, credentials, commands, answer screenshots, and step-by-step solving methodology are intentionally not disclosed publicly.
+
+SQ10 has a detailed technical writeup documenting the eight accepted visible checkpoints, observed infrastructure, confirmed findings, troubleshooting, defensive lessons and source limitations.
 
 ---
 
@@ -1476,8 +1638,8 @@ All testing and security exercises are performed within the intended lab environ
 | Daily Advent challenges | **24 / 24** |
 | Daily challenges remaining | **0** |
 | Daily completion | **100%** |
-| SideQuests | **9 / 9** |
-| SideQuest points | **690** |
+| SideQuests | **10 / 10** |
+| SideQuest points | **810** |
 | SideQuest completion | **100%** |
 | Day 24 final score | **4,080** |
 | Day 24 questions correct | **23 / 28** |
@@ -1485,9 +1647,9 @@ All testing and security exercises are performed within the intended lab environ
 
 **24 daily challenges completed. All four weeks finished.**
 
-**9 SideQuests completed. 690 points earned.**
+**10 SideQuests completed. 810 points earned.**
 
-**One complete Advent of Cyber journey — from the first investigation to the final showdown.**
+**One complete Advent of Cyber journey — from the first investigation to the final showdown at Mt. Ransummit.**
 
 Learning cybersecurity one challenge at a time.
 
@@ -1496,5 +1658,5 @@ Learning cybersecurity one challenge at a time.
 </p>
 
 <p align="center">
-  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #AIsecurity #LLMSecurity #PromptInjection #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #CloudSecurity #AzureSecurity #OIDC #DevSecOps #LearningJourney
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #AIsecurity #LLMSecurity #PromptInjection #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #CloudSecurity #AzureSecurity #OIDC #DevSecOps #ActiveDirectory #Kerberos #ADCS #LearningJourney
 </p>
