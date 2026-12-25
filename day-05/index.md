@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 05: Open House"
+description: "OSINT walkthrough covering website enumeration, PDF metadata, username investigation and phishing awareness."
+permalink: /day-05/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "OSINT"
+  - "PDF Metadata"
+  - "Website Enumeration"
+---
+
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 05: Open House
 
 > **Platform:** TryHackMe  

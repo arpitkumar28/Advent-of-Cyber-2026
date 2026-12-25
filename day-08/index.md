@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 08: Behind Every Door"
+description: "Web enumeration walkthrough covering Gobuster, hidden directories, exposed configuration files and CMS authentication."
+permalink: /day-08/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Web Enumeration"
+  - "Gobuster"
+  - "Directory Discovery"
+---
+
 # 🚪 TryHackMe Advent of Cyber 2026 — Day 08: Behind Every Door
 
 > **Platform:** TryHackMe  

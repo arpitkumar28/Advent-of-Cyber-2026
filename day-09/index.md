@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 09: Next Door Neighbour"
+description: "IDOR walkthrough covering insecure direct object references, broken access control and account enumeration."
+permalink: /day-09/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "IDOR"
+  - "Broken Access Control"
+  - "Web Security"
+---
+
 # 🏠 TryHackMe Advent of Cyber 2026 — Day 09: Next Door Neighbour
 
 > **Platform:** TryHackMe  

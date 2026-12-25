@@ -1,6 +1,13 @@
 ---
-title: "Day 01 — Who's Home? | Advent of Cyber 2026"
+title: "TryHackMe Advent of Cyber 2026 Day 01: Who's Home?"
+description: "Windows account investigation covering user enumeration, administrator membership and Security Event IDs 4720 and 4624."
 permalink: /day-01/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Windows Security"
+  - "Windows Event Logs"
+  - "Account Investigation"
 ---
 
 # 🎄 Day 01 — Who's Home?

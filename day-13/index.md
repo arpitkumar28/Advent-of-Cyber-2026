@@ -1,4 +1,15 @@
-
+---
+title: "TryHackMe Advent of Cyber 2026 Day 13: Neighbourhood Watch"
+description: "SOC fundamentals covering SIEM, log collection, alert triage, incident investigation and analyst hand-offs."
+permalink: /day-13/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "SOC"
+  - "SIEM"
+  - "Incident Response"
+  - "Blue Team"
+---
 
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 13: Neighbourhood Watch
 

@@ -1,12 +1,24 @@
+---
+title: "TryHackMe SQ7: Peak 404: Summit Not Found | Advent of Cyber 2026"
+description: "Seven-flag walkthrough covering web security, cryptography, Linux, binary exploitation and privilege escalation."
+permalink: /side-quests/sq7-peak-404/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Boot2Root"
+---
+
 # 🏔️ SQ7 — Peak 404: Summit Not Found | TryHackMe Advent of Cyber 2026
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-SideQuest%207-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-SideQuest%207-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe SQ7" />
-&#x20; \<img src="[https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge](https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge)" alt="Hard difficulty" />
-&#x20; \<img src="[https://img.shields.io/badge/Category-Boot2Root-blue?style=for-the-badge](https://img.shields.io/badge/Category-Boot2Root-blue?style=for-the-badge)" alt="Boot2Root" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" alt="Completed" />
-&#x20; \<img src="[https://img.shields.io/badge/Flags-7%2F7-brightgreen?style=for-the-badge](https://img.shields.io/badge/Flags-7%2F7-brightgreen?style=for-the-badge)" alt="Seven flags captured" />
-\</p>
+<p align="center">
+&#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%207-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ7" />
+&#x20; <img src="https://img.shields.io/badge/Difficulty-Hard-orange?style=for-the-badge" alt="Hard difficulty" />
+&#x20; <img src="https://img.shields.io/badge/Category-Boot2Root-blue?style=for-the-badge" alt="Boot2Root" />
+&#x20; <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed" />
+&#x20; <img src="https://img.shields.io/badge/Flags-7%2F7-brightgreen?style=for-the-badge" alt="Seven flags captured" />
+</p>
 
 > Two climbers. Two paths. One dark beacon.
 >
@@ -28,7 +40,7 @@
 | Flags               | 7/7                                                                          |
 | Investigation Areas | Web Security, Cryptography, Linux, Binary Exploitation, Privilege Escalation |
 
-**Room:** [https://tryhackme.com/room/sq7-peak404-hb8ahdfo](https://tryhackme.com/room/sq7-peak404-hb8ahdfo)
+**Room:** https://tryhackme.com/room/sq7-peak404-hb8ahdfo
 
 ---
 
@@ -560,8 +572,8 @@ All seven flags were successfully submitted and accepted by TryHackMe.
 |  6 | High Camp BLUE — engineer-blue | `THM{peak404_blue_rope_engineer_e30359c97d46}`   |
 |  7 | Summit                         | `THM{peak404_twin_anchor_released_82f673c3aa20}` |
 
-\<details>
-\<summary>🔐 Click to reveal all seven flags\</summary>
+<details>
+<summary>🔐 Click to reveal all seven flags</summary>
 
 ```text
 THM{peak404_base_red_9de94c726419}
@@ -573,7 +585,7 @@ THM{peak404_blue_rope_engineer_e30359c97d46}
 THM{peak404_twin_anchor_released_82f673c3aa20}
 ```
 
-\</details>
+</details>
 
 **Final Result: 7/7 Flags — 100% Completion — 90 Points.**
 
@@ -710,7 +722,7 @@ This challenge strengthened my understanding of practical penetration testing, v
 
 # ✅ 17. Completion Summary
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/SQ7-Peak%20404-red?style=for-the-badge](https://img.shields.io/badge/SQ7-Peak%20404-red?style=for-the-badge)" alt="SQ7 Peak 404" />   \<img src="[https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge](https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge)" alt="100 percent" />   \<img src="[https://img.shields.io/badge/Flags-7%2F7-success?style=for-the-badge](https://img.shields.io/badge/Flags-7%2F7-success?style=for-the-badge)" alt="7 of 7 flags" />   \<img src="[https://img.shields.io/badge/Points-90-purple?style=for-the-badge](https://img.shields.io/badge/Points-90-purple?style=for-the-badge)" alt="90 points" /> \</p>
+<p align="center">   <img src="https://img.shields.io/badge/SQ7-Peak%20404-red?style=for-the-badge" alt="SQ7 Peak 404" />   <img src="https://img.shields.io/badge/Completion-100%25-brightgreen?style=for-the-badge" alt="100 percent" />   <img src="https://img.shields.io/badge/Flags-7%2F7-success?style=for-the-badge" alt="7 of 7 flags" />   <img src="https://img.shields.io/badge/Points-90-purple?style=for-the-badge" alt="90 points" /> </p>
 
 | Achievement      | Result     |
 | ---------------- | ---------- |
@@ -778,6 +790,6 @@ Do not test these techniques against systems without explicit permission.
 
 ---
 
-\<p align="center">   \<b>🏔️ Peak 404 — All Seven Flags Recovered!\</b>   \<br />   Learn by building. Understand by breaking. Improve by securing. 🔐 \</p>
+<p align="center">   <b>🏔️ Peak 404 — All Seven Flags Recovered!</b>   <br />   Learn by building. Understand by breaking. Improve by securing. 🔐 </p>
 
-\<p align="center">   #TryHackMe #AdventOfCyber2026 #Peak404 #CyberSecurity #EthicalHacking #WebSecurity #LinuxSecurity #Cryptography #BinaryExploitation #SOCAnalyst #BlueTeam \</p>
+<p align="center">   #TryHackMe #AdventOfCyber2026 #Peak404 #CyberSecurity #EthicalHacking #WebSecurity #LinuxSecurity #Cryptography #BinaryExploitation #SOCAnalyst #BlueTeam </p>

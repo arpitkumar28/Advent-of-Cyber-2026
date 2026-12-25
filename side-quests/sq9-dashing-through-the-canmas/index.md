@@ -1,8 +1,13 @@
-
-
 ---
-title: "TryHackMe Side Quest 9: Dashing Through the CAN-mas | PHP, WAF and CAN Security"
-description: "Detailed SQ9 walkthrough covering PeakBoard SQL injection, stored PHP execution, privilege escalation, Creek Fleet Registry WAF bypass, SQLite extraction, CAN-over-TCP, ISO-TP, UDS and all three flags."
+title: "TryHackMe SQ9: Dashing Through the CAN-mas | Advent of Cyber 2026"
+description: "Walkthrough covering PHP security, SQL injection, WAF request parsing, CAN-over-TCP, ISO-TP and UDS diagnostics."
+permalink: /side-quests/sq9-dashing-through-the-canmas/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Automotive Security"
 ---
 
 # SQ9 — Dashing Through the CAN-mas

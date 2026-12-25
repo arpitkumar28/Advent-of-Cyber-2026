@@ -1,8 +1,13 @@
-
-
 ---
-title: "TryHackMe Side Quest 8: The Stream | AI and Cloud Security"
-description: "Detailed SQ8 walkthrough covering AI prompt injection, Gitea, OIDC federation, Azure deployment history, contractor onboarding, Azure DevOps, AWS role trust, EBS snapshot recovery and all five flags."
+title: "TryHackMe SQ8: The Stream | Advent of Cyber 2026"
+description: "Cloud and AI security walkthrough covering prompt injection, OIDC federation, Azure, CI/CD, AWS trust and snapshot recovery."
+permalink: /side-quests/sq8-the-stream/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "AI and Cloud Security"
 ---
 
 # SQ8 — The Stream

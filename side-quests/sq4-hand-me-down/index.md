@@ -1,3 +1,15 @@
+---
+title: "TryHackMe SQ4: Hand-Me-Down | Advent of Cyber 2026"
+description: "Windows reverse-engineering walkthrough covering crash dumps, process handles, service investigation and privilege boundaries."
+permalink: /side-quests/sq4-hand-me-down/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Windows Security"
+---
+
 # SQ4 — Hand-Me-Down
 
 **Platform:** TryHackMe  

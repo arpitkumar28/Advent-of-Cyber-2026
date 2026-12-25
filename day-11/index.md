@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 11: Say the Magic Words"
+description: "Prompt-injection walkthrough covering LLM security, direct and indirect prompt injection and system prompts."
+permalink: /day-11/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Prompt Injection"
+  - "LLM Security"
+  - "AI Security"
+---
+
 # 🧠 TryHackMe Advent of Cyber 2026 — Day 11: Say the Magic Words
 
 > **Platform:** TryHackMe  

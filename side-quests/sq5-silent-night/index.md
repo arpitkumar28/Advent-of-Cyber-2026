@@ -1,3 +1,15 @@
+---
+title: "TryHackMe SQ5: Silent Night | Advent of Cyber 2026"
+description: "Digital-forensics walkthrough covering memory analysis, DLL side-loading, reverse engineering, TLS investigation and RC4."
+permalink: /side-quests/sq5-silent-night/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Digital Forensics"
+---
+
 # SQ5 — Silent Night
 
 **Platform:** TryHackMe  

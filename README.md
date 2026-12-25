@@ -128,8 +128,8 @@ Ten additional challenges completed, covering advanced enumeration, exploitation
 | SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md) |
 | SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md) |
 | SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
-| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Completion Record](./side-quests/sq8-the-stream/index.md) |
-| SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Completion Record](./side-quests/sq9-dashing-through-the-canmas/index.md) |
+| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Detailed Writeup](./side-quests/sq8-the-stream/index.md) |
+| SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq9-dashing-through-the-canmas/index.md) |
 | SQ10 | The Scaling of Mt. Ransummit | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/index.md) |
 
 <p align="center">
@@ -529,11 +529,10 @@ Suggested screenshots (add only captures from your own completed lab):
 - Secure infrastructure and deployment configurations.
 - Verify trust relationships between connected services.
 
-**Public documentation policy:** This is a completion-only achievement record. Actual flags, credentials, tokens, answer screenshots, terminal commands and step-by-step solving methodology are intentionally not published.
+**Public documentation policy:** The linked page contains the detailed investigation, accepted challenge flags, technical findings and defensive lessons.
 
-[View SQ8 completion record](./side-quests/sq8-the-stream/index.md)
+[Read the detailed SQ8 technical write-up](./side-quests/sq8-the-stream/index.md)
 
-**Paid SQ8 Lab Assistance:** Individual educational guidance is available. Starting price: ₹99. Contact me on LinkedIn for availability and details. Assistance is intended for authorised TryHackMe lab practice.
 </details>
 
 <details>
@@ -585,11 +584,10 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Completion:** Room completed · 100% · 3/3 flags accepted · 120 points.
 
-**Public documentation policy:** This is a completion-focused achievement record. Actual flags, credentials, tokens, terminal commands, answer screenshots and step-by-step solving methodology are intentionally not published.
+**Public documentation policy:** The linked page contains the detailed investigation, accepted challenge flags, technical findings and defensive lessons.
 
-[View SQ9 completion record](./side-quests/sq9-dashing-through-the-canmas/index.md)
+[Read the detailed SQ9 technical write-up](./side-quests/sq9-dashing-through-the-canmas/index.md)
 
-**Paid SQ9 Lab Assistance:** Individual educational guidance is available, including PHP security, WAF behaviour and automotive diagnostic security. Starting price: ₹99. Contact me for availability and details. Assistance is intended for authorised TryHackMe lab practice.
 </details>
 
 <details>
@@ -1462,7 +1460,7 @@ THM{A0C_2026_C0mpl3t3}
 - [x] Record Day 24 score, question results, escape routes and final flag.
 - [x] Add SQ8 completion record.
 - [x] Add SQ9 completion record after TryHackMe showed 100% completion.
-- [x] Add SQ9 paid lab assistance information.
+- [x] Remove paid-assistance offers from public project documentation.
 - [x] Add SQ10 detailed network-security writeup.
 - [x] Document all eight accepted visible SQ10 checkpoint answers.
 - [x] Document SQ10 stream-web, stream-broker and creek-gw findings.
@@ -1595,7 +1593,7 @@ Every challenge follows a consistent documentation process:
 
 For SideQuests, I maintain individual challenge records, technical writeups, learning outcomes, and screenshots where appropriate.
 
-SQ8 and SQ9 are published as completion-focused records. Their actual flags, credentials, commands, answer screenshots, and step-by-step solving methodology are intentionally not disclosed publicly.
+SQ8 and SQ9 have detailed public technical write-ups with investigation methodology, accepted challenge flags and defensive lessons.
 
 SQ10 has a detailed technical writeup documenting the eight accepted visible checkpoints, observed infrastructure, confirmed findings, troubleshooting, defensive lessons and source limitations.
 

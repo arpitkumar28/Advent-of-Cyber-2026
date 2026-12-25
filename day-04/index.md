@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 04: /home Alone"
+description: "Linux command-line walkthrough covering filesystem navigation, system information, services and Bash scripts."
+permalink: /day-04/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Linux"
+  - "Linux CLI"
+  - "Bash"
+---
+
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 04: /home Alone
 
 > **Platform:** TryHackMe  

@@ -1,25 +1,37 @@
+---
+title: "TryHackMe SQ10: The Scaling of Mt. Ransummit | Advent of Cyber 2026"
+description: "Network-security walkthrough covering message brokers, Linux privilege escalation, LDAP, Active Directory trusts and AD CS."
+permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Network Security"
+---
+
 # 🏔️ SQ10 — The Scaling of Mt. Ransummit | TryHackMe Advent of Cyber 2026
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe SQ10" />
-&#x20; \<img src="[https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge](https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge)" alt="Insane difficulty" />
-&#x20; \<img src="[https://img.shields.io/badge/Category-Network-blue?style=for-the-badge](https://img.shields.io/badge/Category-Network-blue?style=for-the-badge)" alt="Network" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" alt="Completed" />
-&#x20; \<img src="[https://img.shields.io/badge/Checkpoints-8%2F8-brightgreen?style=for-the-badge](https://img.shields.io/badge/Checkpoints-8%2F8-brightgreen?style=for-the-badge)" alt="Eight visible checkpoints accepted" />
-\</p>
+<p align="center">
+&#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ10" />
+&#x20; <img src="https://img.shields.io/badge/Difficulty-Insane-critical?style=for-the-badge" alt="Insane difficulty" />
+&#x20; <img src="https://img.shields.io/badge/Category-Network-blue?style=for-the-badge" alt="Network" />
+&#x20; <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed" />
+&#x20; <img src="https://img.shields.io/badge/Checkpoints-8%2F8-brightgreen?style=for-the-badge" alt="Eight visible checkpoints accepted" />
+</p>
 
-\<p align="center">
-&#x20; \<b>Eight accepted checkpoints across a segmented network — from an exposed data stream to Active Directory and the Creek Wallet vault.\</b>
-&#x20; \<br />
+<p align="center">
+&#x20; <b>Eight accepted checkpoints across a segmented network — from an exposed data stream to Active Directory and the Creek Wallet vault.</b>
+&#x20; <br />
 &#x20; TryHackMe Advent of Cyber 2026 · Cypher Creek SideQuests
-\</p>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://tryhackme.com/room/sq10-the-scaling-of-mt-ransummit-3d4r](https://tryhackme.com/room/sq10-the-scaling-of-mt-ransummit-3d4r)">TryHackMe Room\</a> ·
-&#x20; \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">GitHub\</a> ·
-&#x20; \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">LinkedIn\</a> ·
-&#x20; \<a href="[https://arpitkumar28.github.io/Advent-of-Cyber-2026/](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)">Live Portfolio\</a>
-\</p>
+<p align="center">
+&#x20; <a href="https://tryhackme.com/room/sq10-the-scaling-of-mt-ransummit-3d4r">TryHackMe Room</a> ·
+&#x20; <a href="https://github.com/arpitkumar28">GitHub</a> ·
+&#x20; <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
+&#x20; <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
+</p>
 
 ---
 
@@ -777,8 +789,8 @@ This write-up documents an authorised TryHackMe cybersecurity training environme
 
 Do not apply these techniques to systems, identities, networks or infrastructure without explicit written permission. The VPN gateway was out of scope for this room and must not be attacked or used as a pivot.
 
-\<p align="center">   \<b>🏔️ SQ10 — THE SCALING OF MT. RANSUMMIT: COMPLETED!\</b>   \<br />   8/8 visible checkpoint fields accepted · 100% room completion · 120 points   \<br />\<br />   Follow the evidence. Respect the scope. Secure every trust boundary. 🔐 \</p>
+<p align="center">   <b>🏔️ SQ10 — THE SCALING OF MT. RANSUMMIT: COMPLETED!</b>   <br />   8/8 visible checkpoint fields accepted · 100% room completion · 120 points   <br /><br />   Follow the evidence. Respect the scope. Secure every trust boundary. 🔐 </p>
 
-\<p align="center">
+<p align="center">
 &#x20; \#TryHackMe #AdventOfCyber2026 #SQ10 #ActiveDirectory #Kerberos #ADCS #LinuxPrivilegeEscalation #NetworkSecurity #SOCAnalyst #BlueTeam
-\</p>
+</p>

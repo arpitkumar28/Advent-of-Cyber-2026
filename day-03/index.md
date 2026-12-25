@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 03: Gone Phishing"
+description: "Phishing investigation covering social engineering, suspicious email identification and email security."
+permalink: /day-03/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Phishing"
+  - "Social Engineering"
+  - "Email Security"
+---
+
 # TryHackMe Advent of Cyber 2026 — Day 03: Gone Phishing
 
 > **Platform:** TryHackMe  

@@ -1,4 +1,14 @@
-
+---
+title: "TryHackMe Advent of Cyber 2026 Day 12: Last Cookie Standing"
+description: "Race-condition walkthrough covering concurrent requests, backend validation, atomic operations and database transactions."
+permalink: /day-12/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Race Conditions"
+  - "Web Security"
+  - "Concurrency"
+---
 
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 12: Last Cookie Standing
 

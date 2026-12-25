@@ -1,3 +1,15 @@
+---
+title: "TryHackMe SQ6: The Matryoshka | Advent of Cyber 2026"
+description: "Boot-to-root walkthrough covering SSTI, unsafe YAML processing, containers, Redis and Linux privilege escalation."
+permalink: /side-quests/sq6-the-matryoshka/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Cypher Creek"
+  - "SideQuest"
+  - "Linux Security"
+---
+
 # 🪆 SQ6 — The Matryoshka | TryHackMe Advent of Cyber 2026
 
 <p align="center">

@@ -1,53 +1,64 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Homepage -->
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
-
-  <!-- Advent of Cyber 2026: Day 01–24 -->
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-01/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-02/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-03/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-04/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-05/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-06/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-07/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-08/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-09/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-10/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-11/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-12/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-13/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-14/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-15/</loc>
@@ -79,8 +90,6 @@
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/day-24/</loc>
   </url>
-
-  <!-- Cypher Creek SideQuests: SQ1–SQ10 -->
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq1-the-unwinnable-game/</loc>
   </url>
@@ -92,24 +101,30 @@
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq4-hand-me-down/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq5-silent-night/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq6-the-matryoshka/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq7-peak-404/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq8-the-stream/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq9-dashing-through-the-canmas/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://arpitkumar28.github.io/Advent-of-Cyber-2026/side-quests/sq10-the-scaling-of-mt-ransummit/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
-
 </urlset>

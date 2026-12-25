@@ -1,3 +1,15 @@
+---
+title: "TryHackMe Advent of Cyber 2026 Day 10: Let Myself In"
+description: "SQL injection and authentication-bypass walkthrough, including SQL comments and parameterised-query defenses."
+permalink: /day-10/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "SQL Injection"
+  - "Authentication Bypass"
+  - "Web Security"
+---
+
 # 🔓 TryHackMe Advent of Cyber 2026 — Day 10: Let Myself In
 
 > **Platform:** TryHackMe  

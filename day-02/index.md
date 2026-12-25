@@ -1,6 +1,13 @@
 ---
-title: "Day 02 — Key Under the Mat | Advent of Cyber 2026"
+title: "TryHackMe Advent of Cyber 2026 Day 02: Key Under the Mat"
+description: "Password security walkthrough covering credential attacks, account protection and multi-factor authentication."
 permalink: /day-02/
+tags:
+  - "TryHackMe"
+  - "Advent of Cyber 2026"
+  - "Password Security"
+  - "Credential Attacks"
+  - "Authentication"
 ---
 
 # 🔑 Day 02 — Key Under the Mat
