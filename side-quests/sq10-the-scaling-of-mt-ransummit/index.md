@@ -792,5 +792,5 @@ Do not apply these techniques to systems, identities, networks or infrastructure
 <p align="center">   <b>🏔️ SQ10 — THE SCALING OF MT. RANSUMMIT: COMPLETED!</b>   <br />   8/8 visible checkpoint fields accepted · 100% room completion · 120 points   <br /><br />   Follow the evidence. Respect the scope. Secure every trust boundary. 🔐 </p>
 
 <p align="center">
-&#x20; \#TryHackMe #AdventOfCyber2026 #SQ10 #ActiveDirectory #Kerberos #ADCS #LinuxPrivilegeEscalation #NetworkSecurity #SOCAnalyst #BlueTeam
+&#x20; #TryHackMe #AdventOfCyber2026 #SQ10 #ActiveDirectory #Kerberos #ADCS #LinuxPrivilegeEscalation #NetworkSecurity #SOCAnalyst #BlueTeam
 </p>

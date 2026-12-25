@@ -1470,7 +1470,7 @@ THM{A0C_2026_C0mpl3t3}
 - [x] Update SideQuest progress to 10/10 and points to 810.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
-- [ ] Verify that all 24 daily writeups are published in the repository.
+- [x] Verify that all 24 daily writeups are published in the repository.
 - [ ] Keep the live portfolio updated.
 - [ ] Publish regular LinkedIn progress updates.
 - [ ] Connect lab investigations with practical SOC projects.

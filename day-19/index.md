@@ -23,15 +23,15 @@ tags:
 
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />
-&#x20; \<img src="[https://img.shields.io/badge/Day-19-blue?style=for-the-badge](https://img.shields.io/badge/Day-19-blue?style=for-the-badge)" alt="Day 19" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" alt="Completed" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Day-19-blue?style=for-the-badge" alt="Day 19" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Completed" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="./assets/day-19-battle-plan.png" alt="TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://img.youtube.com/vi/vumNQTLUO0E/maxresdefault.jpg" alt="TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan video thumbnail" width="100%" />
+</p>
 
 **Platform:** TryHackMe
 **Event:** Advent of Cyber 2026
@@ -49,21 +49,21 @@ tags:
 
 Watch the Day 19 **Battle Plan** walkthrough on YouTube.
 
-\<p align="center">
-&#x20; \<a href="[https://youtu.be/vumNQTLUO0E](https://youtu.be/vumNQTLUO0E)">
-&#x20;   \<img
-&#x20;     src="[https://img.youtube.com/vi/vumNQTLUO0E/maxresdefault.jpg](https://img.youtube.com/vi/vumNQTLUO0E/maxresdefault.jpg)"
-&#x20;     alt="TryHackMe Advent of Cyber 2026 Day 19 — Battle Plan | Authorised Security Testing"
-&#x20;     width="800"
-&#x20;   />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://youtu.be/vumNQTLUO0E">
+    <img
+      src="https://img.youtube.com/vi/vumNQTLUO0E/maxresdefault.jpg"
+      alt="TryHackMe Advent of Cyber 2026 Day 19 — Battle Plan | Authorised Security Testing"
+      width="800"
+    />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://youtu.be/vumNQTLUO0E](https://youtu.be/vumNQTLUO0E)">
-&#x20;   ▶️ Watch the Day 19 Video on YouTube
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://youtu.be/vumNQTLUO0E">
+    ▶️ Watch the Day 19 Video on YouTube
+  </a>
+</p>
 
 ---
 
@@ -432,10 +432,10 @@ The Operation Board displayed the following flag on the operation-closed screen,
 THM{SC0PE_1S_THE_L1NE}
 ```
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Flag-Accepted-brightgreen?style=for-the-badge](https://img.shields.io/badge/Flag-Accepted-brightgreen?style=for-the-badge)" alt="Flag accepted" />
-&#x20; \<img src="[https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge](https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge)" alt="Room 100 percent complete" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flag-Accepted-brightgreen?style=for-the-badge" alt="Flag accepted" />
+  <img src="https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge" alt="Room 100 percent complete" />
+</p>
 
 ---
 
@@ -521,7 +521,11 @@ A good finding should be specific, evidence-backed, and honest about limitations
 
 ## 🏆 13. Day 19 Completion Summary
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />   \<img src="[https://img.shields.io/badge/Day-19-blue?style=for-the-badge](https://img.shields.io/badge/Day-19-blue?style=for-the-badge)" alt="Day 19" />   \<img src="[https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge](https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge)" alt="Room completed" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Day-19-blue?style=for-the-badge" alt="Day 19" />
+  <img src="https://img.shields.io/badge/Room-100%25%20Complete-success?style=for-the-badge" alt="Room completed" />
+</p>
 
 | Achievement          | Result                                       |
 | -------------------- | -------------------------------------------- |
@@ -557,14 +561,17 @@ Any real security testing must have explicit permission from the system owner an
 
 ---
 
-\<p align="center">
-&#x20; \<b>🎄 TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan\</b>
-&#x20; \<br />
-&#x20; Authorisation · Scope · Reconnaissance · Safe Proof · Security Reporting
-&#x20; \<br />
-&#x20; Permission first. Evidence always. Stop when the objective is met. 🔐
-\</p>
+<p align="center">
+  <b>🎄 TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan</b>
+  <br />
+  Authorisation · Scope · Reconnaissance · Safe Proof · Security Reporting
+  <br />
+  Permission first. Evidence always. Stop when the objective is met. 🔐
+</p>
 
-\<p align="center">
-&#x20; \#TryHackMe #AdventOfCyber2026 #PenetrationTesting #RedTeam #Reconnaissance #RulesOfEngagement #CyberSecurity #SOCAnalyst #BlueTeam #SecurityAssessment #InfoSec
-\</p>
+<p align="center">
+  <a href="https://tryhackme.com/p/ArpitKumar28">TryHackMe</a> ·
+  <a href="https://github.com/arpitkumar28">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
+  <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
+</p>

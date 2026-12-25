@@ -11,7 +11,7 @@ tags:
   - "MFA"
 ---
 
-🎄 TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket
+# 🎄 TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket
 Platform: TryHackMe
 Event: Advent of Cyber 2026
 Day: 14

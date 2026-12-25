@@ -22,11 +22,11 @@ tags:
 
 # 🎄 TryHackMe Advent of Cyber 2026 — Day 22: Booby-Trapped Invite
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />
-&#x20; \<img src="[https://img.shields.io/badge/Day-22-blue?style=for-the-badge](https://img.shields.io/badge/Day-22-blue?style=for-the-badge)" alt="Day 22" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" alt="Completed" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Day-22-blue?style=for-the-badge" alt="Day 22" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Completed" />
+</p>
 
 **Platform:** TryHackMe
 **Event:** Advent of Cyber 2026
@@ -37,11 +37,11 @@ tags:
 **Primary Focus:** Demonstrate how malicious instructions hidden in external calendar content can influence an AI agent with access to connected tools.
 **Room Status:** ✅ Completed — 100%
 
-\<p align="center">
-&#x20; \<a href="[https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g](https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g)">Open TryHackMe Room\</a>
-&#x20; ·
-&#x20; \<a href="[https://youtu.be/c7SObUu-fKc](https://youtu.be/c7SObUu-fKc)">Watch My Video Walkthrough\</a>
-\</p>
+<p align="center">
+  <a href="https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g">Open TryHackMe Room</a>
+  ·
+  <a href="https://youtu.be/c7SObUu-fKc">Watch My Video Walkthrough</a>
+</p>
 
 ---
 
@@ -368,7 +368,11 @@ No terminal commands were required for this room.
 
 **My Result:** Completed Day 22 of Advent of Cyber 2026 and practised an end-to-end indirect prompt injection scenario in a controlled AI-agent environment.
 
-\<p align="center">   \<a href="[https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g](https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g)">TryHackMe Room\</a>   ·   \<a href="[https://youtu.be/c7SObUu-fKc](https://youtu.be/c7SObUu-fKc)">Watch My Day 22 Walkthrough\</a> \</p>
+<p align="center">
+  <a href="https://tryhackme.com/room/indirectpromptinjection-aoc2026-rcp8m3ps4g">TryHackMe Room</a>
+  ·
+  <a href="https://youtu.be/c7SObUu-fKc">Watch My Day 22 Walkthrough</a>
+</p>
 
 ---
 
