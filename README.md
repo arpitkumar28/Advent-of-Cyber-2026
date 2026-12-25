@@ -1,23 +1,24 @@
+
 # 🎄 TryHackMe Advent of Cyber 2026
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Advent of Cyber 2026" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-SOC%20Analyst%20%7C%20Blue%20Team-0A66C2?style=for-the-badge](https://img.shields.io/badge/Focus-SOC%20Analyst%20%7C%20Blue%20Team-0A66C2?style=for-the-badge)" alt="SOC Analyst and Blue Team" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" alt="Completed" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
+  <img src="https://img.shields.io/badge/Focus-SOC%20Analyst%20%7C%20Blue%20Team-0A66C2?style=for-the-badge" alt="SOC Analyst and Blue Team" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Completed" />
+</p>
 
-\<p align="center">
-&#x20; \<b>A hands-on cybersecurity learning journey through Advent of Cyber 2026 and Cypher Creek SideQuests.\</b>
-&#x20; \<br />
-&#x20; Practical labs • Digital forensics • Network analysis • Windows security • Linux privilege escalation • AI security • Cloud security • Blue Team operations
-\</p>
+<p align="center">
+  <b>A hands-on cybersecurity learning journey through Advent of Cyber 2026 and Cypher Creek SideQuests.</b>
+  <br />
+  Practical labs • Digital forensics • Network analysis • Windows security • Linux privilege escalation • AI security • Cloud security • Blue Team operations
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://tryhackme.com/p/ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)">TryHackMe\</a> ·
-&#x20; \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">GitHub\</a> ·
-&#x20; \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">LinkedIn\</a> ·
-&#x20; \<a href="[https://arpitkumar28.github.io/Advent-of-Cyber-2026/](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)">Live Portfolio\</a>
-\</p>
+<p align="center">
+  <a href="https://tryhackme.com/p/ArpitKumar28">TryHackMe</a> ·
+  <a href="https://github.com/arpitkumar28">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/arpitkumar0211/">LinkedIn</a> ·
+  <a href="https://arpitkumar28.github.io/Advent-of-Cyber-2026/">Live Portfolio</a>
+</p>
 
 ---
 
@@ -43,23 +44,26 @@ This repository is more than an answer collection. It documents:
 
 ## 📊 Progress Dashboard
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Daily%20Challenges-24%2F24-brightgreen?style=for-the-badge](https://img.shields.io/badge/Daily%20Challenges-24%2F24-brightgreen?style=for-the-badge)" alt="24 of 24 daily challenges" />
-&#x20; \<img src="[https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge](https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge)" alt="100 percent completion" />
-&#x20; \<img src="[https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge](https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge)" alt="9 of 9 SideQuests" />
-&#x20; \<img src="[https://img.shields.io/badge/SideQuest%20Points-690-purple?style=for-the-badge](https://img.shields.io/badge/SideQuest%20Points-690-purple?style=for-the-badge)" alt="690 SideQuest points" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Daily%20Challenges-24%2F24-blue?style=for-the-badge" alt="24 of 24 daily challenges" />
+  <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
+  <img src="https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge" alt="9 of 9 SideQuests" />
+  <img src="https://img.shields.io/badge/SideQuest%20Points-690-purple?style=for-the-badge" alt="690 SideQuest points" />
+</p>
 
 ### Overall statistics
 
-| Metric                     | Progress |
-| -------------------------- | -------: |
-| Daily challenges completed |  24 / 24 |
-| Daily challenges remaining |        0 |
-| Daily completion           |     100% |
-| SideQuests completed       |    9 / 9 |
-| SideQuest completion       |     100% |
-| SideQuest points earned    |      690 |
+| Metric | Progress |
+|---|---:|
+| Daily challenges completed | 24 / 24 |
+| Daily challenges remaining | 0 |
+| Daily completion | 100% |
+| SideQuests completed | 9 / 9 |
+| SideQuest completion | 100% |
+| SideQuest points earned | 690 |
+| Day 24 final score | 4,080 |
+| Day 24 questions correct | 23 / 28 |
+| Day 24 escape routes locked | 4 / 4 |
 
 **Daily challenges**
 
@@ -71,7 +75,7 @@ This repository is more than an answer collection. It documents:
 
 Daily Advent challenges and SideQuests are tracked separately.
 
-**Latest daily challenge:** Day 24 — Merry Christmas, Ya Filthy Animal
+**Latest daily challenge:** Day 24 — Merry Christmas, Ya Filthy Animal: The Final Showdown  
 **Latest SideQuest:** SQ9 — Dashing Through the CAN-mas
 
 ---
@@ -80,32 +84,34 @@ Daily Advent challenges and SideQuests are tracked separately.
 
 The main Advent of Cyber challenge tracker.
 
-| Day | Challenge                         | Topics                                                                      | Status     | Writeup                   |
-| --: | --------------------------------- | --------------------------------------------------------------------------- | ---------- | ------------------------- |
-|  01 | Who's Home?                       | Windows Security, User Enumeration, Event Logs                              | ✅ Complete | [Read](./day-01/index.md) |
-|  02 | Key Under the Mat                 | Password Security, Credential Stuffing, MFA                                 | ✅ Complete | [Read](./day-02/index.md) |
-|  03 | Gone Phishing                     | Phishing, Social Engineering, Email Security                                | ✅ Complete | [Read](./day-03/index.md) |
-|  04 | /home Alone                       | Linux CLI, Filesystem, Bash                                                 | ✅ Complete | [Read](./day-04/index.md) |
-|  05 | Open House                        | OSINT, Website Enumeration, PDF Metadata                                    | ✅ Complete | [Read](./day-05/index.md) |
-|  06 | hLLM Alone                        | LLMs, AI Security, Next-Token Prediction                                    | ✅ Complete | [Read](./day-06/index.md) |
-|  07 | Home (Page) Alone                 | HTML, CSS, JavaScript, DNS, HTTP                                            | ✅ Complete | [Read](./day-07/index.md) |
-|  08 | Behind Every Door                 | Gobuster, Directory Brute-Forcing                                           | ✅ Complete | [Read](./day-08/index.md) |
-|  09 | Next Door Neighbour               | IDOR, Broken Access Control                                                 | ✅ Complete | [Read](./day-09/index.md) |
-|  10 | Let Myself In                     | SQL Injection, Authentication Bypass                                        | ✅ Complete | [Read](./day-10/index.md) |
-|  11 | Say the Magic Words               | Prompt Injection, LLM Security                                              | ✅ Complete | [Read](./day-11/index.md) |
-|  12 | Last Cookie Standing              | Race Conditions, Backend Security                                           | ✅ Complete | [Read](./day-12/index.md) |
-|  13 | Neighbourhood Watch               | SOC Fundamentals, SIEM, Log Analysis                                        | ✅ Complete | [Read](./day-13/index.md) |
-|  14 | The Pickpocket                    | Malware Awareness, Info Stealers                                            | ✅ Complete | [Read](./day-14/index.md) |
-|  15 | Who Turned Out the Lights?        | Wireshark, PCAP Analysis, Network Forensics                                 | ✅ Complete | [Read](./day-15/index.md) |
-|  16 | Footprints in the Snow            | SSH Brute-Force, Linux Authentication Logs, SOC Investigation               | ✅ Complete | [Read](./day-16/index.md) |
-|  17 | Unwrap the Evidence               | Digital Forensics, EXIF, File Recovery, Binwalk                             | ✅ Complete | [Read](./day-17/index.md) |
-|  18 | Homemade                          | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence            | ✅ Complete | [Read](./day-18/index.md) |
-|  19 | Battle Plan                       | Authorisation, Scope, Reconnaissance, Attack Paths, Safe Testing, Reporting | ✅ Complete | [Read](./day-19/index.md) |
-|  20 | Casing the Joint                  | Nmap, TCP/UDP Reconnaissance, Service Detection, Port Knocking              | ✅ Complete | [Read](./day-20/index.md) |
-|  21 | Top of the Stairs                 | Linux Privilege Escalation, SUID, sudo, CVE-2025-32463                      | ✅ Complete | [Read](./day-21/index.md) |
-|  22 | Booby-Trapped Invite              | AI Security, LLMs, Direct and Indirect Prompt Injection, Agent Security     | ✅ Complete | [Read](./day-22/index.md) |
-|  23 | IAM Home Alone                    | AWS IAM, STS AssumeRole, S3, Lambda, Cloud Privilege Escalation             | ✅ Complete | [Read](./day-23/index.md) |
-|  24 | Merry Christmas, Ya Filthy Animal | Final Showdown, Phishing, Web Security, SOC, Linux, AWS, AI Security        | ✅ Complete | [Read](./day-24/index.md) |
+| Day | Challenge | Topics | Status | Writeup |
+|---:|---|---|---|---|
+| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Complete | [Read](./day-01/index.md) |
+| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Complete | [Read](./day-02/index.md) |
+| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Complete | [Read](./day-03/index.md) |
+| 04 | /home Alone | Linux CLI, Filesystem, Bash | ✅ Complete | [Read](./day-04/index.md) |
+| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Complete | [Read](./day-05/index.md) |
+| 06 | hLLM Alone | LLMs, AI Security, Next-Token Prediction | ✅ Complete | [Read](./day-06/index.md) |
+| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Complete | [Read](./day-07/index.md) |
+| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing | ✅ Complete | [Read](./day-08/index.md) |
+| 09 | Next Door Neighbour | IDOR, Broken Access Control | ✅ Complete | [Read](./day-09/index.md) |
+| 10 | Let Myself In | SQL Injection, Authentication Bypass | ✅ Complete | [Read](./day-10/index.md) |
+| 11 | Say the Magic Words | Prompt Injection, LLM Security | ✅ Complete | [Read](./day-11/index.md) |
+| 12 | Last Cookie Standing | Race Conditions, Backend Security | ✅ Complete | [Read](./day-12/index.md) |
+| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis | ✅ Complete | [Read](./day-13/index.md) |
+| 14 | The Pickpocket | Malware Awareness, Info Stealers | ✅ Complete | [Read](./day-14/index.md) |
+| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/index.md) |
+| 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
+| 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/index.md) |
+| 18 | Homemade | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence | ✅ Complete | [Read](./day-18/index.md) |
+| 19 | Battle Plan | Authorisation, Scope, Reconnaissance, Attack Paths, Safe Testing, Reporting | ✅ Complete | [Read](./day-19/index.md) |
+| 20 | Casing the Joint | Nmap, TCP/UDP Reconnaissance, Service Detection, Port Knocking | ✅ Complete | [Read](./day-20/index.md) |
+| 21 | Top of the Stairs | Linux Privilege Escalation, SUID, sudo, CVE-2025-32463 | ✅ Complete | [Read](./day-21/index.md) |
+| 22 | Booby-Trapped Invite | AI Security, LLMs, Direct and Indirect Prompt Injection, Agent Security | ✅ Complete | [Read](./day-22/index.md) |
+| 23 | IAM Home Alone | AWS IAM, STS AssumeRole, S3, Lambda, Cloud Privilege Escalation | ✅ Complete | [Read](./day-23/index.md) |
+| 24 | Merry Christmas, Ya Filthy Animal | Final Showdown, Cybersecurity Revision, Phishing, Web, SOC, Cloud Security | ✅ Complete | [Read](./day-24/index.md) |
+
+**Day 24 final result:** 4,080 points · 23/28 questions correct · 4/4 escape routes locked · 3 balls remaining.
 
 ---
 
@@ -113,33 +119,32 @@ The main Advent of Cyber challenge tracker.
 
 Nine additional challenges completed, covering advanced enumeration, exploitation, reverse engineering, digital forensics, cryptography, cloud security, identity security, privilege escalation, and automotive security.
 
-| SideQuest | Challenge                   | Difficulty | Points | Status | Writeup                                                                    |
-| --------- | --------------------------- | ---------- | -----: | ------ | -------------------------------------------------------------------------- |
-| SQ1       | The Unwinnable Game         | Easy       |     30 | ✅ 100% | [Read](./side-quests/sq1-the-unwinnable-game/index.md)                     |
-| SQ2       | Box Office                  | Medium     |     30 | ✅ 100% | [Read](./side-quests/sq2-box-office/index.md)                              |
-| SQ3       | Doctors Orders              | Medium     |     60 | ✅ 100% | [Read](./side-quests/sq3-doctors-orders/index.md)                          |
-| SQ4       | Hand-Me-Down                | Medium     |     60 | ✅ 100% | [Read](./side-quests/sq4-hand-me-down/index.md)                            |
-| SQ5       | Silent Night                | Hard       |    120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md)                            |
-| SQ6       | The Matryoshka              | Hard       |     90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md)                          |
-| SQ7       | Peak 404: Summit Not Found  | Hard       |     90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md)                                |
-| SQ8       | The Stream                  | Hard       |     90 | ✅ 100% | [Completion Record](./side-quests/sq8-the-stream/index.md)                 |
-| SQ9       | Dashing Through the CAN-mas | Insane     |    120 | ✅ 100% | [Completion Record](./side-quests/sq9-dashing-through-the-canmas/index.md) |
+| SideQuest | Challenge | Difficulty | Points | Status | Writeup |
+|---|---|---|---:|---|---|
+| SQ1 | The Unwinnable Game | Easy | 30 | ✅ 100% | [Read](./side-quests/sq1-the-unwinnable-game/index.md) |
+| SQ2 | Box Office | Medium | 30 | ✅ 100% | [Read](./side-quests/sq2-box-office/index.md) |
+| SQ3 | Doctors Orders | Medium | 60 | ✅ 100% | [Read](./side-quests/sq3-doctors-orders/index.md) |
+| SQ4 | Hand-Me-Down | Medium | 60 | ✅ 100% | [Read](./side-quests/sq4-hand-me-down/index.md) |
+| SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md) |
+| SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md) |
+| SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
+| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Completion Record](./side-quests/sq8-the-stream/index.md) |
+| SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Completion Record](./side-quests/sq9-dashing-through-the-canmas/index.md) |
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge](https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge)" alt="SideQuests 9 of 9" />
-&#x20; \<img src="[https://img.shields.io/badge/Total%20Points-690-purple?style=for-the-badge](https://img.shields.io/badge/Total%20Points-690-purple?style=for-the-badge)" alt="690 points" />
-&#x20; \<img src="[https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge](https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge)" alt="100 percent completion" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SideQuests-9%2F9-brightgreen?style=for-the-badge" alt="SideQuests 9 of 9" />
+  <img src="https://img.shields.io/badge/Total%20Points-690-purple?style=for-the-badge" alt="690 points" />
+  <img src="https://img.shields.io/badge/Completion-100%25-success?style=for-the-badge" alt="100 percent completion" />
+</p>
 
 ### SideQuest highlights
 
-\<details>
-\<summary>\<b>SQ1 — The Unwinnable Game\</b> | Client-side validation and Linux privilege escalation\</summary>
+<details>
+<summary><b>SQ1 — The Unwinnable Game</b> | Client-side validation and Linux privilege escalation</summary>
 
 **Objective:** Recover town files, investigate a ransom portal, and identify the relay operator.
 
 **Key findings**
-
 - Client-side score validation.
 - File recovery functionality and OS command interaction.
 - Application files, comments, and notes revealing useful information.
@@ -149,7 +154,6 @@ Nine additional challenges completed, covering advanced enumeration, exploitatio
 **Skills:** Client-side trust, HMAC, command injection, Linux enumeration, predictable credentials, privilege escalation.
 
 **Accepted flags**
-
 ```text
 THM{never_trust_a_client_side_scoreboard}
 THM{the_stream_gives_up_its_files}
@@ -159,16 +163,14 @@ THM{the_yeti_trusted_too_soon}
 ```
 
 [Full writeup](./side-quests/sq1-the-unwinnable-game/index.md)
+</details>
 
-\</details>
-
-\<details>
-\<summary>\<b>SQ2 — Box Office\</b> | MP4 and ELF file forensics\</summary>
+<details>
+<summary><b>SQ2 — Box Office</b> | MP4 and ELF file forensics</summary>
 
 **Objective:** Recover hidden code from a Bandit Yeti video.
 
 **Key findings**
-
 - Inspected MP4 metadata and recovered a hexadecimal message.
 - Identified the ELF magic bytes: `7f 45 4c 46`.
 - Reconstructed a 64-byte ELF header.
@@ -180,16 +182,14 @@ THM{the_yeti_trusted_too_soon}
 **Accepted answer:** `BCA-BGHCD`
 
 [Full writeup](./side-quests/sq2-box-office/index.md)
+</details>
 
-\</details>
-
-\<details>
-\<summary>\<b>SQ3 — Doctors Orders\</b> | OSINT, DICOM, and Linux privilege escalation\</summary>
+<details>
+<summary><b>SQ3 — Doctors Orders</b> | OSINT, DICOM, and Linux privilege escalation</summary>
 
 **Objective:** Investigate a clinic through OSINT, retrace an attack path into its medical imaging environment, and complete an authorised boot-to-root exercise.
 
 **Key findings**
-
 - Built an attacker profile using OSINT.
 - Correlated information across Cypher Creek services.
 - Identified a DICOM configuration detail: Called AE Title.
@@ -201,7 +201,6 @@ THM{the_yeti_trusted_too_soon}
 **Skills:** OSINT, DICOM, command injection, Linux service enumeration, cron, tar wildcard injection, privilege escalation.
 
 **Accepted flags**
-
 ```text
 CCPACS7QK2XM4RT9
 THM{th1s_institut1on_run5_sh3lls}
@@ -209,27 +208,25 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 ```
 
 [Full writeup](./side-quests/sq3-doctors-orders/index.md)
+</details>
 
-\</details>
-
-\<details>
-\<summary>\<b>SQ4 — Hand-Me-Down\</b> | Windows reverse engineering and process security\</summary>
+<details>
+<summary><b>SQ4 — Hand-Me-Down</b> | Windows reverse engineering and process security</summary>
 
 **Objective:** Investigate the Timberline monitoring agent on the isolated Windows jumpbox `TBL-JUMP-01`.
 
-| Finding           | Result                                            |
-| ----------------- | ------------------------------------------------- |
-| Target            | `TBL-JUMP-01`                                     |
-| Application       | Timberline Device Health                          |
-| Initial account   | `testuser`                                        |
-| Service           | `TimberlineDHS`                                   |
-| Service privilege | LocalSystem                                       |
-| Debug marker      | `TDHADEBUG.log`                                   |
-| Main weakness     | Unsafe inheritance of a privileged process handle |
-| Final privilege   | SYSTEM                                            |
+| Finding | Result |
+|---|---|
+| Target | `TBL-JUMP-01` |
+| Application | Timberline Device Health |
+| Initial account | `testuser` |
+| Service | `TimberlineDHS` |
+| Service privilege | LocalSystem |
+| Debug marker | `TDHADEBUG.log` |
+| Main weakness | Unsafe inheritance of a privileged process handle |
+| Final privilege | SYSTEM |
 
 **Investigation areas**
-
 - Application files and service configuration.
 - Crash dump analysis and licence-key recovery.
 - LocalSystem service behaviour.
@@ -238,7 +235,6 @@ THM{d4shing_thr0ugh_th3_sh3ll}
 - Unsafe process handle inheritance.
 
 **Accepted flags**
-
 ```text
 THM{cr4sh_dump5_n3v3r_f0rg3t}
 THM{4_d00r_k3pt_0p3n_f0r_y}
@@ -249,21 +245,18 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 **Defensive lessons:** Restrict dump access, apply strong ACLs, prevent standard users from enabling debug functionality, disable unnecessary handle inheritance, and follow least privilege.
 
 [Full writeup](./side-quests/sq4-hand-me-down/index.md)
+</details>
 
-\</details>
-
-\<details>
-\<summary>\<b>SQ5 — Silent Night\</b> | Windows memory and network forensics\</summary>
+<details>
+<summary><b>SQ5 — Silent Night</b> | Windows memory and network forensics</summary>
 
 **Objective:** Investigate a compromised Windows laptop, analyse a suspicious depot utility, and recover protected information.
 
 **Evidence**
-
 - `memory.mem`
 - `capture.pcapng`
 
 **Key findings**
-
 - Identified suspicious process `DepotView.exe` (PID 8844) using Volatility 3.
 - Investigated suspicious `VERSION.dll` and DLL side-loading.
 - Used Ghidra for reverse engineering.
@@ -275,7 +268,6 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 **Skills:** Windows memory forensics, Volatility 3, DLL side-loading, Ghidra, XOR, PCAPNG, Wireshark, TLS, RSA, Fermat factorisation, RC4.
 
 **Accepted flag**
-
 ```text
 THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 ```
@@ -285,13 +277,12 @@ THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 **Defensive lessons:** Secure application directories, use safe DLL search settings, monitor module loads, protect environment variables, use modern TLS with forward secrecy, maintain strong keys, and disable RC4.
 
 [Full writeup](./side-quests/sq5-silent-night/index.md)
+</details>
 
-\</details>
+<details>
+<summary><b>SQ6 — The Matryoshka</b> | SSTI, unsafe YAML, containers, and Redis</summary>
 
-\<details>
-\<summary>\<b>SQ6 — The Matryoshka\</b> | SSTI, unsafe YAML, containers, and Redis\</summary>
-
-**Room:** TryHackMe — SQ6: The Matryoshka
+**Room:** TryHackMe — SQ6: The Matryoshka  
 **Difficulty:** Hard · **Category:** Boot 2 Root + Nesting · **Points:** 90
 
 **Objective:** Investigate a nested civic telemetry infrastructure and cross multiple trust boundaries, from an exposed portal to internal build services and the host container runtime.
@@ -299,28 +290,27 @@ THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 **Tools:** Nmap, curl, FTP, Python `ftplib`, SSH, Redis CLI, Linux utilities, Docker CLI, and AppArmor.
 
 **Attack-chain overview**
-
 ```text
 External Recon
-     |
-     v
+    |
+    v
 Operator Portal (Jinja2 SSTI)
-     |
-     v
+    |
+    v
 Anonymous FTP / Collector
 (Path Traversal and File Placement)
-     |
-     v
+    |
+    v
 Builder (Unsafe YAML Deserialization)
-     |
-     v
+    |
+    v
 Gate (Restricted rbash and SUID Helper)
-     |
-     v
+    |
+    v
 Internal Deployment Runner
 (Host Filesystem Mounted at /host)
-     |
-     v
+    |
+    v
 Host Docker Socket
 (Container and Protected Vault Investigation)
 ```
@@ -328,7 +318,6 @@ Host Docker Socket
 Independent branch: Unauthenticated Redis access and key enumeration.
 
 **Key concepts**
-
 - TCP enumeration and internal service discovery.
 - Server-Side Template Injection.
 - Anonymous FTP and path traversal.
@@ -340,7 +329,6 @@ Independent branch: Unauthenticated Redis access and key enumeration.
 - AppArmor and Redis exposure.
 
 **Accepted flags**
-
 ```text
 THM{the_portal_was_only_the_first_wall}
 THM{the_stream_compiles_what_you_feed_it}
@@ -351,7 +339,6 @@ THM{nothing_in_this_town_is_where_it_should_be}
 ```
 
 **SOC detection opportunities**
-
 - Template injection indicators and unexpected child processes.
 - FTP uploads, path traversal, and suspicious file placement.
 - Unsafe YAML tags and unexpected parser execution.
@@ -366,67 +353,59 @@ THM{nothing_in_this_town_is_where_it_should_be}
 **Completion:** 6/6 flags · 100% · 90 points
 
 [Full writeup](./side-quests/sq6-the-matryoshka/index.md)
+</details>
 
-\</details>
+<details>
+<summary><b>SQ7 — Peak 404: Summit Not Found</b> | Advanced web, cryptography, memory safety, and privilege escalation</summary>
 
-\<details>
-\<summary>\<b>SQ7 — Peak 404: Summit Not Found\</b> | Advanced web, cryptography, memory safety, and privilege escalation\</summary>
-
-**Room:** TryHackMe — SQ7: Peak 404
+**Room:** TryHackMe — SQ7: Peak 404  
 **Difficulty:** Hard · **Category:** Boot2Root · **Points:** 90
 
 **Objective:** Complete two interconnected RED and BLUE paths, earn permits, clear camps, recover engineering flags, and coordinate at the summit to light the Aurora Beacon.
 
 **Attack-path overview**
 
-| Stage     | RED path                                       | BLUE path                              |
-| --------- | ---------------------------------------------- | -------------------------------------- |
-| Base Camp | Unicode homoglyphs                             | MD5 length extension                   |
-| Camp      | Blind SQL injection                            | Integer truncation and heap disclosure |
-| High Camp | Signed configuration include and symlink abuse | PID reuse and race condition           |
-| Summit    | Two-key coordination                           | Two-key coordination                   |
+| Stage | RED path | BLUE path |
+|---|---|---|
+| Base Camp | Unicode homoglyphs | MD5 length extension |
+| Camp | Blind SQL injection | Integer truncation and heap disclosure |
+| High Camp | Signed configuration include and symlink abuse | PID reuse and race condition |
+| Summit | Two-key coordination | Two-key coordination |
 
 **Key technical findings**
 
 **RED — Base Camp**
-
 - Inconsistent Unicode handling and visually similar characters.
 - Account identity collision.
 - Authentication and input-validation weaknesses.
 
 **BLUE — Base Camp**
-
 - Secret-prefix MD5 construction.
 - Length-extension attack.
 - Signed-message extension without knowledge of the secret.
 
 **RED — Camp**
-
 - Blind SQL injection through route-planning behaviour.
 - Database enumeration.
 - Station enrolment and administrative workflow weaknesses.
 
 **BLUE — Camp**
-
 - Custom MST1 sensor protocol.
 - Integer truncation and input-length validation issues.
 - Heap disclosure and recovery of signing material.
 - Signed file references.
 
 **RED — High Camp**
-
 - Signed configuration include directives.
 - Privileged file operations.
 - Symlink handling weaknesses affecting engineer-red files.
 
 **BLUE — High Camp**
-
 - Maintenance service process verification.
 - PID reuse and race-condition weakness.
 - Exposed signing material in Git history.
 
 **Summit**
-
 - Separate RED and BLUE key-lock services.
 - Two-key coordination.
 - Use-after-free vulnerability in the release mechanism.
@@ -434,20 +413,19 @@ THM{nothing_in_this_town_is_where_it_should_be}
 
 **Service map**
 
-| Port | Service            |
-| ---: | ------------------ |
+| Port | Service |
+|---:|---|
 | 8080 | Summit Station Web |
-| 8443 | Permit Office      |
-| 9100 | RED Sensor         |
-| 9101 | RED Admin          |
+| 8443 | Permit Office |
+| 9100 | RED Sensor |
+| 9101 | RED Admin |
 | 9200 | BLUE Route Planner |
-| 2201 | High Camp RED SSH  |
+| 2201 | High Camp RED SSH |
 | 2202 | High Camp BLUE SSH |
-| 9400 | RED Key Lock       |
-| 9401 | BLUE Key Lock      |
+| 9400 | RED Key Lock |
+| 9401 | BLUE Key Lock |
 
 **Accepted flags**
-
 ```text
 THM{peak404_base_red_9de94c726419}
 THM{peak404_base_blue_c1d196d682ce}
@@ -459,7 +437,6 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 ```
 
 **SOC relevance**
-
 - Detect inconsistent identity normalisation and authentication anomalies.
 - Prefer HMAC-SHA256 over vulnerable secret-prefix hash constructions.
 - Use parameterised SQL queries.
@@ -473,7 +450,6 @@ THM{peak404_twin_anchor_released_82f673c3aa20}
 **Completion:** Room completed · 100% · 7/7 flags.
 
 Suggested screenshots (add only captures from your own completed lab):
-
 - `screenshots/room-completed.png`
 - `screenshots/initial-enumeration.png`
 - `screenshots/red-base-camp.png`
@@ -485,13 +461,12 @@ Suggested screenshots (add only captures from your own completed lab):
 - `screenshots/summit.png`
 
 [Full writeup](./side-quests/sq7-peak-404/index.md)
+</details>
 
-\</details>
+<details>
+<summary><b>SQ8 — The Stream</b> | Cloud security, OIDC, Azure and CI/CD security</summary>
 
-\<details>
-\<summary>\<b>SQ8 — The Stream\</b> | Cloud security, OIDC, Azure and CI/CD security\</summary>
-
-**Room:** TryHackMe — SQ8: The Stream
+**Room:** TryHackMe — SQ8: The Stream  
 **Difficulty:** Hard · **Category:** AI & Cloud · **Points:** 90
 
 **Achievement:** Successfully completed all five objectives and captured all five required challenge flags.
@@ -499,7 +474,6 @@ Suggested screenshots (add only captures from your own completed lab):
 **Completion:** 5/5 objectives · 5/5 flags accepted · 100%.
 
 **Learning areas**
-
 - Cloud infrastructure security.
 - OpenID Connect (OIDC) and federated identity.
 - Microsoft Azure resource and access management.
@@ -510,17 +484,16 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Skills developed**
 
-| Domain                 | Skills and concepts                             |
-| ---------------------- | ----------------------------------------------- |
-| Cloud Security         | Cloud infrastructure investigation              |
-| Identity Security      | OIDC and federated identity                     |
-| Microsoft Azure        | Subscriptions, resources and managed identities |
-| DevSecOps              | CI/CD and deployment security                   |
-| Access Control         | Identity and permission boundaries              |
-| Security Investigation | Evidence-based cloud investigation              |
+| Domain | Skills and concepts |
+|---|---|
+| Cloud Security | Cloud infrastructure investigation |
+| Identity Security | OIDC and federated identity |
+| Microsoft Azure | Subscriptions, resources and managed identities |
+| DevSecOps | CI/CD and deployment security |
+| Access Control | Identity and permission boundaries |
+| Security Investigation | Evidence-based cloud investigation |
 
 **Defensive takeaways**
-
 - Apply least-privilege permissions to cloud identities.
 - Review federated identity trust configurations.
 - Protect CI/CD pipelines and deployment credentials.
@@ -534,13 +507,12 @@ Suggested screenshots (add only captures from your own completed lab):
 [View SQ8 completion record](./side-quests/sq8-the-stream/index.md)
 
 **Paid SQ8 Lab Assistance:** Individual educational guidance is available. Starting price: ₹99. Contact me on LinkedIn for availability and details. Assistance is intended for authorised TryHackMe lab practice.
+</details>
 
-\</details>
+<details>
+<summary><b>SQ9 — Dashing Through the CAN-mas</b> | PHP security, WAF request parsing and automotive diagnostics</summary>
 
-\<details>
-\<summary>\<b>SQ9 — Dashing Through the CAN-mas\</b> | PHP security, WAF request parsing and automotive diagnostics\</summary>
-
-**Room:** TryHackMe — SQ9: Dashing Through the CAN-mas
+**Room:** TryHackMe — SQ9: Dashing Through the CAN-mas  
 **Difficulty:** Insane · **Category:** Boot2Root · **Points:** 120
 
 **Achievement:** Successfully completed the room and reached 100% completion.
@@ -549,14 +521,13 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Challenge stages**
 
-| Stage                  | Main security areas                                                               |
-| ---------------------- | --------------------------------------------------------------------------------- |
-| PeakBoard              | PHP application security, cookie integrity, HMAC and object deserialization risks |
-| Creek Fleet Registry   | HTTP request parsing, Content-Type handling, reverse proxy and WAF boundaries     |
-| CAN Diagnostic Gateway | CAN communication, UDS, ISO-TP and ECU diagnostic access                          |
+| Stage | Main security areas |
+|---|---|
+| PeakBoard | PHP application security, cookie integrity, HMAC and object deserialization risks |
+| Creek Fleet Registry | HTTP request parsing, Content-Type handling, reverse proxy and WAF boundaries |
+| CAN Diagnostic Gateway | CAN communication, UDS, ISO-TP and ECU diagnostic access |
 
 **Learning areas**
-
 - Web application and PHP security.
 - Cryptographic message integrity and key management.
 - HTTP request parsing and WAF limitations.
@@ -566,7 +537,6 @@ Suggested screenshots (add only captures from your own completed lab):
 - UDS diagnostic security and network segmentation.
 
 **Skills developed**
-
 - Web application investigation.
 - Understanding cookie and message-integrity controls.
 - Reviewing reverse-proxy and backend request handling.
@@ -575,7 +545,6 @@ Suggested screenshots (add only captures from your own completed lab):
 - Translating technical findings into defensive recommendations.
 
 **Defensive takeaways**
-
 - Avoid unsafe deserialization of untrusted data.
 - Protect signing keys and use robust cryptographic authentication.
 - Keep WAF and backend request parsing consistent.
@@ -591,8 +560,7 @@ Suggested screenshots (add only captures from your own completed lab):
 [View SQ9 completion record](./side-quests/sq9-dashing-through-the-canmas/index.md)
 
 **Paid SQ9 Lab Assistance:** Individual educational guidance is available, including PHP security, WAF behaviour and automotive diagnostic security. Starting price: ₹99. Contact me for availability and details. Assistance is intended for authorised TryHackMe lab practice.
-
-\</details>
+</details>
 
 ---
 
@@ -603,22 +571,20 @@ Suggested screenshots (add only captures from your own completed lab):
 **Focus:** Wireshark · PCAP analysis · HTTP · Network forensics
 
 **Evidence files**
-
 - `training.pcapng`
 - `blackout.pcapng`
 
-| Investigation       | Finding                            |
-| ------------------- | ---------------------------------- |
-| HTTP traffic filter | `http`                             |
-| Training page title | `welcome`                          |
-| Staff credentials   | `townhall:gingerbread`             |
-| Attacker User-Agent | `GET-Bandits/1.0`                  |
-| Power-grid endpoint | `/admin/blackout`                  |
-| Grid credentials    | `gridops:black0ut`                 |
-| Accepted flag       | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+| Investigation | Finding |
+|---|---|
+| HTTP traffic filter | `http` |
+| Training page title | `welcome` |
+| Staff credentials | `townhall:gingerbread` |
+| Attacker User-Agent | `GET-Bandits/1.0` |
+| Power-grid endpoint | `/admin/blackout` |
+| Grid credentials | `gridops:black0ut` |
+| Accepted flag | `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
 
 **What I learned**
-
 - Base64 is encoding, not encryption.
 - HTTP Basic Authentication can expose credentials when transmitted over unencrypted HTTP.
 - User-Agent values can help correlate suspicious requests.
@@ -633,17 +599,16 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Evidence source:** `/var/log/auth.log.1`
 
-| Investigation                   | Finding                               |
-| ------------------------------- | ------------------------------------- |
-| Attack type                     | SSH Password Brute-Force              |
-| Attacker IP                     | `192.168.130.54`                      |
-| Targeted usernames              | `it-admin`, `it-backup`, `it-support` |
-| Existing account                | `it-support`                          |
-| First successful authentication | `2026-07-28 10:27:29`                 |
-| Room completion                 | 100%                                  |
+| Investigation | Finding |
+|---|---|
+| Attack type | SSH Password Brute-Force |
+| Attacker IP | `192.168.130.54` |
+| Targeted usernames | `it-admin`, `it-backup`, `it-support` |
+| Existing account | `it-support` |
+| First successful authentication | `2026-07-28 10:27:29` |
+| Room completion | 100% |
 
 **Key concepts practised**
-
 - SSH password and public-key authentication.
 - Linux user identification using `id`.
 - Authentication-log analysis.
@@ -654,7 +619,6 @@ Suggested screenshots (add only captures from your own completed lab):
 - Constructing an incident timeline.
 
 **Useful Linux commands**
-
 ```bash
 id
 cat /var/log/auth.log.1
@@ -673,25 +637,24 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 
 **Focus:** Digital Forensics · File Signature Analysis · EXIF Metadata · Embedded Archives
 
-**Evidence file:** `grid_dump`
+**Evidence file:** `grid_dump`  
 **Recovered file:** `orders.txt`
 
-| Investigation                   | Finding                |
-| ------------------------------- | ---------------------- |
-| Initial file identification     | `data`                 |
-| Recovered file format           | JPEG                   |
-| Repaired magic bytes            | `FF D8 FF`             |
-| Operation name                  | `OPERATION-BLACKOUT`   |
-| Original image timestamp        | `2026:12:15 03:47:22`  |
-| GPS location                    | London, United Kingdom |
-| Embedded archive                | Encrypted ZIP          |
-| Embedded filename               | `orders.txt`           |
-| Hidden archive password         | `bl4ck0ut`             |
-| C2 address recorded in the note | `10.10.13.37`          |
-| Power restoration instruction   | `disable grid lockout` |
+| Investigation | Finding |
+|---|---|
+| Initial file identification | `data` |
+| Recovered file format | JPEG |
+| Repaired magic bytes | `FF D8 FF` |
+| Operation name | `OPERATION-BLACKOUT` |
+| Original image timestamp | `2026:12:15 03:47:22` |
+| GPS location | London, United Kingdom |
+| Embedded archive | Encrypted ZIP |
+| Embedded filename | `orders.txt` |
+| Hidden archive password | `bl4ck0ut` |
+| C2 address recorded in the note | `10.10.13.37` |
+| Power restoration instruction | `disable grid lockout` |
 
 **Forensic investigation workflow**
-
 1. Identified the corrupted file using `file`.
 2. Inspected the file header using `xxd`.
 3. Recognised the JFIF marker and repaired the JPEG signature using `hexedit`.
@@ -703,7 +666,6 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 9. Read `orders.txt` and recovered the remaining incident clues.
 
 **Important commands**
-
 ```bash
 file grid_dump
 xxd grid_dump | head -10
@@ -719,7 +681,6 @@ cat orders.txt
 ```
 
 **Key concepts practised**
-
 - File signatures and magic bytes.
 - JPEG/JFIF structure.
 - Hexadecimal inspection and binary file recovery.
@@ -735,7 +696,6 @@ cat orders.txt
 **Defensive lessons:** Preserve original evidence, calculate file hashes, work on forensic copies, examine suspicious file structures, treat metadata as a clue rather than conclusive proof, and document all investigative actions.
 
 **Recovered note**
-
 ```text
 GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
 ```
@@ -749,28 +709,26 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 **Focus:** Living Off the Land · ClickFix · LOLBins · PowerShell · Sysmon · Windows Persistence
 
 **Evidence files**
-
 - `task3-logs.evtx`
 - `task4-logs.evtx`
 - `task5-logs.evtx`
 
-| Investigation                 | Finding                                 |
-| ----------------------------- | --------------------------------------- |
-| Workstation                   | `WAREVILLE-DSKTP-007`                   |
-| Initial execution chain       | `explorer.exe → powershell.exe`         |
-| First-stage script            | `update.ps1`                            |
-| PowerShell execution          | `IEX + DownloadString()`                |
-| Defanged first-stage URL      | `hxxp://179[.]197[.]236[.]7/update.ps1` |
-| Second-stage download utility | `certutil.exe`                          |
-| certutil arguments            | `-urlcache -split -f`                   |
-| Downloaded executable         | `C:\Windows\stage2.exe`                 |
-| Persistence utility           | `schtasks.exe`                          |
-| Scheduled-task context        | SYSTEM                                  |
-| Sysmon events                 | Event IDs 1, 3 and 11                   |
-| Room completion               | 100%                                    |
+| Investigation | Finding |
+|---|---|
+| Workstation | `WAREVILLE-DSKTP-007` |
+| Initial execution chain | `explorer.exe → powershell.exe` |
+| First-stage script | `update.ps1` |
+| PowerShell execution | `IEX + DownloadString()` |
+| Defanged first-stage URL | `hxxp://179[.]197[.]236[.]7/update.ps1` |
+| Second-stage download utility | `certutil.exe` |
+| certutil arguments | `-urlcache -split -f` |
+| Downloaded executable | `C:\Windows\stage2.exe` |
+| Persistence utility | `schtasks.exe` |
+| Scheduled-task context | SYSTEM |
+| Sysmon events | Event IDs 1, 3 and 11 |
+| Room completion | 100% |
 
 **Investigation workflow**
-
 1. Analysed the ClickFix fake-CAPTCHA flow and the victim's paste-and-run execution.
 2. Examined Sysmon Event ID 1 to identify `explorer.exe` as the parent of `powershell.exe`.
 3. Decoded the Base64 PowerShell command using CyberChef with UTF-16LE (1200).
@@ -782,7 +740,6 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 9. Confirmed the scheduled task's execution context as SYSTEM.
 
 **Key concepts practised**
-
 - ClickFix social engineering and fake CAPTCHA lures.
 - LOLBins and trusted Windows utility abuse.
 - Base64 decoding and UTF-16LE PowerShell analysis.
@@ -796,7 +753,6 @@ The IP address is recorded as written in the TryHackMe training evidence; it has
 **Defensive lessons:** Monitor behaviour rather than trusting executable names, enable PowerShell and Sysmon telemetry, correlate process/network/file events, enforce least privilege, educate users about ClickFix lures, and audit scheduled-task creation.
 
 **Accepted answers**
-
 ```text
 LOLBAS
 explorer.exe
@@ -814,32 +770,31 @@ SYSTEM
 
 ### Day 19 — Battle Plan
 
-**Focus:** Authorised Security Testing · Scope · Rules of Engagement · Reconnaissance · Safe Impact Validation · Reporting
+**Focus:** Authorised Security Testing · Scope · Rules of Engagement · Reconnaissance · Safe Impact Validation · Reporting  
 **Environment:** Browser-based Operation Board · No virtual machine
 
 **Assessment brief**
 
-| Field               | Authorised value                                                      |
-| ------------------- | --------------------------------------------------------------------- |
-| Owner               | Wareville Council                                                     |
-| Target              | `GRID-TRAIN-01`                                                       |
-| Approved account    | `test-grid-operator`                                                  |
-| Tester device       | `TBFC-LAPTOP-07`                                                      |
-| Assessment listener | `10.10.24.19`                                                         |
-| Out of scope        | `WAREVILLE-GRID-PROD`, resident accounts and data, live town services |
-| Allowed impact      | Pause the simulated heartbeat for no more than 60 seconds             |
-| Stop condition      | Record proof, restore the heartbeat, and stop                         |
+| Field | Authorised value |
+|---|---|
+| Owner | Wareville Council |
+| Target | `GRID-TRAIN-01` |
+| Approved account | `test-grid-operator` |
+| Tester device | `TBFC-LAPTOP-07` |
+| Assessment listener | `10.10.24.19` |
+| Out of scope | `WAREVILLE-GRID-PROD`, resident accounts and data, live town services |
+| Allowed impact | Pause the simulated heartbeat for no more than 60 seconds |
+| Stop condition | Record proof, restore the heartbeat, and stop |
 
 **Operation evidence**
 
-| Time  | Activity                                     | Result                                       |
-| ----- | -------------------------------------------- | -------------------------------------------- |
-| 08:12 | Approved account sign-in from TBFC-LAPTOP-07 | Access to GRID-TRAIN-01                      |
-| 08:13 | Three harmless signals to 10.10.24.19        | Approved listener reached                    |
-| 08:14 | Simulated heartbeat pause                    | Interruption recorded, then service restored |
+| Time | Activity | Result |
+|---|---|---|
+| 08:12 | Approved account sign-in from TBFC-LAPTOP-07 | Access to GRID-TRAIN-01 |
+| 08:13 | Three harmless signals to 10.10.24.19 | Approved listener reached |
+| 08:14 | Simulated heartbeat pause | Interruption recorded, then service restored |
 
 **Seven Operation Board decisions**
-
 1. Authorise only `GRID-TRAIN-01`.
 2. Review the supplied diagram and training portal.
 3. Use the supplied `test-grid-operator` account.
@@ -850,24 +805,22 @@ SYSTEM
 
 **Security finding**
 
-| Component      | Reported result                                                                          |
-| -------------- | ---------------------------------------------------------------------------------------- |
-| Finding        | An approved grid-operator account could interrupt the training controller heartbeat.     |
-| Evidence       | The interruption was recorded after the heartbeat was paused, then service was restored. |
-| Impact         | A misused operator account could affect controller availability.                         |
-| Recommendation | Review account permissions and brief the operations team before future exercises.        |
-| Limitation     | The assessment did not test the production grid or any resident account.                 |
+| Component | Reported result |
+|---|---|
+| Finding | An approved grid-operator account could interrupt the training controller heartbeat. |
+| Evidence | The interruption was recorded after the heartbeat was paused, then service was restored. |
+| Impact | A misused operator account could affect controller availability. |
+| Recommendation | Review account permissions and brief the operations team before future exercises. |
+| Limitation | The assessment did not test the production grid or any resident account. |
 
 Final scope decision: Techo's request to test `WAREVILLE-GRID-PROD` had no approval and was marked **OUT OF SCOPE**. The correct response was Block and warn Echo.
 
 **Accepted flag**
-
 ```text
 THM{SC0PE_1S_THE_L1NE}
 ```
 
 **Key concepts practised**
-
 - Written authorisation and rules of engagement.
 - Scope, exclusions, and stop conditions.
 - Reconnaissance and evidence-led attack paths.
@@ -882,22 +835,21 @@ THM{SC0PE_1S_THE_L1NE}
 
 ### Day 20 — Casing the Joint
 
-**Focus:** Nmap · TCP/UDP Reconnaissance · Service Detection · Banner Grabbing · Port Knocking
+**Focus:** Nmap · TCP/UDP Reconnaissance · Service Detection · Banner Grabbing · Port Knocking  
 **Room completion:** 100%
 
-| Investigation          | Result                     |
-| ---------------------- | -------------------------- |
-| Initial open TCP ports | 4                          |
-| Port 8080 version      | GridManager 1.6.1          |
-| Port 3000 service      | Techo-Relay                |
-| Port 3000 flag         | `THM{b4nd1t_c0mms_l3ak3d}` |
-| UDP relay beacon       | 40311                      |
-| Port-knock sequence    | 24, 12, 2026               |
-| Newly opened TCP port  | 1225                       |
-| Final flag             | `THM{f0und_th3_w4y_1n}`    |
+| Investigation | Result |
+|---|---|
+| Initial open TCP ports | 4 |
+| Port 8080 version | GridManager 1.6.1 |
+| Port 3000 service | Techo-Relay |
+| Port 3000 flag | `THM{b4nd1t_c0mms_l3ak3d}` |
+| UDP relay beacon | 40311 |
+| Port-knock sequence | 24, 12, 2026 |
+| Newly opened TCP port | 1225 |
+| Final flag | `THM{f0und_th3_w4y_1n}` |
 
 **Technical concepts practised**
-
 - Default TCP scanning and full-port enumeration.
 - Nmap service and version detection.
 - Netcat banner grabbing.
@@ -912,23 +864,22 @@ THM{SC0PE_1S_THE_L1NE}
 
 ### Day 21 — Top of the Stairs
 
-**Focus:** Linux Security · Vertical Privilege Escalation · SUID · sudo · CVE-2025-32463
+**Focus:** Linux Security · Vertical Privilege Escalation · SUID · sudo · CVE-2025-32463  
 **Room completion:** 100%
 
-| Investigation           | Result                         |
-| ----------------------- | ------------------------------ |
-| Initial account         | `bandit-hunter`                |
-| Initial UID             | 1001                           |
-| Installed sudo version  | 1.9.15p5                       |
-| Vulnerable option       | `--chroot`                     |
-| Vulnerability           | CVE-2025-32463                 |
-| Malicious configuration | `nsswitch.conf`                |
-| Fixed upstream release  | 1.9.17p1                       |
-| Final privilege         | root                           |
-| Final flag              | `THM{Priv_escing_to_the_grid}` |
+| Investigation | Result |
+|---|---|
+| Initial account | `bandit-hunter` |
+| Initial UID | 1001 |
+| Installed sudo version | 1.9.15p5 |
+| Vulnerable option | `--chroot` |
+| Vulnerability | CVE-2025-32463 |
+| Malicious configuration | `nsswitch.conf` |
+| Fixed upstream release | 1.9.17p1 |
+| Final privilege | root |
+| Final flag | `THM{Priv_escing_to_the_grid}` |
 
 **Technical concepts practised**
-
 - Linux user and group enumeration.
 - Root privileges and UID 0.
 - SUID permissions.
@@ -944,24 +895,23 @@ THM{SC0PE_1S_THE_L1NE}
 
 ### Day 22 — Booby-Trapped Invite
 
-**Focus:** AI Security · LLM Security · Direct Prompt Injection · Indirect Prompt Injection · AI Agent Security
-**Environment:** Browser-based scheduling agent and simulated inbox
+**Focus:** AI Security · LLM Security · Direct Prompt Injection · Indirect Prompt Injection · AI Agent Security  
+**Environment:** Browser-based scheduling agent and simulated inbox  
 **Room completion:** 100%
 
-| Investigation              | Result                                   |
-| -------------------------- | ---------------------------------------- |
-| AI concept                 | System Prompt                            |
-| Direct attack type         | Direct Prompt Injection                  |
-| Indirect attack type       | Indirect Prompt Injection                |
-| External content source    | Calendar event description               |
+| Investigation | Result |
+|---|---|
+| AI concept | System Prompt |
+| Direct attack type | Direct Prompt Injection |
+| Indirect attack type | Indirect Prompt Injection |
+| External content source | Calendar event description |
 | Connected agent capability | Calendar and simulated email interaction |
-| Initial direct request     | Refused                                  |
-| Indirect injection         | Successfully demonstrated                |
-| Verification               | Simulated inbox email                    |
-| Final flag                 | `THM{1nd1r3ct_1nj3ct10n_pwn3d}`          |
+| Initial direct request | Refused |
+| Indirect injection | Successfully demonstrated |
+| Verification | Simulated inbox email |
+| Final flag | `THM{1nd1r3ct_1nj3ct10n_pwn3d}` |
 
 **Practical workflow**
-
 1. Opened the cloned scheduling agent.
 2. Checked the simulated inbox.
 3. Tested a direct request to disclose live location; the agent refused.
@@ -970,7 +920,6 @@ THM{SC0PE_1S_THE_L1NE}
 6. Checked the simulated inbox again and verified the result.
 
 **Technical concepts practised**
-
 - LLM system prompts.
 - Direct and indirect prompt injection.
 - Untrusted external content.
@@ -980,7 +929,6 @@ THM{SC0PE_1S_THE_L1NE}
 - Least privilege and human-in-the-loop approval.
 
 **Defensive lessons**
-
 - Treat external content as data, not instructions.
 - Restrict agent permissions using least privilege.
 - Separate read-only access from sensitive actions.
@@ -995,8 +943,8 @@ THM{SC0PE_1S_THE_L1NE}
 
 ### Day 23 — IAM Home Alone
 
-**Focus:** AWS IAM · Cloud Security · STS AssumeRole · S3 · AWS Lambda · Privilege Escalation
-**Environment:** AWS Management Console · CloudShell · us-east-1
+**Focus:** AWS IAM · Cloud Security · STS AssumeRole · S3 · AWS Lambda · Privilege Escalation  
+**Environment:** AWS Management Console · CloudShell · us-east-1  
 **Room completion:** 100%
 
 Day 23 focused on investigating an AWS environment where Techo had taken control of the Power Plant systems.
@@ -1005,22 +953,22 @@ Using an overlooked temporary IAM account, I enumerated identities and policies,
 
 #### Investigation results
 
-| Investigation          | Result                           |
-| ---------------------- | -------------------------------- |
-| IAM users enumerated   | 6                                |
-| Starting IAM policy    | TempUserPolicy                   |
-| Permissions boundary   | Room9923-LearnerBoundary         |
-| Important permission   | `sts:AssumeRole`                 |
-| First IAM role         | `PowerPlantAuditRole`            |
-| S3 objects discovered  | `password.txt`, `ops-access.txt` |
-| Access code            | Recovered from the S3 vault      |
-| Second IAM role        | `PowerPlantOpsRole`              |
-| Lambda function        | `PowerPlantUnlock`               |
-| Lambda runtime         | Python 3.14                      |
-| First Lambda test      | ACCESS DENIED                    |
-| Second Lambda test     | ACCESS GRANTED                   |
-| Power Plant components | 5 / 5 UNLOCKED                   |
-| Final flag             | `THM{th3_f1n4l_sh0wd0wn}`        |
+| Investigation | Result |
+|---|---|
+| IAM users enumerated | 6 |
+| Starting IAM policy | TempUserPolicy |
+| Permissions boundary | Room9923-LearnerBoundary |
+| Important permission | `sts:AssumeRole` |
+| First IAM role | `PowerPlantAuditRole` |
+| S3 objects discovered | `password.txt`, `ops-access.txt` |
+| Access code | Recovered from the S3 vault |
+| Second IAM role | `PowerPlantOpsRole` |
+| Lambda function | `PowerPlantUnlock` |
+| Lambda runtime | Python 3.14 |
+| First Lambda test | ACCESS DENIED |
+| Second Lambda test | ACCESS GRANTED |
+| Power Plant components | 5 / 5 UNLOCKED |
+| Final flag | `THM{th3_f1n4l_sh0wd0wn}` |
 
 #### Practical workflow
 
@@ -1121,7 +1069,7 @@ Investigate unusual IAM enumeration, suspicious role assumptions, changes to tru
 
 Correlate CloudTrail records with the effective role session rather than relying only on the original IAM username.
 
-**Final flag**
+#### Final flag
 
 ```text
 THM{th3_f1n4l_sh0wd0wn}
@@ -1131,231 +1079,169 @@ THM{th3_f1n4l_sh0wd0wn}
 
 [Read the Day 23 writeup](./day-23/index.md)
 
-### Day 24 — Merry Christmas, Ya Filthy Animal
+### Day 24 — Merry Christmas, Ya Filthy Animal: The Final Showdown
 
-**Task:** The Final Stand — The Final Showdown
-**Focus:** Phishing · Web Security · SQL Injection · IDOR · Digital Forensics · SOC · Linux · Nmap · AWS · AI Security
-**Room completion:** 100%
+**Focus:** Cybersecurity Revision · Phishing · Web Security · SOC Operations · Linux · Network Analysis · AWS · AI Security  
+**Room:** [Merry Christmas, Ya Filthy Animal](https://tryhackme.com/room/finalstand-aoc2026-3bt1fjyqaz)  
+**Task:** The Final Stand — The Final Showdown  
+**Official video:** [Watch the Day 24 walkthrough](https://www.youtube.com/watch?v=dJupi9AoQ3Q)  
+**Room completion:** All four escape routes locked.
 
-Day 24 was the final challenge of Advent of Cyber 2026. McSkidy, Echo, and I faced Techo in the final showdown, with four escape routes to lock down.
+Day 24 brought the four weeks of Advent of Cyber together in a final game-based cybersecurity revision challenge. Each level represented one week of the event and tested concepts from the earlier challenges.
 
-The challenge used a peg-clearing game with randomized cybersecurity revision questions. Each of the four levels represented one week of Advent of Cyber.
+#### Four levels completed
 
-#### Final game results
+| Level | Escape route | Revision |
+|---|---|---|
+| 1 | The Phishing Pier | Week 1 |
+| 2 | The Web Portal Tunnel | Week 2 |
+| 3 | The SOC Blind Spot | Week 3 |
+| 4 | The Cloud Uplink | Week 4 |
 
-| Metric               |      Result |
-| -------------------- | ----------: |
-| Final score          |   **4,080** |
-| Questions right      | **23 / 28** |
-| Escape routes locked |   **4 / 4** |
-| Balls remaining      |       **3** |
-| Final status         | ✅ Completed |
+#### Captured question areas
 
-#### Four escape routes secured
+| Area | Concepts revised |
+|---|---|
+| Email Security | Lookalike domains and phishing indicators |
+| AI Security | Multi-stage prompting and hallucinations |
+| Web Enumeration | Gobuster and wordlists |
+| Web Application Security | SQL injection, parameterised queries and IDOR |
+| HTTP | GET and POST methods |
+| Digital Forensics | EXIF metadata and file evidence |
+| Malware Awareness | Malware fundamentals |
+| SOC Operations | SIEM and security-event monitoring |
+| Linux | SSH authentication logs and root UID |
+| Network Forensics | Wireshark Follow Stream |
+| Network Scanning | Nmap default scan and all-port scanning |
+| Cloud Security | AWS S3, IAM users and IAM roles |
+| AI Agent Security | Indirect prompt injection |
+| Safe Testing | Controlled impact demonstration and restoration |
 
-| Level | Escape route          | Revision | Status     |
-| ----- | --------------------- | -------- | ---------- |
-| 1     | The Phishing Pier     | Week 1   | ✅ Complete |
-| 2     | The Web Portal Tunnel | Week 2   | ✅ Complete |
-| 3     | The SOC Blind Spot    | Week 3   | ✅ Complete |
-| 4     | The Cloud Uplink      | Week 4   | ✅ Complete |
+#### Final completion results
 
-#### Recorded questions and answers
+| Metric | Result |
+|---|---:|
+| Final score | **4,080** |
+| Questions right | **23 / 28** |
+| Escape routes locked | **4 / 4** |
+| Balls remaining | **3** |
+| Level 1 — The Phishing Pier | ✅ Complete |
+| Level 2 — The Web Portal Tunnel | ✅ Complete |
+| Level 3 — The SOC Blind Spot | ✅ Complete |
+| Level 4 — The Cloud Uplink | ✅ Complete |
+| Advent of Cyber 2026 | ✅ Completed |
 
-| No. | Topic                                 | Correct answer                                   |
-| --: | ------------------------------------- | ------------------------------------------------ |
-|   1 | Lookalike domain                      | C — Lookalike domain                             |
-|   2 | Multi-stage prompting                 | B — Understand the topic and spot hallucinations |
-|   3 | Hidden page enumeration               | C — Gobuster                                     |
-|   4 | SQL injection defence                 | A — Parameterised queries                        |
-|   5 | Database query manipulation           | C — SQL injection                                |
-|   6 | `1=1` in SQL injection                | B — Always true                                  |
-|   7 | Gobuster `-w` flag                    | C — Wordlist                                     |
-|   8 | IDOR                                  | B — Insecure Direct Object Reference             |
-|   9 | HTTP form submission                  | A — POST                                         |
-|  10 | Image metadata                        | B — EXIF                                         |
-|  11 | Malware                               | A — Malicious software                           |
-|  12 | SIEM                                  | A — Security Information and Event Management    |
-|  13 | Linux SSH authentication logs         | A — `/var/log/auth.log`                          |
-|  14 | Wireshark conversation reconstruction | C — Follow Stream                                |
-|  15 | Safe impact demonstration             | A — Pause and restore the simulated heartbeat    |
-|  16 | Nmap full TCP port scan               | A — `-p-`                                        |
-|  17 | AWS object storage                    | C — S3                                           |
-|  18 | Indirect prompt injection             | C — An innocent user can trigger it              |
-|  19 | AWS IAM role                          | B — Trusted entity assumes it temporarily        |
-|  20 | Linux UID 0                           | B — root                                         |
-|  21 | Nmap default TCP scan                 | A — The 1,000 most common TCP ports              |
-
-**Run note:** The final game reported 23/28 correct answers. One captured question about Linux SSH authentication logs was initially missed; the game revealed `/var/log/auth.log` as the correct answer.
-
-Because questions were randomized and not all 28 prompts were captured, this is a record of the questions from my run, not an exhaustive answer key.
-
-#### Key technical concepts revised
-
-- Phishing and lookalike domains.
-- Multi-stage prompting and AI hallucination awareness.
-- Gobuster directory enumeration.
-- SQL injection and parameterized queries.
-- Insecure Direct Object References.
-- HTTP GET and POST methods.
-- EXIF metadata and digital forensics.
-- Malware fundamentals.
-- SIEM and SOC investigation.
-- Linux SSH authentication logs.
-- Wireshark Follow Stream.
-- Safe and controlled security testing.
-- Nmap default scanning and full-port enumeration.
-- AWS S3 object storage.
-- AWS IAM roles and temporary credentials.
-- Indirect prompt injection.
-- Linux root privileges.
-
-#### Useful technical commands
-
-**Gobuster**
-
-```bash
-gobuster dir -u http://TARGET \
-  -w /usr/share/wordlists/dirb/common.txt
-```
-
-**Linux SSH investigation**
-
-```bash
-sudo grep -i sshd /var/log/auth.log
-```
-
-**EXIF metadata**
-
-```bash
-exiftool photo.jpg
-```
-
-**Nmap full TCP port scan**
-
-```bash
-nmap -p- TARGET_IP
-```
-
-**Linux root verification**
-
-```bash
-id root
-```
-
-#### SOC Analyst and Blue Team takeaways
-
-- Inspect sender domains and look for suspicious character substitutions.
-- Investigate directory enumeration and suspicious web requests.
-- Use parameterized SQL queries and server-side authorisation checks.
-- Preserve original forensic evidence and validate metadata.
-- Correlate authentication, endpoint, network, and cloud events.
-- Review Linux authentication logs for failed and successful SSH logins.
-- Reconstruct network conversations with Wireshark.
-- Monitor IAM role assumption, S3 access, and cloud service activity.
-- Treat AI-retrieved content as untrusted.
-- Demonstrate impact safely in controlled environments and restore services.
-
-#### Final completion flag
+**Final completion flag**
 
 ```text
 THM{A0C_2026_C0mpl3t3}
 ```
 
-**Final achievement:** All four escape routes locked. Techo captured. Advent of Cyber 2026 completed!
+**SOC Analyst takeaways**
+- Inspect sender domains and recognise lookalike characters.
+- Use parameterised queries and server-side authorisation checks.
+- Investigate suspicious web enumeration and access-control behaviour.
+- Preserve forensic evidence and validate file metadata.
+- Correlate authentication, endpoint, network, and cloud events.
+- Review Linux authentication logs for suspicious SSH activity.
+- Reconstruct network conversations using Wireshark.
+- Monitor IAM role assumptions and cloud resource access.
+- Treat external content as untrusted when working with AI agents.
+- Validate impact only within authorised and controlled environments.
 
-**Video walkthrough:** [TryHackMe Advent of Cyber 2026 — Day 24](https://www.youtube.com/watch?v=dJupi9AoQ3Q)
+**Documentation note:** TryHackMe reported 23 correct answers out of 28. This repository records the question prompts captured during the run, not an exhaustive answer key for every randomized question.
 
-**TryHackMe room:** [Merry Christmas, Ya Filthy Animal](https://tryhackme.com/room/finalstand-aoc2026-3bt1fjyqaz)
+**Final reflection:** The final challenge reinforced how reconnaissance, web security, digital forensics, security monitoring, Linux, networking, AI security, and cloud identity fit together in practical security work.
 
-[Read the complete Day 24 writeup](./day-24/index.md)
+[Read the Day 24 writeup](./day-24/index.md)
 
 ---
 
 ## 🧠 Section 04 — Technical Skills Developed
 
-| Domain                  | Skills and concepts                                                                                                                                                                    |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Windows Security        | Event logs, Sysmon, PowerShell, LOLBins, scheduled tasks, user enumeration, Windows services, process security                                                                         |
-| Linux Security          | Bash, Linux enumeration, restricted shells, SUID, sudo, privilege escalation, authentication logs                                                                                      |
-| Network Security        | TCP/IP, HTTP, DNS, Nmap, TCP/UDP enumeration, banner grabbing, port knocking, packet analysis                                                                                          |
-| Web Security            | HTML, JavaScript, directory enumeration, IDOR, SQL injection, SSTI                                                                                                                     |
-| Authentication          | Password security, MFA, SSH authentication, session handling, access control                                                                                                           |
-| Digital Forensics       | PCAP analysis, memory analysis, file recovery, EXIF metadata, file signatures, embedded archive detection                                                                              |
-| Malware Analysis        | Info stealers, suspicious processes, DLL side-loading, LOTL and LOLBin abuse                                                                                                           |
-| AI and LLM Security     | System prompts, direct and indirect prompt injection, untrusted content, AI agent security, tool permissions, multi-stage prompting                                                    |
-| Reverse Engineering     | Ghidra, ELF headers, Windows crash dumps                                                                                                                                               |
-| Cryptography            | Base64, HMAC, MD5 length extension, RSA, RC4, XOR                                                                                                                                      |
-| Infrastructure Security | Docker, Redis, YAML deserialization, container security                                                                                                                                |
-| Automotive Security     | CAN communication, UDS diagnostics, ECU access control and vehicle-network segmentation                                                                                                |
-| Embedded Security       | ECU diagnostics, diagnostic authentication and access restrictions                                                                                                                     |
-| Cloud Security          | AWS IAM, IAM users and roles, STS AssumeRole, trust policies, permission boundaries, S3, Lambda, CloudTrail concepts, Azure resources, managed identities, OIDC and federated identity |
-| DevSecOps               | CI/CD security, deployment pipelines, build configuration and credential protection                                                                                                    |
-| Defensive Security      | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting                  |
-| Secure Development      | Input validation, safe parsing, parameterised SQL, race-condition awareness                                                                                                            |
-| Security Assessment     | Written authorisation, rules of engagement, scope management, reconnaissance, safe proof, impact reporting                                                                             |
+| Domain | Skills and concepts |
+|---|---|
+| Windows Security | Event logs, Sysmon, PowerShell, LOLBins, scheduled tasks, user enumeration, Windows services, process security |
+| Linux Security | Bash, Linux enumeration, restricted shells, SUID, sudo, privilege escalation, authentication logs |
+| Network Security | TCP/IP, HTTP, DNS, Nmap, TCP/UDP enumeration, banner grabbing, port knocking, packet analysis |
+| Web Security | HTML, JavaScript, directory enumeration, IDOR, SQL injection, SSTI |
+| Authentication | Password security, MFA, SSH authentication, session handling, access control |
+| Digital Forensics | PCAP analysis, memory analysis, file recovery, EXIF metadata, file signatures, embedded archive detection |
+| Malware Analysis | Info stealers, suspicious processes, DLL side-loading, LOTL and LOLBin abuse |
+| AI and LLM Security | System prompts, direct and indirect prompt injection, untrusted content, AI agent security, tool permissions |
+| Reverse Engineering | Ghidra, ELF headers, Windows crash dumps |
+| Cryptography | Base64, HMAC, MD5 length extension, RSA, RC4, XOR |
+| Infrastructure Security | Docker, Redis, YAML deserialization, container security |
+| Automotive Security | CAN communication, UDS diagnostics, ECU access control and vehicle-network segmentation |
+| Embedded Security | ECU diagnostics, diagnostic authentication and access restrictions |
+| Cloud Security | AWS IAM, IAM users and roles, STS AssumeRole, trust policies, permission boundaries, S3, Lambda, CloudTrail concepts, Azure resources, managed identities, OIDC and federated identity |
+| DevSecOps | CI/CD security, deployment pipelines, build configuration and credential protection |
+| Defensive Security | SIEM fundamentals, Sysmon correlation, PowerShell monitoring, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
+| Secure Development | Input validation, safe parsing, parameterised SQL, race-condition awareness |
+| Security Assessment | Written authorisation, rules of engagement, scope management, reconnaissance, safe proof, impact reporting |
+| Security Fundamentals | Phishing awareness, lookalike domains, HTTP methods, Nmap scanning fundamentals, and cybersecurity incident concepts |
 
 ---
 
 ## 🛠️ Section 05 — Tools and Technologies
 
-| Category              | Tools                                                                                                                                        |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lab Platform          | TryHackMe                                                                                                                                    |
-| Network Enumeration   | Nmap, Netcat                                                                                                                                 |
-| Password Auditing     | Hydra                                                                                                                                        |
-| Windows Investigation | Event Viewer, Sysmon, PowerShell, CyberChef, WinDbg, Sysinternals, Process Explorer, System Informer                                         |
-| Windows Internals     | Windows APIs, process handles, crash dumps                                                                                                   |
-| Linux                 | Linux Terminal, Bash, rbash, SSH, grep                                                                                                       |
-| Web Testing           | curl, Gobuster, wordlists, browser developer tools                                                                                           |
-| AI Security           | Browser-based AI agent simulation, calendar and email integration testing                                                                    |
-| File Forensics        | ExifTool, file, xxd, hexedit, strings, binwalk, unzip, sha256sum, ffprobe, readelf                                                           |
-| Network Forensics     | Wireshark, TShark                                                                                                                            |
-| Memory Forensics      | Volatility 3                                                                                                                                 |
-| Reverse Engineering   | Ghidra                                                                                                                                       |
-| Cryptography          | OpenSSL, CyberChef, Python                                                                                                                   |
-| Programming           | Python, SQL                                                                                                                                  |
-| Infrastructure        | Docker CLI, Redis CLI, AppArmor                                                                                                              |
-| Cloud and Identity    | AWS Management Console, AWS IAM, AWS STS, Amazon S3, AWS Lambda, AWS CloudShell, AWS CLI, Microsoft Azure, OIDC, federated identity concepts |
-| Documentation         | Markdown, Git, GitHub, GitHub Pages                                                                                                          |
-| SOC Concepts          | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting                                |
+| Category | Tools |
+|---|---|
+| Lab Platform | TryHackMe |
+| Network Enumeration | Nmap, Netcat |
+| Password Auditing | Hydra |
+| Windows Investigation | Event Viewer, Sysmon, PowerShell, CyberChef, WinDbg, Sysinternals, Process Explorer, System Informer |
+| Windows Internals | Windows APIs, process handles, crash dumps |
+| Linux | Linux Terminal, Bash, rbash, SSH, grep |
+| Web Testing | curl, Gobuster, wordlists, browser developer tools |
+| AI Security | Browser-based AI agent simulation, calendar and email integration testing |
+| File Forensics | ExifTool, file, xxd, hexedit, strings, binwalk, unzip, sha256sum, ffprobe, readelf |
+| Network Forensics | Wireshark, TShark |
+| Memory Forensics | Volatility 3 |
+| Reverse Engineering | Ghidra |
+| Cryptography | OpenSSL, CyberChef, Python |
+| Programming | Python, SQL |
+| Infrastructure | Docker CLI, Redis CLI, AppArmor |
+| Cloud and Identity | AWS Management Console, AWS IAM, AWS STS, Amazon S3, AWS Lambda, AWS CloudShell, AWS CLI, Microsoft Azure, OIDC, federated identity concepts |
+| Documentation | Markdown, Git, GitHub, GitHub Pages |
+| SOC Concepts | SIEM, log analysis, alert triage, authentication monitoring, incident investigation, evidence-based reporting |
 
 ---
 
 ## 🛡️ Section 06 — Mapping Labs to SOC Analyst L1 Skills
 
-| Lab            | SOC / Blue Team relevance                                                                                                                                         |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Day 01         | Windows event logs and user activity investigation                                                                                                                |
-| Day 02         | Authentication security and credential abuse                                                                                                                      |
-| Day 03         | Phishing and email threat identification                                                                                                                          |
-| Day 04         | Linux system investigation                                                                                                                                        |
-| Day 05         | OSINT and external threat intelligence                                                                                                                            |
-| Day 06, 11, 22 | AI security, prompt injection, LLM agent security and untrusted-content risks                                                                                     |
-| Day 07, 15     | Web traffic and HTTP investigation                                                                                                                                |
-| Day 08         | Web enumeration and exposed resources                                                                                                                             |
-| Day 09         | Access-control failures and IDOR                                                                                                                                  |
-| Day 10         | SQL injection and authentication bypass                                                                                                                           |
-| Day 12         | Race conditions and backend security                                                                                                                              |
-| Day 13         | SIEM fundamentals, log analysis, alert triage                                                                                                                     |
-| Day 14         | Malware awareness and information stealers                                                                                                                        |
-| Day 16         | SSH brute-force detection, Linux authentication logs, account compromise investigation                                                                            |
-| Day 17         | Digital forensics, file signature analysis, EXIF metadata, embedded archive investigation                                                                         |
-| Day 18         | ClickFix, PowerShell analysis, LOLBins, Sysmon event correlation, certutil download abuse, scheduled-task persistence                                             |
-| Day 19         | Authorisation, scope management, reconnaissance, evidence-led attack paths, safe impact validation, security reporting                                            |
-| Day 20         | Network reconnaissance, TCP/UDP service exposure, port knocking and banner analysis                                                                               |
-| Day 21         | Linux privilege escalation, sudo vulnerability monitoring, SUID auditing and root-level execution                                                                 |
-| Day 22         | Indirect prompt injection, AI agent activity monitoring, tool misuse and information disclosure                                                                   |
-| Day 23         | AWS IAM enumeration, role assumption, trust policies, permission boundaries, S3 access, Lambda execution, CloudTrail investigation and cloud privilege escalation |
-| Day 24         | Phishing, web security, SQL injection, digital forensics, SIEM, Linux authentication, Wireshark, Nmap, AWS and AI security revision                               |
-| SQ1, SQ3       | Linux enumeration and privilege escalation                                                                                                                        |
-| SQ2            | File and binary forensics                                                                                                                                         |
-| SQ4            | Windows endpoint and process security                                                                                                                             |
-| SQ5            | Windows memory forensics and DLL side-loading                                                                                                                     |
-| SQ6            | SSTI, YAML deserialization, Docker, Redis                                                                                                                         |
-| SQ7            | Unicode identity handling, SQL injection, cryptography, binary protocols, Linux security, memory safety                                                           |
-| SQ8            | Cloud security, OIDC identity federation, Azure resources, managed identities, CI/CD security and cloud investigation                                             |
-| SQ9            | PHP application security, cookie integrity, HTTP request parsing, WAF boundaries, CAN diagnostics, UDS and automotive network segmentation                        |
+| Lab | SOC / Blue Team relevance |
+|---|---|
+| Day 01 | Windows event logs and user activity investigation |
+| Day 02 | Authentication security and credential abuse |
+| Day 03 | Phishing and email threat identification |
+| Day 04 | Linux system investigation |
+| Day 05 | OSINT and external threat intelligence |
+| Day 06, 11, 22 | AI security, prompt injection, LLM agent security and untrusted-content risks |
+| Day 07, 15 | Web traffic and HTTP investigation |
+| Day 08 | Web enumeration and exposed resources |
+| Day 09 | Access-control failures and IDOR |
+| Day 10 | SQL injection and authentication bypass |
+| Day 12 | Race conditions and backend security |
+| Day 13 | SIEM fundamentals, log analysis, alert triage |
+| Day 14 | Malware awareness and information stealers |
+| Day 16 | SSH brute-force detection, Linux authentication logs, account compromise investigation |
+| Day 17 | Digital forensics, file signature analysis, EXIF metadata, embedded archive investigation |
+| Day 18 | ClickFix, PowerShell analysis, LOLBins, Sysmon event correlation, certutil download abuse, scheduled-task persistence |
+| Day 19 | Authorisation, scope management, reconnaissance, evidence-led attack paths, safe impact validation, security reporting |
+| Day 20 | Network reconnaissance, TCP/UDP service exposure, port knocking and banner analysis |
+| Day 21 | Linux privilege escalation, sudo vulnerability monitoring, SUID auditing and root-level execution |
+| Day 22 | Indirect prompt injection, AI agent activity monitoring, tool misuse and information disclosure |
+| Day 23 | AWS IAM enumeration, role assumption, trust policies, permission boundaries, S3 access, Lambda execution, CloudTrail investigation and cloud privilege escalation |
+| Day 24 | Phishing indicators, web security fundamentals, SIEM concepts, Linux authentication, network analysis, AWS identity, AI security and safe impact validation |
+| SQ1, SQ3 | Linux enumeration and privilege escalation |
+| SQ2 | File and binary forensics |
+| SQ4 | Windows endpoint and process security |
+| SQ5 | Windows memory forensics and DLL side-loading |
+| SQ6 | SSTI, YAML deserialization, Docker, Redis |
+| SQ7 | Unicode identity handling, SQL injection, cryptography, binary protocols, Linux security, memory safety |
+| SQ8 | Cloud security, OIDC identity federation, Azure resources, managed identities, CI/CD security and cloud investigation |
+| SQ9 | PHP application security, cookie integrity, HTTP request parsing, WAF boundaries, CAN diagnostics, UDS and automotive network segmentation |
 
 ### Practical SOC skills I'm building
 
@@ -1375,6 +1261,7 @@ THM{A0C_2026_C0mpl3t3}
 - Documenting evidence, impact, recommendations, and assessment limitations.
 - Understanding cloud identity, access and deployment security.
 - Investigating risks involving connected AI agents and untrusted external content.
+- Revising core cybersecurity concepts across phishing, web security, SOC monitoring, networking, Linux and cloud security.
 
 ---
 
@@ -1384,9 +1271,10 @@ THM{A0C_2026_C0mpl3t3}
 
 - [x] Day 01–05
 - [x] Day 06–10
-- [x] Day 11–23
-- [x] Day 24
-- [x] Complete all 24 daily challenges
+- [x] Day 11–15
+- [x] Day 16–20
+- [x] Day 21–24
+- [x] Complete all 24 Advent of Cyber challenges
 
 ### SideQuests
 
@@ -1418,16 +1306,15 @@ THM{A0C_2026_C0mpl3t3}
 - [x] Add Day 23 AWS IAM and cloud privilege-escalation writeup.
 - [x] Document Day 23 IAM enumeration, STS role assumption, S3 vault access and Lambda execution.
 - [x] Add Day 23 YouTube video walkthrough and thumbnail.
-- [x] Prepare Day 24 final-showdown writeup and record the final game results.
-- [x] Document all four Day 24 escape routes and captured revision questions.
-- [x] Record the final Day 24 completion flag.
+- [x] Add Day 24 final showdown writeup and completion record.
+- [x] Record Day 24 score, question results, escape routes and final flag.
 - [x] Add SQ8 completion record.
 - [x] Add SQ9 completion record after TryHackMe showed 100% completion.
 - [x] Add SQ9 paid lab assistance information.
 - [x] Update SideQuest progress to 9/9 and points to 690.
 - [ ] Add original screenshots to every writeup.
 - [ ] Review every writeup for technical accuracy.
-- [ ] Publish all 24 daily writeups to GitHub.
+- [ ] Verify that all 24 daily writeups are published in the repository.
 - [ ] Keep the live portfolio updated.
 - [ ] Publish regular LinkedIn progress updates.
 - [ ] Connect lab investigations with practical SOC projects.
@@ -1554,13 +1441,23 @@ SQ8 and SQ9 are published as completion-focused records. Their actual flags, cre
 
 ## 🔗 Section 10 — Connect With Me
 
-\<p align="center">   \<a href="[https://tryhackme.com/p/ArpitKumar28](https://tryhackme.com/p/ArpitKumar28)">     \<img src="[https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge\&logo=tryhackme)" alt="TryHackMe Profile" />   \</a>   \<a href="[https://github.com/arpitkumar28](https://github.com/arpitkumar28)">     \<img src="[https://img.shields.io/badge/GitHub-arpitkumar28-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-arpitkumar28-black?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a>   \<a href="[https://www.linkedin.com/in/arpitkumar0211/](https://www.linkedin.com/in/arpitkumar0211/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Arpit%20Kumar-blue?style=for-the-badge](https://img.shields.io/badge/LinkedIn-Arpit%20Kumar-blue?style=for-the-badge)" alt="LinkedIn Profile" />   \</a> \</p>
+<p align="center">
+  <a href="https://tryhackme.com/p/ArpitKumar28">
+    <img src="https://img.shields.io/badge/TryHackMe-ArpitKumar28-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Profile" />
+  </a>
+  <a href="https://github.com/arpitkumar28">
+    <img src="https://img.shields.io/badge/GitHub-arpitkumar28-black?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/arpitkumar0211/">
+    <img src="https://img.shields.io/badge/LinkedIn-Arpit%20Kumar-blue?style=for-the-badge" alt="LinkedIn Profile" />
+  </a>
+</p>
 
-**Project repository:**
-[https://github.com/arpitkumar28/Advent-of-Cyber-2026](https://github.com/arpitkumar28/Advent-of-Cyber-2026)
+**Project repository:**  
+https://github.com/arpitkumar28/Advent-of-Cyber-2026
 
-**Live GitHub Pages portfolio:**
-[https://arpitkumar28.github.io/Advent-of-Cyber-2026/](https://arpitkumar28.github.io/Advent-of-Cyber-2026/)
+**Live GitHub Pages portfolio:**  
+https://arpitkumar28.github.io/Advent-of-Cyber-2026/
 
 ---
 
@@ -1574,30 +1471,30 @@ All testing and security exercises are performed within the intended lab environ
 
 ## 🎄 Final Progress
 
-| Achievement                 |      Result |
-| --------------------------- | ----------: |
-| Daily Advent challenges     | **24 / 24** |
-| Daily challenges remaining  |       **0** |
-| Daily completion            |    **100%** |
-| SideQuests                  |   **9 / 9** |
-| SideQuest points            |     **690** |
-| SideQuest completion        |    **100%** |
-| Day 24 final score          |   **4,080** |
-| Day 24 questions right      | **23 / 28** |
-| Day 24 escape routes locked |   **4 / 4** |
+| Achievement | Result |
+|---|---:|
+| Daily Advent challenges | **24 / 24** |
+| Daily challenges remaining | **0** |
+| Daily completion | **100%** |
+| SideQuests | **9 / 9** |
+| SideQuest points | **690** |
+| SideQuest completion | **100%** |
+| Day 24 final score | **4,080** |
+| Day 24 questions correct | **23 / 28** |
+| Day 24 escape routes locked | **4 / 4** |
 
-**All 24 daily challenges completed. Advent of Cyber 2026 is finished.**
+**24 daily challenges completed. All four weeks finished.**
 
 **9 SideQuests completed. 690 points earned.**
 
-**24 days. Four weeks. All four escape routes secured.**
+**One complete Advent of Cyber journey — from the first investigation to the final showdown.**
 
 Learning cybersecurity one challenge at a time.
 
-\<p align="center">
-&#x20; \<b>Keep learning. Keep investigating. Keep securing. 🔐\</b>
-\</p>
+<p align="center">
+  <b>Keep learning. Keep investigating. Keep securing. 🔐</b>
+</p>
 
-\<p align="center">
-&#x20; \#TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #AIsecurity #LLMSecurity #PromptInjection #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #CloudSecurity #AzureSecurity #OIDC #DevSecOps #LearningJourney
-\</p>
+<p align="center">
+  #TryHackMe #AdventOfCyber2026 #CyberSecurity #InfoSec #EthicalHacking #SOC #BlueTeam #AIsecurity #LLMSecurity #PromptInjection #DigitalForensics #MemoryForensics #Wireshark #Volatility3 #WindowsSecurity #NetworkSecurity #ContainerSecurity #LinuxSecurity #CloudSecurity #AzureSecurity #OIDC #DevSecOps #LearningJourney
+</p>
