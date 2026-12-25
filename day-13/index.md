@@ -1,6 +1,6 @@
 ---
-title: "Day 13: SOC Triage and SIEM Log Investigation"
-description: "Follow a SOC investigation using SIEM searches, log correlation and alert triage to turn security events into defensible incident findings effectively."
+title: "Day 13: SOC Triage and SIEM Investigation"
+description: "Use SIEM events, network and host context, and alert triage to investigate a blackout and produce a defensible SOC hand-off."
 permalink: /day-13/
 tags:
   - "TryHackMe"
@@ -11,7 +11,7 @@ tags:
   - "Blue Team"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 13: Neighbourhood Watch
+# Day 13: SOC Triage and SIEM Investigation
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

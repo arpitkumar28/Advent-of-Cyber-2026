@@ -1,6 +1,6 @@
 ---
-title: "Day 07: Home Page Alone | Web and DNS Investigation"
-description: "Investigate HTML, CSS, JavaScript, DNS and HTTP behaviour to identify application details and understand how a web request chain is traced in the lab."
+title: "Day 07: Web Page, DNS and HTTP Investigation"
+description: "Investigate HTML, CSS, JavaScript, DNS resolution and HTTP GET/POST behaviour to understand the suspicious Wareville web page."
 permalink: /day-07/
 tags:
   - "TryHackMe"
@@ -12,7 +12,7 @@ tags:
   - "HTTP"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 07: Home (Page) Alone
+# Day 07: Web Page, DNS and HTTP Investigation
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

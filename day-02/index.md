@@ -1,6 +1,6 @@
 ---
-title: "Day 02: Credential Security and Password Attacks"
-description: "Learn password-security fundamentals through credential testing, MFA analysis and defensive steps that protect accounts from phishing and login attacks."
+title: "Day 02: Password Security and Credential Attacks"
+description: "Learn weak-password risks, credential stuffing, password managers and MFA through the Advent of Cyber challenge and its defensive password practices."
 permalink: /day-02/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Authentication"
 ---
 
-# 🔑 Day 02 — Key Under the Mat
+# Day 02: Password Security and Credential Attacks
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

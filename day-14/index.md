@@ -1,6 +1,6 @@
 ---
-title: "Day 14: Info-Stealer and Password-Security Awareness"
-description: "Understand how info-stealer malware targets browser credentials and compare browser storage with password managers and multi-factor authentication."
+title: "Day 14: Info-Stealer Malware and Password Security"
+description: "Learn how info-stealer malware targets browser credentials and compare browser storage with password managers and multi-factor authentication."
 permalink: /day-14/
 tags:
   - "TryHackMe"
@@ -11,7 +11,7 @@ tags:
   - "MFA"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket
+# Day 14: Info-Stealer Malware and Password Security
 Platform: TryHackMe
 Event: Advent of Cyber 2026
 Day: 14

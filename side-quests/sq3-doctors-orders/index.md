@@ -1,6 +1,6 @@
 ---
-title: "SQ3: Doctors Orders | OSINT and DICOM Security"
-description: "Follow OSINT findings into a DICOM environment, investigate command injection and use Linux enumeration to complete an authorised boot-to-root lab."
+title: "SQ3: Doctors Orders OSINT and DICOM Security"
+description: "Trace an OSINT lead into a DICOM environment, investigate command execution and use Linux enumeration and cron wildcard abuse in the lab."
 permalink: /side-quests/sq3-doctors-orders/
 tags:
   - TryHackMe
@@ -15,7 +15,7 @@ tags:
   - SOC
 ---
 
-# TryHackMe — SQ3: Doctors Orders
+# SQ3: Doctors Orders OSINT and DICOM Security
 
 > Help Sheriff Hashley investigate what is happening to Dr. Will and the Cypher Creek Clinic.
 

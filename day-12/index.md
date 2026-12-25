@@ -1,6 +1,6 @@
 ---
 title: "Day 12: Race Conditions in Web Applications"
-description: "Investigate concurrent request handling, backend state validation and database transactions to understand how race conditions compromise logic."
+description: "Test concurrent HTTP requests, explain shared-state timing bugs and review atomic operations, locks, transactions and idempotency controls."
 permalink: /day-12/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Concurrency"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 12: Last Cookie Standing
+# Day 12: Race Conditions in Web Applications
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

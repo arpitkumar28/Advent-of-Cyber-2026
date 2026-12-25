@@ -1,6 +1,6 @@
 ---
-title: "SQ8: The Stream | AI and Cross-Cloud Security"
-description: "Trace a cloud attack chain through prompt injection, OIDC federation, Azure DevOps and AWS trust relationships to recover deleted snapshot evidence."
+title: "SQ8: The Stream AI and Cross-Cloud Security"
+description: "Trace prompt injection, OIDC federation, Azure DevOps and AWS trust relationships, then recover evidence from an EBS snapshot."
 permalink: /side-quests/sq8-the-stream/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "AI and Cloud Security"
 ---
 
-# SQ8 — The Stream
+# SQ8: The Stream AI and Cross-Cloud Security
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SideQuest">

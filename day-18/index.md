@@ -1,6 +1,6 @@
 ---
-title: "Day 18: Detecting Living-Off-the-Land Attacks"
-description: "Investigate ClickFix phishing, encoded PowerShell, certutil downloads and Sysmon events to identify living-off-the-land persistence and detect it."
+title: "Day 18: ClickFix and Living-Off-the-Land Detection"
+description: "Trace ClickFix phishing, encoded PowerShell and LOLBin activity through Sysmon events to detect a living-off-the-land intrusion chain."
 permalink: /day-18/
 tags:
   - TryHackMe
@@ -18,7 +18,7 @@ tags:
   - Incident Response
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 18: Homemade
+# Day 18: ClickFix and Living-Off-the-Land Detection
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

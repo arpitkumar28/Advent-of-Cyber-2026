@@ -1,6 +1,6 @@
 ---
-title: "Day 06: hLLM Alone | LLM Security Fundamentals"
-description: "Explore language-model behaviour, token prediction and prompt manipulation while learning how practical LLM security weaknesses can be identified."
+title: "Day 06: hLLM Alone — LLM Security Fundamentals"
+description: "Understand next-token prediction, transformer behaviour and LLM hallucinations, with practical phishing analysis and security-research examples."
 permalink: /day-06/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Phishing Analysis"
 ---
 
-# 🤖 TryHackMe Advent of Cyber 2026 — Day 06: hLLM Alone
+# Day 06: hLLM Alone — LLM Security Fundamentals
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

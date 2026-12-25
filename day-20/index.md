@@ -1,6 +1,6 @@
 ---
-title: "Day 20: Nmap and Port-Knocking Reconnaissance"
-description: "Discover TCP and UDP services with Nmap, analyse banners and relay traffic, then follow a port-knocking sequence to expose a gated control channel."
+title: "Day 20: Nmap Port-Knocking and Network Reconnaissance"
+description: "Use TCP and UDP discovery, service banners and a port-knocking sequence to expose a hidden control channel in an authorized lab."
 permalink: /day-20/
 tags:
 - TryHackMe
@@ -20,7 +20,7 @@ tags:
 - Blue Team
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 20: Casing the Joint
+# Day 20: Nmap Port-Knocking and Network Reconnaissance
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

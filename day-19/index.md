@@ -1,7 +1,7 @@
 ---
 
-title: "Day 19: Battle Plan | Authorised Security Testing"
-description: "Learn how written authorisation, scope boundaries, reconnaissance, reversible testing and evidence-led reporting govern professional security assessments."
+title: "Day 19: Authorized Security Testing and Rules of Engagement"
+description: "Learn how written authorization, scope, reconnaissance and evidence-led reporting govern a professional penetration test."
 permalink: /day-19/
 tags:
 
@@ -21,7 +21,7 @@ tags:
 
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 19: Battle Plan
+# Day 19: Authorized Security Testing and Rules of Engagement
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

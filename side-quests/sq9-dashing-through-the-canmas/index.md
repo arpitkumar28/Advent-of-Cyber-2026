@@ -1,6 +1,6 @@
 ---
-title: "SQ9: Dashing Through the CAN-mas | Automotive Security"
-description: "Analyse PHP and SQL weaknesses, WAF request handling and CAN-over-TCP diagnostics to investigate this automotive security challenge workflow."
+title: "SQ9: CAN-mas PHP, SQL and Automotive Security"
+description: "Investigate PHP and SQL weaknesses, WAF handling and CAN-over-TCP diagnostics across a three-stage automotive boot-to-root challenge."
 permalink: /side-quests/sq9-dashing-through-the-canmas/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Automotive Security"
 ---
 
-# SQ9 — Dashing Through the CAN-mas
+# SQ9: CAN-mas PHP, SQL and Automotive Security
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SideQuest">

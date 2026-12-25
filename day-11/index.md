@@ -1,6 +1,6 @@
 ---
-title: "Day 11: Prompt Injection and LLM Security"
-description: "Learn direct and indirect prompt-injection concepts, system prompts and practical controls for protecting large-language-model applications."
+title: "Day 11: Direct Prompt Injection and LLM Security"
+description: "Investigate system prompts and direct prompt injection in WarevilleBot, and review controls for secrets, input filtering and external authorization."
 permalink: /day-11/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "AI Security"
 ---
 
-# 🧠 TryHackMe Advent of Cyber 2026 — Day 11: Say the Magic Words
+# Day 11: Direct Prompt Injection and LLM Security
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

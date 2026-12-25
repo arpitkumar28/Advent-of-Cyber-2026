@@ -1,6 +1,6 @@
 ---
-title: "Day 04: Linux CLI Security and File System Investigation"
-description: "Practise Linux command-line investigation, filesystem navigation and Bash techniques to locate evidence and answer the Advent of Cyber challenge."
+title: "Day 04: Linux CLI and File System Investigation"
+description: "Use Linux commands to inspect users, services, filesystem files and a Bash script while investigating the /home Alone challenge in TryHackMe."
 permalink: /day-04/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Bash"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 04: /home Alone
+# Day 04: Linux CLI and File System Investigation
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

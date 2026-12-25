@@ -1,6 +1,6 @@
 ---
-title: "SQ2: Box Office | MP4 and ELF Forensics"
-description: "Recover hidden ELF data from an MP4 file, reconstruct an executable and analyse its structure to solve this Cypher Creek SideQuest accurately."
+title: "SQ2: Box Office MP4 and ELF Forensics"
+description: "Recover hidden ELF data from an MP4 container, reconstruct an executable and run the recovered binary to validate the final finding."
 permalink: /side-quests/sq2-box-office/
 tags:
   - TryHackMe
@@ -13,7 +13,7 @@ tags:
   - Linux
 ---
 
-# TryHackMe — SQ2: Box Office
+# SQ2: Box Office MP4 and ELF Forensics
 
 > **The Bandit Yeti sent a video message. Look deep within.**
 

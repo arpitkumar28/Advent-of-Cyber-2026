@@ -1,6 +1,6 @@
 ---
-title: "SQ7: Peak 404 | Multi-Path Boot-to-Root Challenge"
-description: "Follow red and blue attack paths through web, cryptographic and Linux challenges to capture seven flags and understand the complete summit beacon compromise."
+title: "SQ7: Peak 404 Cryptography and Privilege Escalation"
+description: "Follow the red and blue paths through web, cryptographic and Linux challenges, with verified findings and seven accepted flags."
 permalink: /side-quests/sq7-peak-404/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Boot2Root"
 ---
 
-# 🏔️ SQ7 — Peak 404: Summit Not Found | TryHackMe Advent of Cyber 2026
+# SQ7: Peak 404 Cryptography and Privilege Escalation
 
 <p align="center">
 &#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%207-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ7" />

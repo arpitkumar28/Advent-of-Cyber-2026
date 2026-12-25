@@ -1,6 +1,6 @@
 ---
-title: "SQ6: The Matryoshka | Container Boot-to-Root"
-description: "Walk through server-side template injection, unsafe YAML processing, container boundaries and Linux privilege escalation across a segmented lab."
+title: "SQ6: The Matryoshka SSTI, YAML and Container Security"
+description: "Trace SSTI, unsafe YAML parsing, SUID restrictions and Docker socket access across nested containers in a Cypher Creek boot-to-root lab."
 permalink: /side-quests/sq6-the-matryoshka/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Linux Security"
 ---
 
-# 🪆 SQ6 — The Matryoshka | TryHackMe Advent of Cyber 2026
+# SQ6: The Matryoshka SSTI, YAML and Container Security
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-SideQuest%206-red?style=for-the-badge" alt="TryHackMe SQ6" />

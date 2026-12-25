@@ -1,6 +1,6 @@
 ---
-title: "Day 21: Linux Privilege Escalation and CVE-2025-32463"
-description: "Enumerate SUID and sudo configurations, then study a chroot-based privilege-escalation vulnerability in an authorised TryHackMe lab and its defences."
+title: "Day 21: Linux Privilege Escalation with CVE-2025-32463"
+description: "Enumerate sudo and privilege boundaries, explain the sudo chroot vulnerability and verify root escalation in an authorized TryHackMe lab."
 permalink: /day-21/
 tags:
 - TryHackMe
@@ -19,7 +19,7 @@ tags:
 - Blue Team
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 21: Top of the Stairs
+# Day 21: Linux Privilege Escalation with CVE-2025-32463
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

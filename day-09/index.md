@@ -1,6 +1,6 @@
 ---
-title: "Day 09: IDOR and Broken Access Control Investigation"
-description: "Identify insecure direct object references, test authorization boundaries and explain how object-level access controls should prevent data exposure."
+title: "Day 09: IDOR and Broken Access Control"
+description: "Identify insecure direct object references, test account object identifiers and explain server-side authorization controls for the subscriber portal."
 permalink: /day-09/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Web Security"
 ---
 
-# 🏠 TryHackMe Advent of Cyber 2026 — Day 09: Next Door Neighbour
+# Day 09: IDOR and Broken Access Control
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

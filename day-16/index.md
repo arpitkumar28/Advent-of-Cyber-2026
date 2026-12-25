@@ -1,6 +1,6 @@
 ---
-title: "Day 16: Detecting SSH Brute-Force Attacks"
-description: "Investigate SSH authentication failures and Linux authentication logs to identify brute-force activity and support a SOC-level incident assessment."
+title: "Day 16: SSH Brute-Force Detection in Linux Logs"
+description: "Investigate SSH authentication failures, correlate source addresses and timestamps, and identify a successful login from Linux authentication logs."
 permalink: /day-16/
 tags:
   - TryHackMe
@@ -14,7 +14,7 @@ tags:
   - Blue Team
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 16: Footprints in the Snow
+# Day 16: SSH Brute-Force Detection in Linux Logs
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

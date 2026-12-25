@@ -1,6 +1,6 @@
 ---
-title: "Day 23: AWS IAM and Cloud Privilege Escalation"
-description: "Investigate AWS IAM identities, STS role assumption and trust relationships, then trace S3 and Lambda permissions to a cloud escalation path."
+title: "Day 23: AWS IAM Role Escalation and Cloud Security"
+description: "Enumerate AWS IAM users and policies, assume roles, inspect S3 objects and trace Lambda permissions in a cloud privilege-escalation lab."
 permalink: /day-23/
 tags:
   - TryHackMe
@@ -20,7 +20,7 @@ tags:
   - Blue Team
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 23: IAM Home Alone
+# Day 23: AWS IAM Role Escalation and Cloud Security
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />
@@ -28,9 +28,6 @@ tags:
   <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Completed" />
 </p>
 
-<p align="center">
-  <img src="./assets/day-23-iam-home-alone-thumbnail.png" alt="TryHackMe Advent of Cyber 2026 Day 23 IAM Home Alone" width="100%" />
-</p>
 
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026  

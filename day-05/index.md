@@ -1,6 +1,6 @@
 ---
-title: "Day 05: Open House | OSINT and PDF Investigation"
-description: "Use website enumeration, OSINT and PDF metadata analysis to trace an identity and understand how exposed information supports phishing investigations."
+title: "Day 05: OSINT and PDF Metadata Investigation"
+description: "Use OSINT, robots.txt discovery and PDF metadata analysis to trace exposed employee information in the Open House challenge."
 permalink: /day-05/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Website Enumeration"
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 05: Open House
+# Day 05: OSINT and PDF Metadata Investigation
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

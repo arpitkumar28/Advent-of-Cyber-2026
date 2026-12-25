@@ -1,6 +1,6 @@
 ---
-title: "Day 08: Behind Every Door | Directory Enumeration"
-description: "Use Gobuster directory discovery to enumerate exposed web paths, interpret findings and assess the security of hidden application resources."
+title: "Day 08: Hidden Directory Enumeration with Gobuster"
+description: "Enumerate exposed web paths with Gobuster, interpret HTTP status codes and investigate a configuration file in the Behind Every Door challenge."
 permalink: /day-08/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Directory Discovery"
 ---
 
-# 🚪 TryHackMe Advent of Cyber 2026 — Day 08: Behind Every Door
+# Day 08: Hidden Directory Enumeration with Gobuster
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

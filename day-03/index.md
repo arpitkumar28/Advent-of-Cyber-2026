@@ -1,6 +1,6 @@
 ---
-title: "Day 03: Gone Phishing | Email Threat Investigation"
-description: "Investigate suspicious email activity, inspect message indicators and identify phishing techniques that can lead to credential theft or account compromise."
+title: "Day 03: Gone Phishing — Email Threat Investigation"
+description: "Analyse suspicious email indicators, sender context and malicious links in the Gone Phishing challenge, then identify safe checks and verified answers."
 permalink: /day-03/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Email Security"
 ---
 
-# TryHackMe Advent of Cyber 2026 — Day 03: Gone Phishing
+# Day 03: Gone Phishing — Email Threat Investigation
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  

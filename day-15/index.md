@@ -1,6 +1,6 @@
 ---
-title: "Day 15: Wireshark Network Forensics and PCAP Analysis"
-description: "Analyse packet captures with Wireshark, filter HTTP traffic and reconstruct network evidence to investigate authentication and host activity."
+title: "Day 15: Wireshark PCAP and Network Forensics"
+description: "Filter HTTP traffic in Wireshark, follow packet streams and identify authentication evidence in a PCAP investigation of the Wareville blackout."
 permalink: /day-15/
 tags:
   - TryHackMe
@@ -12,7 +12,7 @@ tags:
   - Blue Team
 ---
 
-# TryHackMe Advent of Cyber 2026 — Day 15: Who Turned Out the Lights?
+# Day 15: Wireshark PCAP and Network Forensics
 
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026  

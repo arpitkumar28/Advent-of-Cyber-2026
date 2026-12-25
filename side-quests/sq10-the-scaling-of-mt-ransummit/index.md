@@ -1,6 +1,6 @@
 ---
-title: "SQ10: The Scaling of Mt. Ransummit | Network Security"
-description: "Investigate message brokers, Linux privilege escalation, LDAP, Active Directory trusts and certificate services across the Cypher Creek enterprise network."
+title: "SQ10: LDAP, Active Directory and Kerberos Investigation"
+description: "Investigate message brokers, Linux scheduled tasks, LDAP discovery, Active Directory trusts and certificate security across an enterprise network."
 permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Network Security"
 ---
 
-# 🏔️ SQ10 — The Scaling of Mt. Ransummit | TryHackMe Advent of Cyber 2026
+# SQ10: LDAP, Active Directory and Kerberos Investigation
 
 <p align="center">
 &#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ10" />

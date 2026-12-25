@@ -1,6 +1,6 @@
 ---
-title: "SQ4: Hand-Me-Down | Windows Process Security"
-description: "Investigate crash dumps and unsafe Windows process handles, examine a privileged service and analyse the resulting local SYSTEM escalation techniques."
+title: "SQ4: Hand-Me-Down Windows Process Privilege Escalation"
+description: "Analyse a crash dump and Windows service behaviour, inspect process handles and explain the route to SYSTEM privileges from a standard account."
 permalink: /side-quests/sq4-hand-me-down/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Windows Security"
 ---
 
-# SQ4 — Hand-Me-Down
+# SQ4: Hand-Me-Down Windows Process Privilege Escalation
 
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026 — Cypher Creek SideQuests  

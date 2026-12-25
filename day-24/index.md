@@ -1,6 +1,6 @@
 ---
-title: "Day 24: The Final Cybersecurity Showdown"
-description: "Review phishing, web exploitation, SQL injection, IDOR and cloud concepts in the Advent of Cyber 2026 final challenge and document the results."
+title: "Day 24: Final Cybersecurity Showdown Review"
+description: "Review phishing, web exploitation, SQL injection, IDOR, SIEM, Wireshark, AWS IAM and Linux concepts across the final Advent of Cyber challenge."
 permalink: /day-24/
 tags:
   - TryHackMe
@@ -22,7 +22,7 @@ tags:
   - SOC
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 24: Merry Christmas, Ya Filthy Animal
+# Day 24: Final Cybersecurity Showdown Review
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

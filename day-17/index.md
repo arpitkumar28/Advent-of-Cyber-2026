@@ -1,6 +1,6 @@
 ---
-title: "Day 17: Digital Forensics and Evidence Recovery"
-description: "Repair file signatures, examine EXIF metadata and recover embedded evidence to investigate a digital-forensics challenge in a controlled lab."
+title: "Day 17: JPEG Repair and Digital Forensics"
+description: "Repair file signatures, inspect JPEG and EXIF evidence, recover embedded data and explain the evidence in a controlled digital-forensics lab."
 permalink: /day-17/
 tags:
   - TryHackMe
@@ -16,7 +16,7 @@ tags:
   - Blue Team
 ---
 
-# 🎄 TryHackMe Advent of Cyber 2026 — Day 17: Unwrap the Evidence
+# Day 17: JPEG Repair and Digital Forensics
 
 <p align="center">
   <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe Advent of Cyber 2026" />

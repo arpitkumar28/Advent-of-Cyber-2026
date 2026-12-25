@@ -1,6 +1,6 @@
 ---
-title: "SQ5: Silent Night | Memory and Network Forensics"
-description: "Analyse memory, DLL side-loading, reverse engineering and TLS evidence to investigate a Silent Night Cypher Creek SideQuest compromise in detail."
+title: "SQ5: Silent Night Memory and Network Forensics"
+description: "Correlate Windows memory artifacts and a PCAP, investigate DLL side-loading, reverse engineer a binary and recover TLS data through decryption."
 permalink: /side-quests/sq5-silent-night/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Digital Forensics"
 ---
 
-# SQ5 — Silent Night
+# SQ5: Silent Night Memory and Network Forensics
 
 **Platform:** TryHackMe  
 **Event:** Advent of Cyber 2026 — Cypher Creek SideQuests  

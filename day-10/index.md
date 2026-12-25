@@ -1,6 +1,6 @@
 ---
 title: "Day 10: SQL Injection and Authentication Bypass"
-description: "Walk through SQL-injection and authentication-bypass concepts, analyse SQL comments and learn why parameterised queries protect applications."
+description: "Understand SQL comments and query manipulation through a login form, then compare vulnerable logic with parameterized query protections."
 permalink: /day-10/
 tags:
   - "TryHackMe"
@@ -10,7 +10,7 @@ tags:
   - "Web Security"
 ---
 
-# 🔓 TryHackMe Advent of Cyber 2026 — Day 10: Let Myself In
+# Day 10: SQL Injection and Authentication Bypass
 
 > **Platform:** TryHackMe  
 > **Event:** Advent of Cyber 2026  
