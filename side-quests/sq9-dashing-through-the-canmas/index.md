@@ -47,6 +47,10 @@ The investigation moves through three environments:
 
 The challenge demonstrates how separate weaknesses can be chained together to cross trust boundaries.
 
+### Evidence boundary
+
+The three stages use simulated and authorised lab services. A database result, HTTP response or CAN frame establishes the behaviour of that stage; it does not prove an effect on a real vehicle or production network. CAN, ISO-TP and UDS terms below describe the diagnostic protocol used by the gateway, while the flags identify the verified checkpoints for this room.
+
 ## Answer summary — all three flags
 
 | Question | Flag |
@@ -637,6 +641,10 @@ THM{d14g_m0dul3_pwn3d_g4t3w4y}
 ## References
 
 - [Official TryHackMe room — SQ9: Dashing Through the CAN-mas](https://tryhackme.com/room/sq9-dashing-through-the-canmas-gffgrw)
+- [OWASP — SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+- [OWASP — Path Traversal](https://owasp.org/www-community/attacks/Path_Traversal)
+- [ISO 15765 — Diagnostic communication over CAN](https://www.iso.org/standard/66574.html)
+- [ISO 14229 — Unified Diagnostic Services](https://www.iso.org/standard/72439.html)
 - [SQ9: Dashing Through the CAN-mas Walkthrough](https://j0k34.medium.com/sq9-dashing-through-the-can-mas-walkthrough-95918a0d5041)
 - [Side Quest 9: Dashing Through the CAN-mas — TryHackMe writeup](https://rewantth.dev/blog/aoc-2026-side-quest-9/)
 - [SQ9 — Breaking Trust Boundaries from PHP to a CAN Gateway](https://medium.com/@RajPhantomVector/sq9-dashing-through-the-can-mas-breaking-trust-boundaries-from-php-to-a-can-gateway-5d321d95b9fd)

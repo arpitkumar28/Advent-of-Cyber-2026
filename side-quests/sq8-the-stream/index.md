@@ -51,6 +51,10 @@ The attack path then moves through:
 
 The central lesson is that excessive permissions and weak trust relationships can turn small configuration mistakes into a cross-cloud compromise.
 
+### Evidence boundary
+
+The chain below uses the Stream lab's Gitea, Azure and AWS identities as separate trust boundaries. A successful prompt, token exchange or role assumption proves only the permission represented by that stage. Snapshot reconstruction is distinct from normal EC2 access: the page identifies where the key material was recovered and does not claim that the recovered key came from ordinary live storage.
+
 ## Answer summary — all five flags
 
 | Question | Flag |
@@ -616,6 +620,11 @@ THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}
 ## References
 
 - [Official TryHackMe room — SQ8: The Stream](https://tryhackme.com/room/sq8-the-stream-z3rx)
+- [Microsoft — Workload identity federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)
+- [Microsoft — Azure DevOps security](https://learn.microsoft.com/en-us/azure/devops/organizations/security/security-overview)
+- [AWS — IAM role trust relationships](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_terms-and-concepts.html)
+- [AWS — Using AWS STS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html)
+- [AWS — Amazon EBS direct APIs](https://docs.aws.amazon.com/ebs/latest/APIReference/Welcome.html)
 - [The Stream — A TryHackMe Cloud-Pivot Write-up](https://medium.com/@whoami0007/the-stream-sq8-a-tryhackme-cloud-pivot-write-up-20b2af54b4d6)
 - [SQ8: The Stream — TryHackMe Walkthrough](https://medium.com/@ameerbegum80/sq8-the-stream-35da63437cbc)
 - [Side Quest 8: The Stream — TryHackMe writeup](https://rewantth.dev/blog/aoc-2026-side-quest-8/)

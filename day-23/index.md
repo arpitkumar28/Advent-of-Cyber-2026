@@ -611,6 +611,8 @@ The Lambda response was:
 
 All five Power Plant components were successfully unlocked.
 
+This sequence matters because identity, permission and application logic are separate controls. Switching to an IAM role changes the AWS principal and its effective policy; reading `ops-access.txt` provides application data; the Lambda function then decides whether the recovered code authorises the action. A successful role assumption was not, by itself, the final flag.
+
 ### 7.8 Final Flag
 
 ```text

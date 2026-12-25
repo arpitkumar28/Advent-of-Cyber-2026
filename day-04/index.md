@@ -38,6 +38,10 @@ The machine had been running for a long time and contained an old project that M
 
 The objective was to investigate the machine using basic Linux commands.
 
+## Lab scope
+
+The target was the TryHackMe lab machine `ECTO1-WEB`. Commands were run in that authorised environment to identify the current context, inspect system state and locate a flag in the web directory. Output values below are preserved as room observations; they are not expected to match another machine.
+
 ## Task 2 — Old Ghosts
 
 ### 1. Print Working Directory — `pwd`
@@ -175,6 +179,8 @@ The machine's root filesystem showed:
 | Available space | 2.5 GB |
 | Usage | 88% |
 
+`free -h` and `df -h` provide different views of resource pressure. Free memory can be interpreted through the cached and available fields rather than as the single `used` value, while disk usage is a filesystem-specific measurement. In this challenge, the 88% result was a useful system-state observation, not evidence of compromise by itself.
+
 ### 8. Investigate System Services
 
 The `systemctl` command is used to inspect system services.
@@ -255,6 +261,8 @@ The script revealed the following message:
 Glad you asked, I have something for you: THM{m3rry_chr1stm4s_mcsk1dy}
 ```
 
+The `grep` pattern combined a case-insensitive search with a regular expression for `THM{`, `flag`, or `secret`. It was used to narrow one known script instead of reading every application file. The result was conclusive for the challenge because the matching script text contained the accepted flag.
+
 ## Final Flag
 
 The answer for Task 2 — Old Ghosts was:
@@ -297,6 +305,10 @@ THM{m3rry_chr1stm4s_mcsk1dy}
 - Exploring Apache web server directories.
 - Reading and investigating Bash scripts.
 - Searching files for specific keywords with `grep`.
+
+### SOC and defensive relevance
+
+The commands in this room are also useful as a first-response checklist. An analyst can confirm the logged-in identity, host, uptime, distribution, resource pressure and active service state. These facts establish context, but they do not prove compromise: an active Apache service or a busy disk can be normal. The next step would be to correlate host state with authentication, web access, process and system-log evidence.
 
 ## Advent of Cyber 2026 Progress
 

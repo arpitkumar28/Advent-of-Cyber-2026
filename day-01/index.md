@@ -26,6 +26,19 @@ tags:
 
 Investigate the Wareville workstation to identify an unauthorized user account by examining local user accounts, administrator group membership, Windows Security Event Logs, successful login activity, and evidence from the Notice Board and Mail. The objective was to identify the imposter and disable their account.
 
+## Lab scope and evidence
+
+This investigation was performed in the TryHackMe lab with Windows Local Users and Groups and Event Viewer. The relevant evidence came from the workstation itself; the Notice Board and Mail were corroborating sources, not substitutes for account and authentication records.
+
+I kept each conclusion tied to the evidence available:
+
+1. Account membership showed that `betti_user` had administrator privileges.
+2. Event ID 4720 showed who created the account and when.
+3. Event ID 4624 showed successful logons, including a remote logon for `betti_user`.
+4. Notice Board and Mail entries helped confirm that Betti was not the employee or intern represented by the real names in the records.
+
+The room's Windows Event Viewer was used for this local lab. The exact logon timestamps and account names are verified lab observations, not examples to repeat in a real environment.
+
 ## Investigation Walkthrough
 
 ### 1. Enumerating User Accounts
@@ -67,6 +80,8 @@ Filtered the Security log in Event Viewer using **Event ID 4720**.
 
 Event ID 4720 indicates that a user account was created.
 
+This event establishes account creation, but it does not by itself prove malicious intent. It also needed to be connected to later privileged membership and unexpected authentication activity before the account could be identified as unauthorized.
+
 ### 4. Investigating Successful Logins — Event ID 4624
 
 Filtered the Security log using **Event ID 4624** and investigated activity between 30 November at 18:00 and 1 December at 08:00.
@@ -82,6 +97,8 @@ Filtered the Security log using **Event ID 4624** and investigated activity betw
 - `betti_user` had an unexpected remote login.
 - `svc_backup` had a service login consistent with its backup-service description.
 - Vihari required verification through the workstation evidence.
+
+The `4624` logon type matters. Logon type 10 identifies a remote interactive/RDP-style session, whereas type 5 represents a service logon. Correlating the account, time, logon type and workstation context reduces the chance of treating every successful login as suspicious.
 
 ### 5. Checking Notice Board and Mail
 
@@ -128,6 +145,18 @@ Other concepts: Windows Local Users and Groups, administrator privileges, Window
 ## Key Takeaway
 
 User account enumeration and Windows Security Event Logs can help identify suspicious account activity. Monitoring account creation, administrator membership, and unusual authentication events is an important part of security monitoring and incident response.
+
+### Defensive investigation lesson
+
+In a real incident, a SOC analyst would preserve the relevant Security log, confirm whether account creation was approved, review the initiating account and source, and investigate later activity associated with the same session. Common follow-up checks include privileged-group changes, Event ID 4720/4722, logon events, PowerShell or remote-management activity, and the asset's owner.
+
+Account removal or disabling should be a controlled response. The analyst would first confirm that no approved process depends on the account, then record the action and review the account for persistence or follow-on activity.
+
+## References
+
+- [Microsoft — 4720(S): A user account was created](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4720)
+- [Microsoft — 4624(S): An account was successfully logged on](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624)
+- [Microsoft — Local Accounts](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-principals)
 
 ---
 

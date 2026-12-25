@@ -56,6 +56,12 @@ The main areas of investigation were:
 - AppArmor and container isolation.
 - Redis service investigation.
 
+### Evidence boundary
+
+The accepted findings below are tied to the lab instance: the target address, ports and exact output may differ in another attempt. A successful payload or shell in one container establishes the boundary reached at that stage; it does not imply that every later service was compromised automatically. Each flag was recovered by following a separate trust or configuration weakness.
+
+Before moving between phases, I used the new identity and host context to decide whether the next action was a web check, file-system check, network pivot or privilege check. This prevents a payload result from being mistaken for a container-escape result until host or service evidence confirms the transition.
+
 ## 🧰 Tools Used
 
 | Tool | Purpose |
@@ -821,6 +827,10 @@ SQ6 strengthened my understanding of the following SOC-relevant skills:
 ## 🔗 References
 
 - [TryHackMe — SQ6: The Matryoshka](https://tryhackme.com/room/sq6-the-matryoshka-h34s)
+- [OWASP — Server-Side Template Injection](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/03-Testing_for_Stored_Cross_Site_Scripting)
+- [Jinja — Template Designer Documentation](https://jinja.palletsprojects.com/en/latest/templates/)
+- [Docker — Use the Docker API or SDK](https://docs.docker.com/engine/api/)
+- [Redis — Security](https://redis.io/docs/latest/operate/oss_and_stack/management/security/)
 - [My Advent of Cyber 2026 GitHub Repository](https://github.com/arpitkumar28/Advent-of-Cyber-2026)
 - [TryHackMe Profile](https://tryhackme.com/p/ArpitKumar28)
 - [LinkedIn Profile](https://www.linkedin.com/in/arpitkumar0211/)

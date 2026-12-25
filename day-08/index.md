@@ -29,6 +29,12 @@ In the Wareville scenario, McSkidy investigates The Wareville Gazette website. T
 
 The objective is to discover hidden website paths, locate an exposed configuration file, retrieve the CMS credentials and access the staff dashboard.
 
+## Lab scope and tool purpose
+
+The enumeration was performed only against the temporary TryHackMe target. A directory scan is not proof that a discovered path is exploitable: it establishes that a URL was reachable and provides an HTTP status to investigate.
+
+Gobuster's value in this step was to test likely resource names consistently with a wordlist. The scan first identified a known application area, and a second `.env`-focused scan targeted a higher-confidence configuration location. The target IP and lab content are session-specific, so a repeated scan in the same authorised environment may produce different addresses or timing.
+
 ## 2. Learning Objectives
 
 - Understand what hidden website directories and files are.

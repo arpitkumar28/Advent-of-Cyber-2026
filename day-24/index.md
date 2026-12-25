@@ -459,6 +459,16 @@ Thank you to TryHackMe for the hands-on learning experience.
 
 Merry Christmas! 🎄
 
+## Related review write-ups
+
+- [Day 02 — Password Security and Credential Attacks](../day-02/)
+- [Day 08 — Hidden Directory Enumeration with Gobuster](../day-08/)
+- [Day 10 — SQL Injection and Authentication Bypass](../day-10/)
+- [Day 15 — Wireshark PCAP and Network Forensics](../day-15/)
+- [Day 16 — SSH Brute-Force Detection in Linux Logs](../day-16/)
+- [Day 21 — Linux Privilege Escalation with CVE-2025-32463](../day-21/)
+- [Day 23 — AWS IAM Role Escalation and Cloud Security](../day-23/)
+
 ---
 
 ## Disclaimer

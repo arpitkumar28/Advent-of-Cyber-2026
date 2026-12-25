@@ -45,6 +45,10 @@ tags:
 
 ---
 
+  ### Lab boundary
+
+  This was a browser-based simulation with a cloned agent and a simulated inbox. The calendar event, prompt text and message tool were intentionally controlled by the room. The finding demonstrates the trust-boundary failure in the lab; it does not imply that a real calendar service or real location was affected.
+
 ## 📌 1. Introduction
 
 Day 22, **Booby-Trapped Invite**, explores one of the important security risks introduced when Large Language Models (LLMs) are connected to external data sources and tools.

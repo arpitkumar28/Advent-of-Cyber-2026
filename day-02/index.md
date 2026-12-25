@@ -25,6 +25,10 @@ tags:
 
 Learn why weak and reused passwords are dangerous, how attackers use leaked credentials, and how password managers and multi-factor authentication (MFA) help protect accounts.
 
+## Lab scope
+
+The room uses a simulated credential-reuse scenario. The supplied usernames and passwords were tested only within TryHackMe's training services. A successful login in the game demonstrates the effect of reused credentials; it is not evidence that a real MailBox, NorthBank or Snapgram account was accessed.
+
 ## 1. What Makes a Password Weak
 
 A weak password is one that an attacker can guess, crack, or find with minimal effort.
@@ -144,6 +148,14 @@ THM{MFA_St0ps_Br34ch3s}
 - Protect the password manager with a strong master password.
 - Enable MFA wherever it is available.
 - Secure email accounts carefully because they can be used for password resets.
+
+If a password is exposed, containment should start with the affected account and all accounts that reused it. Revoke active sessions, reset the password, enable MFA and review sign-in events before remediating later accounts. A password-manager change is most effective when it is combined with unique passwords rather than a stronger password in only one location.
+
+## References
+
+- [CISA — Use Strong Passwords](https://www.cisa.gov/secure-our-world/use-strong-passwords)
+- [CISA — Use Multifactor Authentication](https://www.cisa.gov/secure-our-world/use-multi-factor-authentication)
+- [NIST — Password Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
 
 ---
 
