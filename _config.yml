@@ -2,6 +2,11 @@ title: "Advent-of-Cyber-2026"
 description: "TryHackMe Advent of Cyber 2026 write-ups and Cypher Creek SideQuests."
 url: "https://arpitkumar28.github.io"
 baseurl: "/Advent-of-Cyber-2026"
+relative_links:
+  enabled: true
+  collections: false
+plugins:
+  - jekyll-relative-links
 defaults:
   - scope:
       path: ""

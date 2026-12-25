@@ -215,4 +215,4 @@ Personal learning notes from TryHackMe Advent of Cyber 2026 — The Pickpocket.
 
 ## Related write-ups
 
-[Day 13 write-up](../day-13/) · [Advent of Cyber homepage](../) · [Day 15 write-up](../day-15/)
+[Day 13 write-up](../day-13/index.md) · [Advent of Cyber homepage](../index.md) · [Day 15 write-up](../day-15/index.md)

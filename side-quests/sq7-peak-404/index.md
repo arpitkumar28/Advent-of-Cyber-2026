@@ -798,4 +798,4 @@ Do not test these techniques against systems without explicit permission.
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ6](../sq6-the-matryoshka/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ8](../sq8-the-stream/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ6](../sq6-the-matryoshka/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ8](../sq8-the-stream/index.md)

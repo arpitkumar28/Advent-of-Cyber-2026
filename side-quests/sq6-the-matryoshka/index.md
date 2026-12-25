@@ -833,4 +833,4 @@ SQ6 strengthened my understanding of the following SOC-relevant skills:
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ5](../sq5-silent-night/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ7](../sq7-peak-404/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ5](../sq5-silent-night/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ7](../sq7-peak-404/index.md)

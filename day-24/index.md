@@ -477,4 +477,4 @@ This write-up documents an educational TryHackMe challenge. The final showdown w
 
 ## Related write-ups
 
-[Day 23 write-up](../day-23/) · [Advent of Cyber homepage](../)
+[Day 23 write-up](../day-23/index.md) · [Advent of Cyber homepage](../index.md)

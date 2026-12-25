@@ -139,4 +139,4 @@ THM{wareville_mcskidy_last_line_of_defense}
 
 ## Related write-ups
 
-[Day 02 write-up](../day-02/) · [Advent of Cyber homepage](../) · [Day 04 write-up](../day-04/)
+[Day 02 write-up](../day-02/index.md) · [Advent of Cyber homepage](../index.md) · [Day 04 write-up](../day-04/index.md)

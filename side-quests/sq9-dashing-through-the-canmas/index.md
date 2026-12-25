@@ -655,4 +655,4 @@ THM{d14g_m0dul3_pwn3d_g4t3w4y}
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ8](../sq8-the-stream/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ10](../sq10-the-scaling-of-mt-ransummit/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ8](../sq8-the-stream/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ10](../sq10-the-scaling-of-mt-ransummit/index.md)

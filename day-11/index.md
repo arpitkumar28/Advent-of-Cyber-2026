@@ -331,4 +331,4 @@ Security-sensitive decisions should be enforced through application logic, acces
 
 ## Related write-ups
 
-[Day 10 write-up](../day-10/) · [Advent of Cyber homepage](../) · [Day 12 write-up](../day-12/)
+[Day 10 write-up](../day-10/index.md) · [Advent of Cyber homepage](../index.md) · [Day 12 write-up](../day-12/index.md)

@@ -634,4 +634,4 @@ THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ7](../sq7-peak-404/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ9](../sq9-dashing-through-the-canmas/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ7](../sq7-peak-404/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ9](../sq9-dashing-through-the-canmas/index.md)

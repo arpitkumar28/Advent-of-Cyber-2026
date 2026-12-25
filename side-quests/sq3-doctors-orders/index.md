@@ -635,4 +635,4 @@ Part of my hands-on cybersecurity learning journey, documenting practical labs a
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ2](../sq2-box-office/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ4](../sq4-hand-me-down/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ2](../sq2-box-office/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ4](../sq4-hand-me-down/index.md)

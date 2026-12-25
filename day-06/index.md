@@ -460,4 +460,4 @@ In cybersecurity, blindly trusting AI-generated information can result in incorr
 
 ## Related write-ups
 
-[Day 05 write-up](../day-05/) · [Advent of Cyber homepage](../) · [Day 07 write-up](../day-07/)
+[Day 05 write-up](../day-05/index.md) · [Advent of Cyber homepage](../index.md) · [Day 07 write-up](../day-07/index.md)

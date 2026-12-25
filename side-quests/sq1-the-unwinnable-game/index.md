@@ -795,4 +795,4 @@ A web application should not trust its client, a shell should not execute unvali
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ2](../sq2-box-office/)
+[Cypher Creek SideQuest index](../../index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ2](../sq2-box-office/index.md)

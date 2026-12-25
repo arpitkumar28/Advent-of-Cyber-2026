@@ -324,4 +324,4 @@ grep -in "jfrostwood" filename
 
 ## Related write-ups
 
-[Day 04 write-up](../day-04/) · [Advent of Cyber homepage](../) · [Day 06 write-up](../day-06/)
+[Day 04 write-up](../day-04/index.md) · [Advent of Cyber homepage](../index.md) · [Day 06 write-up](../day-06/index.md)

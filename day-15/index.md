@@ -550,4 +550,4 @@ The most important lessons from this challenge:
 
 ## Related write-ups
 
-[Day 14 write-up](../day-14/) · [Advent of Cyber homepage](../) · [Day 16 write-up](../day-16/)
+[Day 14 write-up](../day-14/index.md) · [Advent of Cyber homepage](../index.md) · [Day 16 write-up](../day-16/index.md)

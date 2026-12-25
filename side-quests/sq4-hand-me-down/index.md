@@ -505,4 +505,4 @@ The room-completion screenshot confirms the final 100% completion. Add the other
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ3](../sq3-doctors-orders/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ5](../sq5-silent-night/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ3](../sq3-doctors-orders/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ5](../sq5-silent-night/index.md)

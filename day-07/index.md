@@ -390,4 +390,4 @@ Before submitting information to a website, always verify its domain, purpose an
 
 ## Related write-ups
 
-[Day 06 write-up](../day-06/) · [Advent of Cyber homepage](../) · [Day 08 write-up](../day-08/)
+[Day 06 write-up](../day-06/index.md) · [Advent of Cyber homepage](../index.md) · [Day 08 write-up](../day-08/index.md)

@@ -386,4 +386,4 @@ Do not attempt to manipulate real users' AI agents, calendars, inboxes, or perso
 
 ## Related write-ups
 
-[Day 21 write-up](../day-21/) · [Advent of Cyber homepage](../) · [Day 23 write-up](../day-23/)
+[Day 21 write-up](../day-21/index.md) · [Advent of Cyber homepage](../index.md) · [Day 23 write-up](../day-23/index.md)

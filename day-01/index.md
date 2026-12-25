@@ -18,7 +18,7 @@ tags:
 > **Completion:** 100%  
 > **Category:** Windows Security / User Account Investigation
 
-[Open the TryHackMe room](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) · [Back to all write-ups](../)
+[Open the TryHackMe room](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) · [Back to all write-ups](../index.md)
 
 ---
 
@@ -132,10 +132,10 @@ User account enumeration and Windows Security Event Logs can help identify suspi
 ---
 
 **Advent of Cyber 2026 progress: 2/24 completed.**  
-[Back to the project homepage](../)
+[Back to the project homepage](../index.md)
 
 ---
 
 ## Related write-ups
 
-[Advent of Cyber homepage](../) · [Day 02 write-up](../day-02/)
+[Advent of Cyber homepage](../index.md) · [Day 02 write-up](../day-02/index.md)

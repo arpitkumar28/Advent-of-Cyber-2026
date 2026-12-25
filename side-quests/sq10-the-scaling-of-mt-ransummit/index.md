@@ -799,4 +799,4 @@ Do not apply these techniques to systems, identities, networks or infrastructure
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ9](../sq9-dashing-through-the-canmas/) · [Day 24 final showdown](../../day-24/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ9](../sq9-dashing-through-the-canmas/index.md) · [Day 24 final showdown](../../day-24/index.md)

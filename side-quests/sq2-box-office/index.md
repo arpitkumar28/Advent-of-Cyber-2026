@@ -332,4 +332,4 @@ More importantly, it reinforced an essential defensive-security habit: inspect t
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ1](../sq1-the-unwinnable-game/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ3](../sq3-doctors-orders/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ1](../sq1-the-unwinnable-game/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ3](../sq3-doctors-orders/index.md)

@@ -557,4 +557,4 @@ This writeup documents an educational exercise performed in the authorised TryHa
 
 ## Related write-ups
 
-[Day 20 write-up](../day-20/) · [Advent of Cyber homepage](../) · [Day 22 write-up](../day-22/)
+[Day 20 write-up](../day-20/index.md) · [Advent of Cyber homepage](../index.md) · [Day 22 write-up](../day-22/index.md)

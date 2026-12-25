@@ -849,4 +849,4 @@ Never attempt role assumption, bucket access, or Lambda invocation against an AW
 
 ## Related write-ups
 
-[Day 22 write-up](../day-22/) · [Advent of Cyber homepage](../) · [Day 24 write-up](../day-24/)
+[Day 22 write-up](../day-22/index.md) · [Advent of Cyber homepage](../index.md) · [Day 24 write-up](../day-24/index.md)

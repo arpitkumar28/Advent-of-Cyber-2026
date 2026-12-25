@@ -298,4 +298,4 @@ The Gazette portal performed authentication but failed to enforce proper authori
 
 ## Related write-ups
 
-[Day 08 write-up](../day-08/) · [Advent of Cyber homepage](../) · [Day 10 write-up](../day-10/)
+[Day 08 write-up](../day-08/index.md) · [Advent of Cyber homepage](../index.md) · [Day 10 write-up](../day-10/index.md)

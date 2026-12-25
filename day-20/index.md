@@ -436,4 +436,4 @@ This writeup documents an educational exercise performed in the authorised TryHa
 
 ## Related write-ups
 
-[Day 19 write-up](../day-19/) · [Advent of Cyber homepage](../) · [Day 21 write-up](../day-21/)
+[Day 19 write-up](../day-19/index.md) · [Advent of Cyber homepage](../index.md) · [Day 21 write-up](../day-21/index.md)

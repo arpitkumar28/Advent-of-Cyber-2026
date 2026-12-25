@@ -695,4 +695,4 @@ All testing should be performed only on systems for which explicit permission ha
 
 ## Related write-ups
 
-[Day 15 write-up](../day-15/) · [Advent of Cyber homepage](../) · [Day 17 write-up](../day-17/)
+[Day 15 write-up](../day-15/index.md) · [Advent of Cyber homepage](../index.md) · [Day 17 write-up](../day-17/index.md)

@@ -17,7 +17,7 @@ tags:
 > **Completion:** 100%  
 > **Category:** Password Security / Credential Stuffing / MFA
 
-[Open the TryHackMe room](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) · [Back to all write-ups](../)
+[Open the TryHackMe room](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) · [Back to all write-ups](../index.md)
 
 ---
 
@@ -148,10 +148,10 @@ THM{MFA_St0ps_Br34ch3s}
 ---
 
 **Advent of Cyber 2026 progress: 2/24 completed.**  
-[Back to the project homepage](../)
+[Back to the project homepage](../index.md)
 
 ---
 
 ## Related write-ups
 
-[Day 01 write-up](../day-01/) · [Advent of Cyber homepage](../) · [Day 03 write-up](../day-03/)
+[Day 01 write-up](../day-01/index.md) · [Advent of Cyber homepage](../index.md) · [Day 03 write-up](../day-03/index.md)

@@ -456,4 +456,4 @@ THM{EV1DENCE_B4_CL41MS}
 
 ## Related write-ups
 
-[Day 12 write-up](../day-12/) · [Advent of Cyber homepage](../) · [Day 14 write-up](../day-14/)
+[Day 12 write-up](../day-12/index.md) · [Advent of Cyber homepage](../index.md) · [Day 14 write-up](../day-14/index.md)

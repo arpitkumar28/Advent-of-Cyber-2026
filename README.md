@@ -97,30 +97,30 @@ The main Advent of Cyber challenge tracker.
 
 | Day | Challenge | Topics | Status | Writeup |
 |---:|---|---|---|---|
-| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Complete | [Read](./day-01/) |
-| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Complete | [Read](./day-02/) |
-| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Complete | [Read](./day-03/) |
-| 04 | /home Alone | Linux CLI, Filesystem, Bash | ✅ Complete | [Read](./day-04/) |
-| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Complete | [Read](./day-05/) |
-| 06 | hLLM Alone | LLMs, AI Security, Next-Token Prediction | ✅ Complete | [Read](./day-06/) |
-| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Complete | [Read](./day-07/) |
-| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing | ✅ Complete | [Read](./day-08/) |
-| 09 | Next Door Neighbour | IDOR, Broken Access Control | ✅ Complete | [Read](./day-09/) |
-| 10 | Let Myself In | SQL Injection, Authentication Bypass | ✅ Complete | [Read](./day-10/) |
-| 11 | Say the Magic Words | Prompt Injection, LLM Security | ✅ Complete | [Read](./day-11/) |
-| 12 | Last Cookie Standing | Race Conditions, Backend Security | ✅ Complete | [Read](./day-12/) |
-| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis | ✅ Complete | [Read](./day-13/) |
-| 14 | The Pickpocket | Malware Awareness, Info Stealers | ✅ Complete | [Read](./day-14/) |
-| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/) |
-| 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/) |
-| 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/) |
-| 18 | Homemade | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence | ✅ Complete | [Read](./day-18/) |
-| 19 | Battle Plan | Authorisation, Scope, Reconnaissance, Attack Paths, Safe Testing, Reporting | ✅ Complete | [Read](./day-19/) |
-| 20 | Casing the Joint | Nmap, TCP/UDP Reconnaissance, Service Detection, Port Knocking | ✅ Complete | [Read](./day-20/) |
-| 21 | Top of the Stairs | Linux Privilege Escalation, SUID, sudo, CVE-2025-32463 | ✅ Complete | [Read](./day-21/) |
-| 22 | Booby-Trapped Invite | AI Security, LLMs, Direct and Indirect Prompt Injection, Agent Security | ✅ Complete | [Read](./day-22/) |
-| 23 | IAM Home Alone | AWS IAM, STS AssumeRole, S3, Lambda, Cloud Privilege Escalation | ✅ Complete | [Read](./day-23/) |
-| 24 | Merry Christmas, Ya Filthy Animal | Final Showdown, Cybersecurity Revision, Phishing, Web, SOC, Cloud Security | ✅ Complete | [Read](./day-24/) |
+| 01 | Who's Home? | Windows Security, User Enumeration, Event Logs | ✅ Complete | [Read](./day-01/index.md) |
+| 02 | Key Under the Mat | Password Security, Credential Stuffing, MFA | ✅ Complete | [Read](./day-02/index.md) |
+| 03 | Gone Phishing | Phishing, Social Engineering, Email Security | ✅ Complete | [Read](./day-03/index.md) |
+| 04 | /home Alone | Linux CLI, Filesystem, Bash | ✅ Complete | [Read](./day-04/index.md) |
+| 05 | Open House | OSINT, Website Enumeration, PDF Metadata | ✅ Complete | [Read](./day-05/index.md) |
+| 06 | hLLM Alone | LLMs, AI Security, Next-Token Prediction | ✅ Complete | [Read](./day-06/index.md) |
+| 07 | Home (Page) Alone | HTML, CSS, JavaScript, DNS, HTTP | ✅ Complete | [Read](./day-07/index.md) |
+| 08 | Behind Every Door | Gobuster, Directory Brute-Forcing | ✅ Complete | [Read](./day-08/index.md) |
+| 09 | Next Door Neighbour | IDOR, Broken Access Control | ✅ Complete | [Read](./day-09/index.md) |
+| 10 | Let Myself In | SQL Injection, Authentication Bypass | ✅ Complete | [Read](./day-10/index.md) |
+| 11 | Say the Magic Words | Prompt Injection, LLM Security | ✅ Complete | [Read](./day-11/index.md) |
+| 12 | Last Cookie Standing | Race Conditions, Backend Security | ✅ Complete | [Read](./day-12/index.md) |
+| 13 | Neighbourhood Watch | SOC Fundamentals, SIEM, Log Analysis | ✅ Complete | [Read](./day-13/index.md) |
+| 14 | The Pickpocket | Malware Awareness, Info Stealers | ✅ Complete | [Read](./day-14/index.md) |
+| 15 | Who Turned Out the Lights? | Wireshark, PCAP Analysis, Network Forensics | ✅ Complete | [Read](./day-15/index.md) |
+| 16 | Footprints in the Snow | SSH Brute-Force, Linux Authentication Logs, SOC Investigation | ✅ Complete | [Read](./day-16/index.md) |
+| 17 | Unwrap the Evidence | Digital Forensics, EXIF, File Recovery, Binwalk | ✅ Complete | [Read](./day-17/index.md) |
+| 18 | Homemade | ClickFix, LOTL, LOLBins, PowerShell, Sysmon, Windows Persistence | ✅ Complete | [Read](./day-18/index.md) |
+| 19 | Battle Plan | Authorisation, Scope, Reconnaissance, Attack Paths, Safe Testing, Reporting | ✅ Complete | [Read](./day-19/index.md) |
+| 20 | Casing the Joint | Nmap, TCP/UDP Reconnaissance, Service Detection, Port Knocking | ✅ Complete | [Read](./day-20/index.md) |
+| 21 | Top of the Stairs | Linux Privilege Escalation, SUID, sudo, CVE-2025-32463 | ✅ Complete | [Read](./day-21/index.md) |
+| 22 | Booby-Trapped Invite | AI Security, LLMs, Direct and Indirect Prompt Injection, Agent Security | ✅ Complete | [Read](./day-22/index.md) |
+| 23 | IAM Home Alone | AWS IAM, STS AssumeRole, S3, Lambda, Cloud Privilege Escalation | ✅ Complete | [Read](./day-23/index.md) |
+| 24 | Merry Christmas, Ya Filthy Animal | Final Showdown, Cybersecurity Revision, Phishing, Web, SOC, Cloud Security | ✅ Complete | [Read](./day-24/index.md) |
 
 **Day 24 final result:** 4,080 points · 23/28 questions correct · 4/4 escape routes locked · 3 balls remaining.
 
@@ -132,16 +132,16 @@ Ten additional challenges completed, covering advanced enumeration, exploitation
 
 | SideQuest | Challenge | Difficulty | Points | Status | Writeup |
 |---|---|---|---:|---|---|
-| SQ1 | The Unwinnable Game | Easy | 30 | ✅ 100% | [Read](./side-quests/sq1-the-unwinnable-game/) |
-| SQ2 | Box Office | Medium | 30 | ✅ 100% | [Read](./side-quests/sq2-box-office/) |
-| SQ3 | Doctors Orders | Medium | 60 | ✅ 100% | [Read](./side-quests/sq3-doctors-orders/) |
-| SQ4 | Hand-Me-Down | Medium | 60 | ✅ 100% | [Read](./side-quests/sq4-hand-me-down/) |
-| SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/) |
-| SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/) |
-| SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/) |
-| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Detailed Writeup](./side-quests/sq8-the-stream/) |
-| SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq9-dashing-through-the-canmas/) |
-| SQ10 | The Scaling of Mt. Ransummit | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/) |
+| SQ1 | The Unwinnable Game | Easy | 30 | ✅ 100% | [Read](./side-quests/sq1-the-unwinnable-game/index.md) |
+| SQ2 | Box Office | Medium | 30 | ✅ 100% | [Read](./side-quests/sq2-box-office/index.md) |
+| SQ3 | Doctors Orders | Medium | 60 | ✅ 100% | [Read](./side-quests/sq3-doctors-orders/index.md) |
+| SQ4 | Hand-Me-Down | Medium | 60 | ✅ 100% | [Read](./side-quests/sq4-hand-me-down/index.md) |
+| SQ5 | Silent Night | Hard | 120 | ✅ 100% | [Read](./side-quests/sq5-silent-night/index.md) |
+| SQ6 | The Matryoshka | Hard | 90 | ✅ 100% | [Read](./side-quests/sq6-the-matryoshka/index.md) |
+| SQ7 | Peak 404: Summit Not Found | Hard | 90 | ✅ 100% | [Read](./side-quests/sq7-peak-404/index.md) |
+| SQ8 | The Stream | Hard | 90 | ✅ 100% | [Detailed Writeup](./side-quests/sq8-the-stream/index.md) |
+| SQ9 | Dashing Through the CAN-mas | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq9-dashing-through-the-canmas/index.md) |
+| SQ10 | The Scaling of Mt. Ransummit | Insane | 120 | ✅ 100% | [Detailed Writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/index.md) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/SideQuests-10%2F10-brightgreen?style=for-the-badge" alt="SideQuests 10 of 10" />
@@ -176,7 +176,7 @@ THM{same_recipe_every_time}
 THM{the_yeti_trusted_too_soon}
 ```
 
-[Full writeup](./side-quests/sq1-the-unwinnable-game/
+[Full writeup](./side-quests/sq1-the-unwinnable-game/index.md)
 </details>
 
 <details>
@@ -196,7 +196,7 @@ THM{the_yeti_trusted_too_soon}
 
 **Accepted answer:** `BCA-BGHCD`
 
-[Full writeup](./side-quests/sq2-box-office/
+[Full writeup](./side-quests/sq2-box-office/index.md)
 </details>
 
 <details>
@@ -224,7 +224,7 @@ THM{th1s_institut1on_run5_sh3lls}
 THM{d4shing_thr0ugh_th3_sh3ll}
 ```
 
-[Full writeup](./side-quests/sq3-doctors-orders/
+[Full writeup](./side-quests/sq3-doctors-orders/index.md)
 </details>
 
 <details>
@@ -263,7 +263,7 @@ THM{4_d00r_k3pt_0p3n_f0r_y}
 
 **Defensive lessons:** Restrict dump access, apply strong ACLs, prevent standard users from enabling debug functionality, disable unnecessary handle inheritance, and follow least privilege.
 
-[Full writeup](./side-quests/sq4-hand-me-down/
+[Full writeup](./side-quests/sq4-hand-me-down/index.md)
 </details>
 
 <details>
@@ -298,7 +298,7 @@ THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}
 
 **Defensive lessons:** Secure application directories, use safe DLL search settings, monitor module loads, protect environment variables, use modern TLS with forward secrecy, maintain strong keys, and disable RC4.
 
-[Full writeup](./side-quests/sq5-silent-night/
+[Full writeup](./side-quests/sq5-silent-night/index.md)
 </details>
 
 <details>
@@ -378,7 +378,7 @@ THM{nothing_in_this_town_is_where_it_should_be}
 
 **Completion:** 6/6 flags · 100% · 90 points
 
-[Full writeup](./side-quests/sq6-the-matryoshka/
+[Full writeup](./side-quests/sq6-the-matryoshka/index.md)
 </details>
 
 <details>
@@ -496,7 +496,7 @@ Suggested screenshots (add only captures from your own completed lab):
 - `screenshots/high-camp-blue.png`
 - `screenshots/summit.png`
 
-[Full writeup](./side-quests/sq7-peak-404/
+[Full writeup](./side-quests/sq7-peak-404/index.md)
 </details>
 
 <details>
@@ -542,7 +542,7 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Public documentation policy:** The linked page contains the detailed investigation, accepted challenge flags, technical findings and defensive lessons.
 
-[Read the detailed SQ8 technical write-up](./side-quests/sq8-the-stream/
+[Read the detailed SQ8 technical write-up](./side-quests/sq8-the-stream/index.md)
 
 </details>
 
@@ -597,7 +597,7 @@ Suggested screenshots (add only captures from your own completed lab):
 
 **Public documentation policy:** The linked page contains the detailed investigation, accepted challenge flags, technical findings and defensive lessons.
 
-[Read the detailed SQ9 technical write-up](./side-quests/sq9-dashing-through-the-canmas/
+[Read the detailed SQ9 technical write-up](./side-quests/sq9-dashing-through-the-canmas/index.md)
 
 </details>
 
@@ -685,7 +685,7 @@ All eight visible checkpoint answers were accepted by TryHackMe.
 
 **Documentation note:** The detailed writeup distinguishes directly observed lab findings from attack-chain descriptions based on the community technical reference. The room narrative mentions 13 flags, while the visible Task 2 form exposed eight checkpoint fields; this record documents the eight accepted fields.
 
-[Read the complete SQ10 technical writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/
+[Read the complete SQ10 technical writeup](./side-quests/sq10-the-scaling-of-mt-ransummit/index.md)
 
 </details>
 
@@ -720,7 +720,7 @@ All eight visible checkpoint answers were accepted by TryHackMe.
 - HTTP streams can reconstruct client-server communication.
 - PCAP files provide valuable evidence during network incident investigations.
 
-[Read the Day 15 writeup](./day-15/
+[Read the Day 15 writeup](./day-15/index.md)
 
 ### Day 16 — Footprints in the Snow
 
@@ -762,7 +762,7 @@ grep -E 'Failed password|Accepted password|Invalid user' /var/log/auth.log.1
 
 **Defensive lessons:** Prefer SSH key authentication where appropriate, restrict SSH access, enforce strong unique credentials, apply rate limiting, disable direct root login, and monitor authentication logs centrally.
 
-[Read the Day 16 writeup](./day-16/
+[Read the Day 16 writeup](./day-16/index.md)
 
 ### Day 17 — Unwrap the Evidence
 
@@ -837,7 +837,7 @@ GET Bandits C2 server: 10.10.13.37 | disable grid lockout to restore power
 
 The IP address is recorded as written in the TryHackMe training evidence; it has not been independently verified as a live server.
 
-[Read the Day 17 writeup](./day-17/
+[Read the Day 17 writeup](./day-17/index.md)
 
 ### Day 18 — Homemade
 
@@ -905,7 +905,7 @@ SYSTEM
 
 **Room completion:** 100% · 5 tasks completed.
 
-[Read the Day 18 writeup](./day-18/
+[Read the Day 18 writeup](./day-18/index.md)
 
 ### Day 19 — Battle Plan
 
@@ -973,7 +973,7 @@ THM{SC0PE_1S_THE_L1NE}
 
 **SOC and security-testing relevance:** Define engagement boundaries, preserve evidence, distinguish observation from inference, validate risk without destructive testing, restore affected services, and deliver reports that owners can act on.
 
-[Read the Day 19 writeup](./day-19/
+[Read the Day 19 writeup](./day-19/index.md)
 
 ### Day 20 — Casing the Joint
 
@@ -1003,7 +1003,7 @@ THM{SC0PE_1S_THE_L1NE}
 
 **SOC relevance:** Identify unexpected network services, investigate exposed management interfaces, detect unusual UDP listeners, and recognise information disclosure through service banners.
 
-[Read the Day 20 writeup](./day-20/
+[Read the Day 20 writeup](./day-20/index.md)
 
 ### Day 21 — Top of the Stairs
 
@@ -1035,7 +1035,7 @@ THM{SC0PE_1S_THE_L1NE}
 
 **SOC relevance:** Monitor unexpected privileged execution, audit SUID binaries, review sudo versions, identify suspicious configuration files, and investigate unexpected root-level processes.
 
-[Read the Day 21 writeup](./day-21/
+[Read the Day 21 writeup](./day-21/index.md)
 
 ### Day 22 — Booby-Trapped Invite
 
@@ -1086,7 +1086,7 @@ THM{SC0PE_1S_THE_L1NE}
 
 **Video walkthrough:** [Watch Day 22 — Booby-Trapped Invite](https://youtu.be/c7SObUu-fKc)
 
-[Read the Day 22 writeup](./day-22/
+[Read the Day 22 writeup](./day-22/index.md)
 
 ### Day 23 — IAM Home Alone
 
@@ -1224,7 +1224,7 @@ THM{th3_f1n4l_sh0wd0wn}
 
 **Video walkthrough:** [Watch Day 23 — IAM Home Alone](https://youtu.be/vOn7yOr_7hQ)
 
-[Read the Day 23 writeup](./day-23/
+[Read the Day 23 writeup](./day-23/index.md)
 
 ### Day 24 — Merry Christmas, Ya Filthy Animal: The Final Showdown
 
@@ -1301,7 +1301,7 @@ THM{A0C_2026_C0mpl3t3}
 
 **Final reflection:** The final challenge reinforced how reconnaissance, web security, digital forensics, security monitoring, Linux, networking, AI security, and cloud identity fit together in practical security work.
 
-[Read the Day 24 writeup](./day-24/
+[Read the Day 24 writeup](./day-24/index.md)
 
 ---
 

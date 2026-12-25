@@ -1032,4 +1032,4 @@ All techniques should be used only on systems and files for which appropriate au
 
 ## Related write-ups
 
-[Day 16 write-up](../day-16/) · [Advent of Cyber homepage](../) · [Day 18 write-up](../day-18/)
+[Day 16 write-up](../day-16/index.md) · [Advent of Cyber homepage](../index.md) · [Day 18 write-up](../day-18/index.md)

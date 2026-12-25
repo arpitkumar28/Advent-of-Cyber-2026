@@ -318,4 +318,4 @@ THM{m3rry_chr1stm4s_mcsk1dy}
 
 ## Related write-ups
 
-[Day 03 write-up](../day-03/) · [Advent of Cyber homepage](../) · [Day 05 write-up](../day-05/)
+[Day 03 write-up](../day-03/index.md) · [Advent of Cyber homepage](../index.md) · [Day 05 write-up](../day-05/index.md)

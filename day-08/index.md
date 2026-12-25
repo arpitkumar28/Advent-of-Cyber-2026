@@ -393,4 +393,4 @@ Developers should remove leftover configuration, backup and temporary files from
 
 ## Related write-ups
 
-[Day 07 write-up](../day-07/) · [Advent of Cyber homepage](../) · [Day 09 write-up](../day-09/)
+[Day 07 write-up](../day-07/index.md) · [Advent of Cyber homepage](../index.md) · [Day 09 write-up](../day-09/index.md)

@@ -580,4 +580,4 @@ Any real security testing must have explicit permission from the system owner an
 
 ## Related write-ups
 
-[Day 18 write-up](../day-18/) · [Advent of Cyber homepage](../) · [Day 20 write-up](../day-20/)
+[Day 18 write-up](../day-18/index.md) · [Advent of Cyber homepage](../index.md) · [Day 20 write-up](../day-20/index.md)

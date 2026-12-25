@@ -753,4 +753,4 @@ The TryHackMe completion screenshot confirms the room reached 100%. Add other ev
 
 ## Related write-ups
 
-[Cypher Creek SideQuest index](../../) · [Previous SideQuest: SQ4](../sq4-hand-me-down/) · [Day 24 final showdown](../../day-24/) · [Next SideQuest: SQ6](../sq6-the-matryoshka/)
+[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ4](../sq4-hand-me-down/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ6](../sq6-the-matryoshka/index.md)

@@ -243,4 +243,4 @@ Design repeated requests for the same logical operation so they do not create ad
 
 ## Related write-ups
 
-[Day 11 write-up](../day-11/) · [Advent of Cyber homepage](../) · [Day 13 write-up](../day-13/)
+[Day 11 write-up](../day-11/index.md) · [Advent of Cyber homepage](../index.md) · [Day 13 write-up](../day-13/index.md)

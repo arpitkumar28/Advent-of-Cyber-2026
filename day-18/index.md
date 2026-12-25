@@ -752,8 +752,8 @@ All answers below were accepted by TryHackMe during the completed room.
 
 ### Related TryHackMe learning
 
-- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16/
-- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17/
+- [Advent of Cyber 2026 — Day 16: Footprints in the Snow](../day-16/index.md)
+- [Advent of Cyber 2026 — Day 17: Unwrap the Evidence](../day-17/index.md)
 - [Metasploit: The Basics](https://tryhackme.com/)
 - [Pyramid of Pain](https://tryhackme.com/)
 
@@ -785,4 +785,4 @@ All techniques are documented for cybersecurity education, defensive analysis, a
 
 ## Related write-ups
 
-[Day 17 write-up](../day-17/) · [Advent of Cyber homepage](../) · [Day 19 write-up](../day-19/)
+[Day 17 write-up](../day-17/index.md) · [Advent of Cyber homepage](../index.md) · [Day 19 write-up](../day-19/index.md)

@@ -270,4 +270,4 @@ In the challenge payload, the comment prevented the remaining password condition
 
 ## Related write-ups
 
-[Day 09 write-up](../day-09/) · [Advent of Cyber homepage](../) · [Day 11 write-up](../day-11/)
+[Day 09 write-up](../day-09/index.md) · [Advent of Cyber homepage](../index.md) · [Day 11 write-up](../day-11/index.md)
