@@ -827,7 +827,7 @@ SQ6 strengthened my understanding of the following SOC-relevant skills:
 ## 🔗 References
 
 - [TryHackMe — SQ6: The Matryoshka](https://tryhackme.com/room/sq6-the-matryoshka-h34s)
-- [OWASP — Server-Side Template Injection](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/03-Testing_for_Stored_Cross_Site_Scripting)
+- [OWASP WSTG — Server-side Template Injection](https://wstg.owasp.org/latest/11-Injection/07-Server-side_Template_Injection/)
 - [Jinja — Template Designer Documentation](https://jinja.palletsprojects.com/en/latest/templates/)
 - [Docker — Use the Docker API or SDK](https://docs.docker.com/engine/api/)
 - [Redis — Security](https://redis.io/docs/latest/operate/oss_and_stack/management/security/)

@@ -153,9 +153,9 @@ If a password is exposed, containment should start with the affected account and
 
 ## References
 
-- [CISA — Use Strong Passwords](https://www.cisa.gov/secure-our-world/use-strong-passwords)
-- [CISA — Use Multifactor Authentication](https://www.cisa.gov/secure-our-world/use-multi-factor-authentication)
-- [NIST — Password Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
+- [CISA — Use Strong Passwords](https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords)
+- [CISA — Protect Your Accounts with MFA](https://www.cisa.gov/audiences/individuals-and-families/mfa)
+- [NIST SP 800-63B — Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
 
 ---
 
