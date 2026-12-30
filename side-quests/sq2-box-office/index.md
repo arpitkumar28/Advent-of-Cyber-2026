@@ -1,7 +1,8 @@
 ---
-title: "SQ2: Box Office MP4 and ELF Forensics"
-description: "Recover hidden ELF data from an MP4 container, reconstruct an executable and run the recovered binary to validate the final finding."
+title: "TryHackMe SQ2 Box Office: MP4 Forensics & ELF Recovery"
+description: "TryHackMe SQ2 Box Office walkthrough: inspect an MP4 free box, recover a hidden 64-byte ELF header, validate the Linux x86-64 binary, and solve its puzzle."
 permalink: /side-quests/sq2-box-office/
+last_modified_at: 2026-12-30
 tags:
   - TryHackMe
   - Advent of Cyber 2026
@@ -13,11 +14,11 @@ tags:
   - Linux
 ---
 
-# SQ2: Box Office MP4 and ELF Forensics
+# TryHackMe SQ2: Box Office — MP4 Forensics and ELF Recovery
 
-## Learning focus
+This TryHackMe SQ2: Box Office walkthrough investigates a video file containing more than ordinary media data. The investigation covers MP4 container analysis, discovery of a hidden ELF header, binary reconstruction, executable validation, and analysis of an embedded Linux puzzle.
 
-This page shows how to preserve container evidence, locate hidden ELF bytes, reconstruct a binary and validate the recovered executable before relying on its embedded result.
+The challenge demonstrates how file-format analysis can reveal hidden data that cannot be identified by simply playing a video.
 
 > **The Bandit Yeti sent a video message. Look deep within.**
 
@@ -30,26 +31,14 @@ This page shows how to preserve container evidence, locate hidden ELF bytes, rec
 | Difficulty | Medium |
 | Points | 30 |
 | Status | Completed — 100% |
-| Main File | MP4 video |
-| Primary Concepts | MP4 Analysis, ELF Recovery, Binary Forensics |
+| Evidence File | MP4 video |
+| Primary Techniques | MP4 Analysis, ELF Recovery, Binary Forensics |
 
 ---
 
-## 1. Introduction
+## 1. Challenge Objective
 
-In **SQ2: Box Office**, the Bandit Yeti sends a mysterious video message containing a hidden clue.
-
-The objective is to investigate the video file, discover the concealed data, recover an executable, and solve the puzzle launched by that executable to obtain the Yeti's code.
-
-Unlike traditional TryHackMe machine-based rooms, this challenge does not provide a target machine.
-
-The investigation focuses entirely on the downloaded video file.
-
-This challenge introduced me to file-container inspection, ELF file identification, binary reconstruction, and executable analysis.
-
-## 2. Objective
-
-Recover the hidden code from the Yeti's video message.
+The objective is to recover the hidden code from the Bandit Yeti's video message.
 
 The required answer format is:
 
@@ -57,64 +46,105 @@ The required answer format is:
 ABC-DEFGH
 ```
 
-The final code must contain three letters, a hyphen, and five letters.
+The final code contains three letters, a hyphen, and five letters.
 
-**Scope:** The supplied video message only.
+Unlike a conventional machine-based room, this investigation focuses on a supplied video file rather than a live target machine.
 
-## 3. Tools Used
+The investigation involves:
+
+1. Inspecting the MP4 video container.
+2. Identifying unusual embedded data.
+3. Locating the hidden ELF header.
+4. Reconstructing the executable.
+5. Validating the recovered binary.
+6. Running the embedded terminal puzzle.
+7. Recovering the final answer.
+
+## 2. Tools and Environment
 
 | Tool | Purpose |
 |---|---|
-| Linux | File analysis and executable execution |
-| Python 3 | Binary inspection and file reconstruction |
+| TryHackMe AttackBox | Linux analysis and execution environment |
+| Python 3 | Binary inspection and reconstruction |
 | `file` | File-type identification |
 | `ffprobe` | Video metadata inspection |
 | `readelf` | ELF header analysis |
-| TryHackMe AttackBox | Compatible Linux environment |
+| `sha256sum` | Evidence integrity verification |
+| Linux terminal | Recovered executable analysis |
 
-## 4. Initial File Investigation
+The recovered program is an ELF executable intended for Linux x86-64.
 
-After downloading the challenge video, I started by identifying the file type and examining its metadata.
+I used a compatible Linux environment for execution rather than attempting to run the binary directly on macOS.
+
+## 3. Preserve the Original Evidence
+
+Before investigating a suspicious file, it is good forensic practice to preserve the original evidence and record its hash.
+
+First, calculate the SHA-256 hash:
+
+```bash
+sha256sum message.mp4 | tee message.mp4.sha256
+```
+
+Identify the file type:
 
 ```bash
 file message.mp4
 ```
 
-Inspect the media information:
+The hash provides a reference value that can be used to verify that the original evidence has not changed.
+
+All reconstruction activities should produce a separate output file. The original `message.mp4` must remain untouched.
+
+## 4. Initial MP4 Investigation
+
+After downloading the challenge video, I started by identifying its file type.
+
+```bash
+file message.mp4
+```
+
+Next, I inspected the media metadata using `ffprobe`.
 
 ```bash
 ffprobe -hide_banner message.mp4
 ```
 
-The uploaded video used for this investigation had the following properties:
+The video used for this investigation reported the following properties:
 
-| Property | Value |
+| Property | Observed Value |
 |---|---|
 | Container | MP4 |
 | Resolution | 1920 × 1080 |
-| Frame rate | 25 FPS |
+| Frame Rate | 25 FPS |
 | Duration | 46.12 seconds |
-| Video codec | H.264 |
-| Audio codec | AAC |
+| Video Codec | H.264 |
+| Audio Codec | AAC |
 
-An MP4 file is made up of structured components known as **boxes**, sometimes called atoms.
+An MP4 file is organised into structures called **boxes**, sometimes referred to as atoms.
 
-Each box contains information such as its size, type, and payload.
+A standard MP4 box contains:
 
-The important clue was that the video contained more than ordinary video and audio data.
+- A size field.
+- A four-character box type.
+- A payload containing the relevant data.
+
+These structures hold video information, audio information, metadata, and potentially other data.
+
+The important finding was that the video contained more than ordinary audio and video content.
 
 ## 5. Finding the Hidden Data
 
-The Yeti's message contains several hints:
+The Bandit Yeti's message contained several clues:
 
-- "Look deep within" — investigate the file itself.
-- "First bytes you bend" — modify the beginning of the file.
-- "Sixty-four runes" — look for a 64-byte header.
-- "The elf beneath" — identify the hidden ELF executable.
+- **"Look deep within"** — inspect the internal structure of the video.
+- **"First bytes you bend"** — investigate the beginning of the file.
+- **"Sixty-four runes"** — look for a 64-byte header.
+- **"The elf beneath"** — identify the hidden ELF executable.
 
-Further inspection revealed a trailing MP4 `free` box.
+Further inspection revealed a trailing MP4 box of type `free`.
 
-Its payload contained a message followed by hexadecimal data.
+Its payload contained a textual message followed by hexadecimal data.
 
 The hexadecimal sequence began with:
 
@@ -122,63 +152,295 @@ The hexadecimal sequence began with:
 7f454c46
 ```
 
-These bytes represent the ELF magic signature.
+These four bytes represent the ELF magic signature:
 
-**ELF** stands for Executable and Linkable Format. It is commonly used for Linux executables and other binary files.
+| Hexadecimal Byte | Meaning |
+|---|---|
+| `7f` | ELF marker prefix |
+| `45` | ASCII E |
+| `4c` | ASCII L |
+| `46` | ASCII F |
 
-The hidden hexadecimal data represents a complete 64-byte ELF header.
+**ELF** stands for Executable and Linkable Format.
+
+It is commonly used for Linux executables, shared libraries, object files, and other binary formats.
+
+The hidden hexadecimal data represented a complete 64-byte ELF header.
 
 ## 6. Understanding the Recovery Technique
 
-The challenge's message provides the essential recovery instruction:
+The challenge's message provides the essential recovery instruction.
 
 The hidden ELF header must replace the first 64 bytes of the original video.
 
-The important distinction is that the complete executable is not simply the small hexadecimal payload.
+An important distinction is that the hexadecimal payload is not the complete executable.
 
-The remaining data in the original MP4 must be preserved.
+The remaining bytes of the original MP4 file must be preserved.
 
 The reconstruction process is:
 
-1. Inspect the MP4 box structure.
+1. Inspect the MP4 container structure.
 2. Find the trailing `free` box.
 3. Locate the embedded hexadecimal ELF header.
 4. Decode the hexadecimal data into bytes.
-5. Validate the 64-byte header.
-6. Replace the first 64 bytes of the original file.
-7. Save the reconstructed file separately.
+5. Validate the 64-byte ELF header.
+6. Replace the first 64 bytes of the original video.
+7. Save the reconstructed executable separately.
+8. Validate the recovered binary.
 
-The original video should remain unchanged.
+This method preserves the original evidence and allows the reconstructed file to be investigated independently.
 
 ## 7. Recovering the Executable
 
-The following commands demonstrate the recovery workflow using a Python recovery script.
+For a reproducible investigation, I used Python to inspect the MP4 structure and reconstruct the file.
 
-Save the recovery script as:
+Create a Python file named:
 
 ```text
 solve_box_office.py
 ```
 
-Run it against the downloaded video:
+Add the following code:
+
+```python
+#!/usr/bin/env python3
+
+from pathlib import Path
+import sys
+
+
+def iter_mp4_boxes(data):
+    """Yield top-level MP4 boxes as type, offset, size and payload."""
+
+    offset = 0
+
+    while offset < len(data):
+
+        if offset + 8 > len(data):
+            raise ValueError(
+                f"Incomplete MP4 box header at offset {offset}"
+            )
+
+        size32 = int.from_bytes(
+            data[offset:offset + 4], "big"
+        )
+
+        box_type = data[offset + 4:offset + 8]
+        header_size = 8
+
+        if size32 == 1:
+
+            if offset + 16 > len(data):
+                raise ValueError(
+                    "Incomplete extended MP4 box header"
+                )
+
+            box_size = int.from_bytes(
+                data[offset + 8:offset + 16], "big"
+            )
+
+            header_size = 16
+
+        elif size32 == 0:
+
+            box_size = len(data) - offset
+
+        else:
+
+            box_size = size32
+
+        if box_size < header_size:
+            raise ValueError(
+                f"Invalid box size at offset {offset}"
+            )
+
+        end = offset + box_size
+
+        if end > len(data):
+            raise ValueError(
+                f"MP4 box extends beyond EOF at offset {offset}"
+            )
+
+        payload = data[
+            offset + header_size:end
+        ]
+
+        yield box_type, offset, box_size, payload
+
+        offset = end
+
+
+def main():
+
+    if len(sys.argv) != 2:
+        raise SystemExit(
+            "Usage: python3 solve_box_office.py message.mp4"
+        )
+
+    source_path = Path(sys.argv[1])
+
+    if not source_path.is_file():
+        raise SystemExit(
+            f"Input file not found: {source_path}"
+        )
+
+    original = source_path.read_bytes()
+
+    if len(original) < 64:
+        raise SystemExit(
+            "Input file is too small for ELF header reconstruction."
+        )
+
+    free_box_found = False
+
+    print("[+] Top-level MP4 boxes:")
+
+    for box_type, offset, box_size, payload in iter_mp4_boxes(original):
+
+        box_name = box_type.decode(
+            "ascii", errors="replace"
+        )
+
+        print(
+            f"    type={box_name!r} "
+            f"offset={offset} size={box_size}"
+        )
+
+        if box_type == b"free":
+
+            free_box_found = True
+
+            print("[+] free-box payload (text):")
+
+            print(
+                payload.decode(
+                    "ascii", errors="replace"
+                )
+            )
+
+            print("[+] free-box payload (hex):")
+
+            print(payload.hex(" "))
+
+    if not free_box_found:
+        raise SystemExit(
+            "No top-level free box was found."
+        )
+
+    print()
+
+    print(
+        "Copy the 64-byte ELF header from the free-box data."
+    )
+
+    print(
+        "Enter its 128 hexadecimal characters below."
+    )
+
+    header_hex = input(
+        "ELF header hex: "
+    ).strip()
+
+    try:
+
+        header = bytes.fromhex(header_hex)
+
+    except ValueError as error:
+
+        raise SystemExit(
+            f"Invalid hexadecimal input: {error}"
+        )
+
+    if len(header) != 64:
+
+        raise SystemExit(
+            f"Expected 64 header bytes; received {len(header)}."
+        )
+
+    if header[:4] != b"\x7fELF":
+
+        raise SystemExit(
+            "The supplied data does not start with ELF magic."
+        )
+
+    if header[4] != 2:
+
+        raise SystemExit(
+            "The supplied header is not ELF64."
+        )
+
+    if header[5] != 1:
+
+        raise SystemExit(
+            "The supplied ELF header is not little-endian."
+        )
+
+    if header[18:20] != b"\x3e\x00":
+
+        raise SystemExit(
+            "The supplied ELF header is not for x86-64."
+        )
+
+    output_path = source_path.with_name(
+        source_path.stem + "_recovered"
+    )
+
+    if output_path.exists():
+
+        raise SystemExit(
+            f"Output already exists: {output_path}. "
+            "Rename or remove it before running again."
+        )
+
+    # Restore the ELF header while preserving
+    # every original byte after the first 64 bytes.
+
+    output_path.write_bytes(
+        header + original[64:]
+    )
+
+    print(
+        f"[+] Recovered file written to: {output_path}"
+    )
+
+
+if __name__ == "__main__":
+    main()
+```
+
+### Running the Recovery Script
+
+Execute the script against the downloaded video:
 
 ```bash
 python3 solve_box_office.py message.mp4
 ```
 
-The script should produce:
+The script performs the following operations:
+
+1. Reads the original MP4 file.
+2. Identifies the top-level MP4 boxes.
+3. Locates the `free` box.
+4. Displays its textual and hexadecimal contents.
+5. Requests the 128 hexadecimal characters representing the 64-byte ELF header.
+6. Validates the header.
+7. Restores the header at the beginning of a separate file.
+
+Copy the correct 128 hexadecimal characters from the extracted challenge data and provide them when prompted.
+
+The recovered output should be:
 
 ```text
 message_recovered
 ```
 
-The recovered file is the original video data with the hidden 64-byte ELF header restored at the beginning.
+**Important:** The hexadecimal header is challenge-specific. Use the header extracted from your own challenge file rather than copying an unrelated ELF header.
 
-Make sure to work with a separate output file rather than modifying the original evidence.
+The original video remains unchanged.
 
 ## 8. Validating the Recovered ELF
 
-After reconstruction, identify the recovered file:
+After reconstruction, the next step is to identify the actual file format.
 
 ```bash
 file message_recovered
@@ -191,15 +453,15 @@ ELF 64-bit LSB executable, x86-64,
 version 1 (SYSV), statically linked, no section header
 ```
 
-Next, examine the ELF header:
+Next, inspect the ELF header:
 
 ```bash
 readelf -h message_recovered
 ```
 
-The recovered header confirmed the following:
+The recovered ELF header confirmed the following:
 
-| ELF Property | Value |
+| ELF Property | Observed Value |
 |---|---|
 | ELF Class | ELF64 |
 | Data Encoding | Little Endian |
@@ -208,33 +470,48 @@ The recovered header confirmed the following:
 | Entry Point | `0xd63e16` |
 | ELF Header Size | 64 bytes |
 
-This confirmed that the reconstructed file was an ELF64 executable for the Linux x86-64 architecture.
+These results confirmed that the reconstructed file was an ELF64 executable for the Linux x86-64 architecture.
 
-**Environment note:** The executable is intended for Linux x86-64. Use the TryHackMe AttackBox or a compatible isolated environment. It will not run natively as an x86-64 Linux binary on an Apple Silicon Mac.
+For additional inspection, the program headers can be examined with:
+
+```bash
+readelf -l message_recovered
+```
+
+**Environment note:** The recovered executable is intended for Linux x86-64. Use the TryHackMe AttackBox or another compatible isolated Linux environment.
+
+It will not run natively as a Linux ELF executable on an Apple Silicon Mac.
 
 ## 9. Running the Hidden Game
 
-After recovering the executable, run:
+After recovering and validating the executable, the next step is to run the program.
+
+First, make it executable:
 
 ```bash
 chmod +x message_recovered
+```
+
+Then execute it:
+
+```bash
 ./message_recovered
 ```
 
 The program launches a terminal-based Sokoban-style puzzle.
 
-The game instructions explain that crates labelled A, B, C, and D must be pushed onto the letter tiles.
+The instructions explain that crates labelled A, B, C, and D must be pushed onto the corresponding letter tiles.
 
 The final positions must ascend from left to right.
 
 The resulting letters form the required answer.
 
-The game is a useful reminder that recovering a hidden executable is only one part of an investigation. Understanding and interacting with the recovered program is also necessary to complete the challenge.
+This stage reinforces an important forensic principle: recovering a hidden executable is only one part of an investigation. Understanding and interacting with the recovered program is also necessary to complete the challenge.
 
 ## 10. Final Answer
 
 <details>
-<summary>Click to reveal the accepted answer</summary>
+<summary><strong>Click to reveal the accepted answer</strong></summary>
 
 ```text
 BCA-BGHCD
@@ -259,35 +536,50 @@ Through this challenge, I practised:
 - Understanding a 64-byte ELF header.
 - Reconstructing a binary by restoring its header.
 - Using Python for binary file manipulation.
-- Identifying executable formats with `file`.
+- Identifying executable formats using `file`.
 - Inspecting ELF metadata using `readelf`.
+- Preserving original evidence during forensic analysis.
+- Validating an executable before running it.
 - Analysing and solving an embedded terminal puzzle.
 
 ## 12. SOC Analyst / Blue Team Relevance
 
-This challenge connects with several practical file-forensics tasks that can be useful in a SOC environment.
+This challenge connects with practical file-forensics tasks that are useful in a SOC environment.
 
 An analyst should not blindly trust a file extension when examining suspicious attachments.
 
-For example, a file presented as a normal media document may contain unexpected structures or embedded executable data.
+For example, a file presented as an ordinary media document may contain unexpected structures or embedded executable-related data.
 
 The techniques practised in this challenge relate to:
 
-**File Triage**
+### File Triage
+
 - Identifying actual file types.
 - Comparing file extensions with file signatures.
 - Inspecting container structures.
+- Identifying unexpected payloads.
 
-**Digital Forensics**
-- Identifying unexpected embedded data.
+### Digital Forensics
+
 - Preserving original evidence.
+- Recording file hashes.
+- Identifying unexpected embedded data.
 - Working with reconstructed copies.
-- Recording investigation findings.
-
-**Incident Response**
-- Recognising suspicious file characteristics.
-- Collecting evidence for further investigation.
 - Documenting reproducible analysis steps.
+
+### Malware Analysis
+
+- Recognising suspicious file characteristics.
+- Validating recovered executable formats.
+- Inspecting executable metadata.
+- Using isolated environments for unknown binaries.
+
+### Incident Response
+
+- Collecting evidence for further investigation.
+- Recording the discovery of unexpected executable data.
+- Preserving evidence integrity.
+- Documenting investigation findings.
 
 Finding an embedded executable is a reason to investigate further. It does not independently prove that the file is malicious.
 
@@ -295,18 +587,22 @@ Context, provenance, and further analysis are necessary before making that concl
 
 ## 13. Evidence and Screenshots
 
-The following evidence can be added to make this writeup more complete:
+The following evidence can strengthen this write-up:
 
-- [ ] Initial MP4 file identification.
+- [ ] Initial MP4 file identification using `file`.
 - [ ] MP4 metadata inspection using `ffprobe`.
 - [ ] Hidden `free` box and hexadecimal ELF header.
 - [ ] Python recovery process.
 - [ ] Recovered ELF identification using `file`.
 - [ ] ELF header inspection using `readelf`.
-- [ ] Screenshot of the puzzle.
+- [ ] Screenshot of the terminal puzzle.
 - [ ] Screenshot showing the completed TryHackMe room at 100%.
 
-**Note:** Use your own screenshots from the lab. Do not upload the original challenge video or recovered executable into the public repository.
+Use screenshots captured from your own lab session.
+
+Give screenshots descriptive filenames and meaningful alt text when adding them to the repository.
+
+Do not upload the original challenge video or recovered executable into the public repository.
 
 ## 14. Conclusion
 
@@ -334,6 +630,6 @@ More importantly, it reinforced an essential defensive-security habit: inspect t
 
 ---
 
-## Related write-ups
+## Related Write-ups
 
-[Cypher Creek SideQuest index](../../index.md) · [Previous SideQuest: SQ1](../sq1-the-unwinnable-game/index.md) · [Day 24 final showdown](../../day-24/index.md) · [Next SideQuest: SQ3](../sq3-doctors-orders/index.md)
+[All Advent of Cyber 2026 Write-ups](../../index.md) · [Previous SideQuest: SQ1 — The Unwinnable Game](../sq1-the-unwinnable-game/index.md) · [Day 24 — Final Showdown](../../day-24/index.md) · [Next SideQuest: SQ3 — Doctors Orders](../sq3-doctors-orders/index.md)
