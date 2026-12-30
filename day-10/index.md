@@ -1,6 +1,6 @@
 ---
-title: "Day 10: SQL Injection and Authentication Bypass"
-description: "Understand SQL comments and query manipulation through a login form, then compare vulnerable logic with parameterized query protections."
+title: "TryHackMe Day 10 Let Myself In Walkthrough: SQL Injection"
+description: "Follow my TryHackMe Advent of Cyber Day 10 Let Myself In walkthrough. See how the lab's SQL injection bypass works and why parameterized queries prevent it."
 permalink: /day-10/
 tags:
   - "TryHackMe"
@@ -251,21 +251,9 @@ In the challenge payload, the comment prevented the remaining password condition
 
 ---
 
-## 9. Advent of Cyber 2026 Progress
+## 9. Room Completion
 
-- [x] Day 01 — Who's Home?
-- [x] Day 02 — Key Under the Mat
-- [x] Day 03 — Gone Phishing
-- [x] Day 04 — /home Alone
-- [x] Day 05 — Open House
-- [x] Day 06 — hLLM Alone
-- [x] Day 07 — Home (Page) Alone
-- [x] Day 08 — Behind Every Door
-- [x] Day 09 — Next Door Neighbour
-- [x] Day 10 — Let Myself In
-- [ ] Day 11–24 — Upcoming
-
-**Overall Progress: 10/24 challenges completed (41.7%).**
+**Day 10 — Let Myself In:** completed at 100%. This walkthrough covers the SQL injection login bypass demonstrated in the authorised room, the accepted dashboard flag, and the parameterised-query defence. It is one of the 24 completed daily Advent of Cyber write-ups in the [full challenge index](../index.md).
 
 ---
 
