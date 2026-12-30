@@ -1,6 +1,6 @@
 ---
-title: "TryHackMe SQ10 Walkthrough: Mt. Ransummit Active Directory & LDAP"
-description: "Read the SQ10 Mt. Ransummit walkthrough: investigate LDAP, Active Directory, Kerberos, message brokers and Linux scheduled tasks."
+title: "TryHackMe SQ10: The Scaling of Mt. Ransummit Walkthrough"
+description: "TryHackMe SQ10 walkthrough for The Scaling of Mt. Ransummit, with accepted checkpoints, investigation notes, and defensive lessons."
 permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
 tags:
   - "TryHackMe"
@@ -10,11 +10,23 @@ tags:
   - "Network Security"
 ---
 
-# SQ10: LDAP, Active Directory and Kerberos Investigation
+# TryHackMe SQ10: The Scaling of Mt. Ransummit Walkthrough
 
 ## Learning focus
 
 This enterprise-style investigation follows evidence across web, broker, Linux and Active Directory boundaries. It also records negative findings so that a service or protocol that was not verified is not turned into a confirmed conclusion.
+
+## Contents
+
+1. [Stage One — stream-web](#stage-one-stream-web)
+2. [Stage Two — stream-broker](#stage-two-stream-broker)
+3. [Stage Three — creek-gw](#stage-three-creek-gw)
+4. [Stage Four — domain discovery and creek file services](#stage-four-domain-discovery)
+5. [Stage Five — DC-CREEK](#stage-five-dc-creek)
+6. [Stage Six — DC-CYPHER](#stage-six-dc-cypher)
+7. [Stage Seven — SUMMIT-DC](#stage-seven-summit-dc)
+8. [Stage Eight — Summit Wallet](#stage-eight-summit-wallet)
+9. [All accepted checkpoints](#all-accepted-checkpoints)
 
 <p align="center">
 &#x20; <img src="https://img.shields.io/badge/TryHackMe-SideQuest%2010-red?style=for-the-badge&logo=tryhackme" alt="TryHackMe SQ10" />
@@ -138,6 +150,7 @@ The Kali VPN interface was observed as `10.10.100.2/24`, with a route for `192.1
 
 ---
 
+<a id="stage-one-stream-web"></a>
 ## 4. Stage One — stream-web: The Stream’s Public Face
 
 **Checkpoint:** The Stream’s Public Face (stream-web)
@@ -191,6 +204,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-two-stream-broker"></a>
 ## 5. Stage Two — stream-broker: The Midnight Sweep
 
 **Checkpoint:** The Midnight Sweep (stream-broker)
@@ -293,6 +307,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-three-creek-gw"></a>
 ## 6. Stage Three — creek-gw: Where the Stream Leaves the Town
 
 **Checkpoint:** Where the stream leaves the town (creek-gw)
@@ -394,6 +409,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-four-domain-discovery"></a>
 ## 7. Stage Four — Domain Discovery and Creek File Services
 
 **Checkpoint:** The Town's Records (creek-fs)
@@ -455,6 +471,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-five-dc-creek"></a>
 ## 8. Stage Five — DC-CREEK: The Town's Keeper
 
 **Checkpoint:** The Town's Keeper (DC-CREEK)
@@ -492,6 +509,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-six-dc-cypher"></a>
 ## 9. Stage Six — DC-CYPHER: The Town's Crown
 
 **Checkpoint:** The Town's Crown (DC-CYPHER)
@@ -526,6 +544,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-seven-summit-dc"></a>
 ## 10. Stage Seven — SUMMIT-DC: Andy I. Tibet's Office
 
 **Checkpoint:** Andy I. Tibet's Office (SUMMIT-DC)
@@ -564,6 +583,7 @@ TryHackMe displayed **Correct Answer**.
 
 ---
 
+<a id="stage-eight-summit-wallet"></a>
 ## 11. Stage Eight — Summit Wallet: The Vault Door
 
 **Checkpoint:** The Vault Door (summit-wallet)
@@ -597,6 +617,7 @@ TryHackMe displayed **Correct Answer** for the vault checkpoint and then showed 
 
 ---
 
+<a id="all-accepted-checkpoints"></a>
 ## 12. All accepted checkpoint answers
 
 The following eight values were displayed as **Correct Answer** on the completed TryHackMe room page.
