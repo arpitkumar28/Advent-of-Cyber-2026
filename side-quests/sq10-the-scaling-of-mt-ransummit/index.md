@@ -1,6 +1,6 @@
 ---
-title: "SQ10: LDAP, Active Directory and Kerberos Investigation"
-description: "Investigate message brokers, Linux scheduled tasks, LDAP discovery, Active Directory trusts and certificate security across an enterprise network."
+title: "TryHackMe SQ10 Walkthrough: Mt. Ransummit Active Directory & LDAP"
+description: "Read the SQ10 Mt. Ransummit walkthrough: investigate LDAP, Active Directory, Kerberos, message brokers and Linux scheduled tasks."
 permalink: /side-quests/sq10-the-scaling-of-mt-ransummit/
 tags:
   - "TryHackMe"

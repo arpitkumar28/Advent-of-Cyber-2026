@@ -1,6 +1,6 @@
 ---
 title: "Day 01: Windows Account and Security Log Investigation"
-description: "Investigate a Windows workstation through account enumeration, administrator membership and Security log events to identify and disable an unauthorized user account."
+description: "Investigate Windows accounts, administrator membership and Security logs to identify and disable an unauthorized user in this TryHackMe walkthrough."
 permalink: /day-01/
 tags:
   - "TryHackMe"

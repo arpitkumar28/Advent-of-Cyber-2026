@@ -1,7 +1,7 @@
 ---
 
-title: "Day 22: Indirect Prompt Injection in AI Agents"
-description: "See how malicious calendar content can influence an AI agent with tool access, and review approval, isolation and least-privilege defenses."
+title: "TryHackMe Day 22 Walkthrough: Booby-Trapped Invite & AI Prompt Injection"
+description: "TryHackMe Advent of Cyber Day 22 walkthrough: investigate the Booby-Trapped Invite, trace indirect prompt injection and review AI agent defenses."
 permalink: /day-22/
 tags:
 

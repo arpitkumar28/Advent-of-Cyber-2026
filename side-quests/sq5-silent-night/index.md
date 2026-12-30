@@ -1,6 +1,6 @@
 ---
-title: "SQ5: Silent Night Memory and Network Forensics"
-description: "Correlate Windows memory artifacts and a PCAP, investigate DLL side-loading, reverse engineer a binary and recover TLS data through decryption."
+title: "TryHackMe SQ5 Silent Night Walkthrough: Memory & Network Forensics"
+description: "Follow the TryHackMe Silent Night SideQuest walkthrough: analyze Windows memory, DLL side-loading and PCAP evidence, then investigate TLS decryption."
 permalink: /side-quests/sq5-silent-night/
 tags:
   - "TryHackMe"

@@ -1,5 +1,5 @@
 title: "Advent-of-Cyber-2026"
-description: "TryHackMe Advent of Cyber 2026 write-ups and Cypher Creek SideQuests."
+description: "Browse all 24 TryHackMe Advent of Cyber 2026 walkthroughs and 10 Cypher Creek SideQuest write-ups, with practical cybersecurity findings and defensive lessons."
 url: "https://arpitkumar28.github.io"
 baseurl: "/Advent-of-Cyber-2026"
 relative_links:
@@ -7,8 +7,15 @@ relative_links:
   collections: false
 plugins:
   - jekyll-relative-links
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""
     values:
       layout: "default"
+exclude:
+  - "Day 01 – Who's Home?"
+  - "Day-02-Key-Under-the-Mat"
+  - "googled36111ecd4537b9a.html"
+  - "googled36111ecd4537b9a (1).html"
+  - "googled36111ecd4537b9a (2).html"

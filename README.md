@@ -25,6 +25,8 @@
 
 Welcome to my TryHackMe Advent of Cyber 2026 documentation repository.
 
+**Looking for a specific room?** Browse the [24 daily TryHackMe walkthroughs](#-section-01--daily-advent-of-cyber-challenges), jump to the [10 Cypher Creek SideQuests](#-section-02--cypher-creek-sidequests), or use the focused guides below. Each write-up includes the investigation approach, key findings and defensive lessons.
+
 I'm documenting my hands-on journey through the daily Advent of Cyber challenges and the additional Cypher Creek SideQuests.
 
 This repository is more than an answer collection. It documents:
@@ -56,6 +58,8 @@ Start with the daily challenge tracker for the main learning path, or browse the
 - **Network investigation:** [Day 15 — Wireshark PCAP analysis](./day-15/) demonstrates packet filtering and HTTP stream reconstruction.
 - **Container and application security:** [SQ6 — The Matryoshka](./side-quests/sq6-the-matryoshka/) traces SSTI, unsafe YAML, restricted shells and container trust boundaries.
 - **Enterprise security:** [SQ10 — The Scaling of Mt. Ransummit](./side-quests/sq10-the-scaling-of-mt-ransummit/) connects network, Linux, LDAP, Active Directory and certificate investigation.
+- **AI agent security:** [Day 22 — Booby-Trapped Invite](./day-22/) explains indirect prompt injection through untrusted calendar content and connected tools.
+- **Windows and network forensics:** [SQ5 — Silent Night](./side-quests/sq5-silent-night/) connects memory analysis, DLL side-loading, PCAP review and TLS decryption.
 
 ---
 
